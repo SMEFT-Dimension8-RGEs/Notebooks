@@ -1,5 +1,40 @@
 # Changes
 
+## 2026-11-30: four-fermion contributions and a common basis file
+
+### New notebooks
+Results of *Renormalization of the SMEFT to dimension eight: Fermionic interactions III* (in preparation), for lepton- and baryon-number-conserving interactions, three generations, with full dependence on g1, g2, gs, λ and the Yukawa matrices:
+
+- **`RGEs-four-fermionic-dim8linear.nb`:** contributions of the dimension-eight four-fermion operators (classes 18–21 of arXiv:2005.00059) to the one-loop RGEs of
+  - the dimension-eight two-fermion operators (`allrges4f`, the same 386 coefficients as `allrges` of `RGEs-two-fermionic-dim8linear.nb`, so that the two lists can be added key by key);
+  - the dimension-six two-fermion operators (μ² terms);
+  - the Yukawa matrices (μ⁴ terms).
+
+  The notebook also contains the μ² and μ⁴ contributions of the dimension-eight bosonic and two-fermion operators to the dimension-six two-fermion operators and to λ, μ² and the Yukawa matrices.
+- **`divergencies-four-fermionic-dim8linear.nb`:** the underlying one-loop divergences in the Green's basis, in the format of `divergencies-two-fermionic-dim8linear.nb`.
+- **`redundancies-four-fermionic-dim8linear.nb`:** the on-shell relations used, in the format of `redundancies-two-fermionic-dim8linear.nb`, with an example that rebuilds `allrges4f` from the divergences.
+
+They follow the conventions listed below (complex-conjugate `bar`, `gs`, free indices `f1`, `f2`, summed indices `p1`, `p2`, …, SimTeEx canonical form).
+
+### `basis.fr` replaces `basis_2fermions.fr`
+- **Content:** `basis.fr` contains
+  - the dimension-six Warsaw operators;
+  - the dimension-eight bosonic and two-fermion operators of `basis_2fermions.fr`, physical and Green's basis, with the same definitions;
+  - the dimension-eight four-fermion operators of classes 18–21.
+- **Hermitian conjugates:** operators that enter as O + h.c. are marked `(* + h.c. *)`.
+- **Redundant operators:** `Oe4B2` and `Olq3G4` are kept commented out, with the reason.
+- **Format:** only operator definitions, without FeynRules model conveniences.
+- **Names:** nine operators and their coefficients carry the names used in `RGEs-two-fermionic-dim8linear.nb` and its companions: `OleH5` → `OleH51` (coefficient `aleH5` → `aleH51`), and likewise `qdH5` → `qdH51`, `quH5` → `quH51`, `leBH3` → `leBH31`, `qdBH3` → `qdBH31`, `quBH3` → `quBH31`, `qdGH3` → `qdGH31`, `quGH3` → `quGH31`, `udH4D` → `udH4D1`.
+
+  The same renaming was applied where the old names were used: in `RGEs-bosonic-dim8.nb` (`aleH5bar` → `aleH51bar`, …) and in the three dimension-six-squared notebooks (`alphaleH5` → `alphaleH51`, `cudH4D` → `cudH4D1`, …).
+
+### Checks
+- **Values:** the renamed notebooks equal the previous versions entry by entry (three generations, numerically).
+- **New notebooks:**
+  - all their terms pass the flavour-index checks below;
+  - the example in `redundancies-four-fermionic-dim8linear.nb` reproduces `allrges4f`;
+  - the contributions of the bosonic and two-fermion operators to λ equal `RGEλ` of `RGEs-bosonic-dim8.nb`.
+
 ## 2026-11-30: corrections, unified notation and canonical form
 
 This update changes seven notebooks; `basis_2fermions.fr`, `redundancies-two-fermionic-dim8linear.nb` and `RGEs-bosonic-dim6squared.nb` are unchanged. Input cells that only display or test results are kept as they were. Because all expressions were rewritten in a common index convention and in canonical form (see below), the line-by-line diff is not informative; the changes are listed here.
@@ -66,5 +101,3 @@ All checks are in three generations and numerical, with random complex Yukawa ma
 - **RGEλ:** the corrected `RGEλ` agrees with an independent computation of the λ running from the bosonic and two-fermion sources, which uses the same divergences but an independent implementation of the reduction of the redundant operators.
 - **Higgs-sector dimension-six-squared divergences:** the one-loop four-Higgs divergences at second order in C_H□ and C_HD were recomputed independently (FeynRules, FeynArts, FeynCalc) and matched off shell onto the Green's-basis φ⁴D⁴ and φ⁴D² operators. `alphaRH44`, `alphaRH46`, `alphaRH48`, `alphaRH410`, `alphaRH411`, `alphaRH412` agree with the divergence file, `alphaRH45`, `alphaRH47`, `alphaRH49`, `alphaRH413` vanish, and the μ²·C₆² part of `alphaRHDp` agrees with the (first) entry of the file.
 - **Rewriting:** every entry of the rewritten notebooks equals the previous expression (all entries of the dimension-six-squared files, a sample of the others); the number of entries is unchanged except for the removed duplicate.
-
-The repository contains no dimension-eight RGE of the Yukawa couplings.
