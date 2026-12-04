@@ -26,9 +26,31 @@ The outputs saved with the example cells were computed from the lists before the
 - **`RGEs-two-fermionic-dim8linear.nb`** (`ae2H2D31[f1, f2] /. allrges`): the term `-32 g1^2 Pi^2 rB2D4 δ[f1, f2]` is gone, since the pure-gauge redundant coefficients are zero.
 - **`divergencies-two-fermionic-dim6squared.nb`** (three cells) and **`RGEs-two-fermionic-dim6squared.nb`** (one cell): the inputs ended with a renaming of the old summed indices, `/. {fl1 -> p, fl2 -> q, ..}`, which no longer applies and was removed. The new outputs use the labels `p1`, `p2`, …; their values are unchanged.
 
-### Notation
+### Common names in all notebooks
+All coefficients now carry the names of `basis.fr`:
+- `a` + label for the physical coefficients of dimension six (Warsaw) and eight;
+- `r` + label for the redundant dimension-eight coefficients;
+- `cR` + label for the redundant coefficients of the dimension-six Green's basis of arXiv:2003.12525;
+- suffix `bar` for the coefficients of conjugate operators.
+
+The values are unchanged. In detail:
+- **Dimension-six-squared notebooks:**
+  - `WC..` (dimension-six coefficients) → `a..`, e.g. `WCeH` → `aeH`, `WCH` → `aH`, `WCHbox` → `aHbox`;
+  - `alpha..` → `a..`, and the keys `c..` of `redundancies` → `a..`;
+  - `alphaR..` → `r..` (dimension eight) or `cR..` (dimension six, e.g. `alphaRHDp` → `cRHDp`);
+  - `alphaYE`, `alphaYU`, `alphaYD` → `aYe`, `aYu`, `aYd`, the coefficients of l̄φe, q̄φd, q̄φ̃u in the Lagrangian, i.e. −YE, −YD, −YU, as in the dimension-eight-linear notebooks;
+  - `alldivs` no longer lists the `bar` entries of Hermitian operators (193 entries, e.g. `alphaHl1bar`), which were the complex conjugates of the corresponding entries;
+  - some terms of conjugate entries (e.g. `alphaquH3D23bar`) contained `alequ3bar` where `WClequ3bar` was meant; in the new names this is the correct symbol.
+- **`RGE-bosonic-dim5-dim7.nb`:**
+  - `A..` → `a..`, `R..` → `r..` (dimension eight) or `cR..` (dimension six: `RHDp`, `RHDpp`, `RDH`, `RBDH`, `RWDH`);
+  - RGE names `γaH..` → `RGEaH..`, `γλ` → `RGEλ`;
+  - `AHBox` → `aHbox`, `γaHBox` → `RGEaHbox`.
+- **`RGEs-bosonic-dim8.nb`:**
+  - the RGE names follow the coefficient names, e.g. `RGEah8` → `RGEaH8`, `RGEaw2h41` → `RGEaW2H41`, `RGEaHBox` → `RGEaHbox` (47 names);
+  - six coefficients: `ae2H4D` → `ae2H4D1`, `ad2H4D` → `ad2H4D1`, `au2H4D` → `au2H4D1`, `audH2D3` → `audH2D31` (and `bar`), `aHBox` → `aHbox`.
 - **Kronecker delta:** all notebooks write the flavour Kronecker delta as `δ`; the two-fermion notebooks used `IndexDelta` in some lists.
-- **`RGEs-bosonic-dim8.nb`:** six coefficients carry the names used in the other notebooks and in `basis.fr`: `ae2H4D` → `ae2H4D1`, `ad2H4D` → `ad2H4D1`, `au2H4D` → `au2H4D1`, `audH2D3` → `audH2D31` (and `bar`), `aHBox` → `aHbox`.
+- **Text cells:** the dimension-six-squared notebooks, `RGE-bosonic-dim5-dim7.nb` and `RGEs-bosonic-dim8.nb` now state their conventions. `rges` of `RGEs-two-fermionic-dim6squared.nb` gives μ dC/dμ, without the factor 16π² used in the other RGE notebooks.
+- `RGEs-bosonic-dim6squared.nb` keeps its notation for now.
 
 ### `basis.fr` replaces `basis_2fermions.fr`
 - **Content:** `basis.fr` has one section for dimension six and one for dimension eight; within each class the physical operators come first, then the redundant ones.
@@ -39,12 +61,12 @@ The outputs saved with the example cells were computed from the lists before the
 - **Format:** only operator definitions, without FeynRules model conveniences.
 - **Names:** nine operators and their coefficients carry the names used in `RGEs-two-fermionic-dim8linear.nb` and its companions: `OleH5` → `OleH51` (coefficient `aleH5` → `aleH51`), and likewise `qdH5` → `qdH51`, `quH5` → `quH51`, `leBH3` → `leBH31`, `qdBH3` → `qdBH31`, `quBH3` → `quBH31`, `qdGH3` → `qdGH31`, `quGH3` → `quGH31`, `udH4D` → `udH4D1`.
 
-  The same renaming was applied where the old names were used: in `RGEs-bosonic-dim8.nb` (`aleH5bar` → `aleH51bar`, …) and in the three dimension-six-squared notebooks (`alphaleH5` → `alphaleH51`, `cudH4D` → `cudH4D1`, …).
+  The same renaming was applied where the old names were used: in `RGEs-bosonic-dim8.nb` (`aleH5bar` → `aleH51bar`, …) and in the three dimension-six-squared notebooks (`alphaleH5` → `aleH51`, `cudH4D` → `audH4D1`, …, together with the common names described above).
 
 ### Checks
 All checks are in three generations and numerical, with random complex Yukawa matrices and coefficients.
 
-- **Values:** the renamed notebooks equal the previous versions entry by entry; the relabelled `redundancies` equals the previous list entry by entry.
+- **Values:** the renamed notebooks equal the previous versions entry by entry; the relabelled `redundancies` equals the previous list entry by entry. All `bar` entries of the dimension-six-squared `alldivs`, including the removed ones, equal the complex conjugates of the corresponding entries.
 - **Flavour indices:** all terms of the three dimension-eight-linear notebooks pass the flavour-index checks described below, with the slot types taken from `basis.fr`.
 - **Four-fermion RGEs:** `allrges4f` satisfies RGE = −32π² [div + (relations)(div)] with `alldivs4f`; the example cell reproduces it.
 - **λ and μ²:** the contributions of the bosonic and two-fermion operators to λ and μ², recomputed from the new lists, equal `RGEλ` and `RGEμ2` of `RGEs-bosonic-dim8.nb`.
