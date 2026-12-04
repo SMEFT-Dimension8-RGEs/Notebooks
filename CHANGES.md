@@ -26,11 +26,14 @@ The outputs saved with the example cells were computed from the lists before the
 - **`RGEs-two-fermionic-dim8linear.nb`** (`ae2H2D31[f1, f2] /. allrges`): the term `-32 g1^2 Pi^2 rB2D4 δ[f1, f2]` is gone, since the pure-gauge redundant coefficients are zero.
 - **`divergencies-two-fermionic-dim6squared.nb`** (three cells) and **`RGEs-two-fermionic-dim6squared.nb`** (one cell): the inputs ended with a renaming of the old summed indices, `/. {fl1 -> p, fl2 -> q, ..}`, which no longer applies and was removed. The new outputs use the labels `p1`, `p2`, …; their values are unchanged.
 
+### Notation
+- **Kronecker delta:** all notebooks write the flavour Kronecker delta as `δ`; the two-fermion notebooks used `IndexDelta` in some lists.
+- **`RGEs-bosonic-dim8.nb`:** six coefficients carry the names used in the other notebooks and in `basis.fr`: `ae2H4D` → `ae2H4D1`, `ad2H4D` → `ad2H4D1`, `au2H4D` → `au2H4D1`, `audH2D3` → `audH2D31` (and `bar`), `aHBox` → `aHbox`.
+
 ### `basis.fr` replaces `basis_2fermions.fr`
-- **Content:** `basis.fr` contains
-  - the dimension-six Warsaw operators;
-  - the dimension-eight bosonic and two-fermion operators of `basis_2fermions.fr`, physical and Green's basis, with the same definitions;
-  - the dimension-eight four-fermion operators of classes 18–21.
+- **Content:** `basis.fr` has one section for dimension six and one for dimension eight; within each class the physical operators come first, then the redundant ones.
+  - Dimension six: the complete Warsaw basis, and the redundant operators of the Green's basis of arXiv:2003.12525 (coefficients `cR..`), which appear in `divergencies-two-fermionic-dim8linear.nb` and `redundancies-two-fermionic-dim8linear.nb`.
+  - Dimension eight: the bosonic and two-fermion operators of `basis_2fermions.fr`, physical and Green's basis, with the same definitions, and the four-fermion operators of classes 18–21.
 - **Hermitian conjugates:** operators that enter as O + h.c. are marked `(* + h.c. *)`.
 - **Redundant operators:** `Oe4B2` and `Olq3G4` are kept commented out, with the reason.
 - **Format:** only operator definitions, without FeynRules model conveniences.

@@ -10,10 +10,10 @@
 NotebookFileLineBreakTest
 NotebookFileLineBreakTest
 NotebookDataPosition[       158,          7]
-NotebookDataLength[   4192858,     108148]
-NotebookOptionsPosition[   4191257,     108123]
-NotebookOutlinePosition[   4191527,     108136]
-CellTagsIndexPosition[   4191484,     108133]
+NotebookDataLength[   4193064,     108150]
+NotebookOptionsPosition[   4191463,     108125]
+NotebookOutlinePosition[   4191733,     108138]
+CellTagsIndexPosition[   4191690,     108135]
 WindowFrame->Normal*)
 
 (* Beginning of Notebook Content *)
@@ -32,16 +32,18 @@ Conventions: L_SM contains mu^2 |phi|^2 - lambda |phi|^4 - (YE lbar phi e + \
 YD qbar phi d + YU qbar phi~ u + h.c.), D_mu = d_mu - i g A_mu, eps^{0123} = \
 +1 with X~_{mu nu} = 1/2 eps_{mu nu rho sigma} X^{rho sigma} (opposite to \
 Murphy's eps_{0123} = +1: coefficients of operators with one dual field \
-strength change sign in Murphy's convention). All operators are defined in \
-basis.fr. a..[f1, f2] (physical) and r..[f1, f2] (redundant) are the \
-coefficients of the dimension-8 two-fermion operators, a..bar and r..bar \
-those of the conjugate operators, a..[f1, f2, f3, f4] those of the \
-dimension-8 four-fermion operators (flavour indices in the order of the \
-fields in the definition, e.g. ae4D21, aq2e2D21, aledqB2bar); the dimension-6 \
-Warsaw coefficients are named a + Warsaw label (aeH = C_eH, aHl1 = C_Hl^(1), \
-aHud = C_Hud, ..). YEbar etc. are the complex-conjugate Yukawa matrices, \
-delta the flavour delta; f1, f2 are free flavour indices and p1, p2, .. are \
-summed.\
+strength change sign in Murphy's convention). All operators of dimensions six \
+and eight, including the redundant ones (r.., cR..), are defined in basis.fr; \
+the coefficients aH4, aYe, aYu, aYd, cK.. and cMH of renormalizable terms are \
+defined in divergencies-two-fermionic-dim8linear.nb. a..[f1, f2] (physical) \
+and r..[f1, f2] (redundant) are the coefficients of the dimension-8 \
+two-fermion operators, a..bar and r..bar those of the conjugate operators, \
+a..[f1, f2, f3, f4] those of the dimension-8 four-fermion operators (flavour \
+indices in the order of the fields in the definition, e.g. ae4D21, aq2e2D21, \
+aledqB2bar); the dimension-6 Warsaw coefficients are named a + Warsaw label \
+(aeH = C_eH, aHl1 = C_Hl^(1), aHud = C_Hud, ..). YEbar etc. are the \
+complex-conjugate Yukawa matrices, delta the flavour delta; f1, f2 are free \
+flavour indices and p1, p2, .. are summed.\
 \>", "Text"],
 
 Cell["Dimension 8", "Section"],
@@ -108135,21 +108137,21 @@ CellTagsIndex->{}
 *)
 (*NotebookFileOutline
 Notebook[{
-Cell[558, 20, 416, 7, 70, "Text",ExpressionUUID->"eeb448be-fb09-4d8f-9e5c-4de564986895"],
-Cell[977, 29, 1016, 15, 70, "Text",ExpressionUUID->"032b925d-c682-49b1-9db0-9acacc37ee00"],
-Cell[1996, 46, 30, 0, 70, "Section",ExpressionUUID->"8eb08c46-5ee6-4786-9128-02f2bf375d82"],
-Cell[2029, 48, 239, 4, 70, "Text",ExpressionUUID->"69073a9f-1f15-4fd9-92dc-de86ab17a214"],
-Cell[2271, 54, 3890210, 100271, 70, "Input",ExpressionUUID->"d0f54be2-3ee3-40e2-bb3b-febc52f44e41"],
-Cell[3892484, 100327, 68, 0, 70, "Section",ExpressionUUID->"9222e7dd-3785-42d2-85d7-49c3aa3a2271"],
-Cell[3892555, 100329, 590, 9, 70, "Text",ExpressionUUID->"33c2c3b7-da4f-4c4b-9904-e7d067af3f20"],
-Cell[3893148, 100340, 206763, 5296, 70, "Input",ExpressionUUID->"cb581c10-04db-4177-b917-eb664bc83634"],
-Cell[4099914, 105638, 8090, 215, 70, "Input",ExpressionUUID->"580af249-e3e6-418f-a71c-166e4f2e8546"],
-Cell[4108007, 105855, 44, 0, 70, "Section",ExpressionUUID->"7a62df04-3d18-4102-8c59-9cc0e60231b4"],
-Cell[4108054, 105857, 471, 7, 70, "Text",ExpressionUUID->"6a48293a-3ed1-4237-829a-a9c176c3fd6d"],
-Cell[4108528, 105866, 81743, 2232, 70, "Input",ExpressionUUID->"497b6a03-7d20-49c3-a85a-2129b43aee2c"],
-Cell[4190274, 108100, 26, 0, 70, "Section",ExpressionUUID->"d4f2b959-face-45b4-9c69-8f2f8ce71401"],
-Cell[4190303, 108102, 277, 5, 70, "Text",ExpressionUUID->"c5ed510f-d0a0-4864-8396-15b6b6e59b7e"],
-Cell[4190583, 108109, 670, 12, 70, "Input",ExpressionUUID->"b80d5b80-689e-4840-b670-d7ae6ed80db7"]
+Cell[558, 20, 416, 7, 70, "Text",ExpressionUUID->"eaf273f6-0767-4e80-8543-2f593b481866"],
+Cell[977, 29, 1222, 17, 70, "Text",ExpressionUUID->"6e7cf5b6-74c9-4a61-b44c-7d898788fd37"],
+Cell[2202, 48, 30, 0, 70, "Section",ExpressionUUID->"4d59ecd2-4c59-45ec-99bc-649edf65c2b8"],
+Cell[2235, 50, 239, 4, 70, "Text",ExpressionUUID->"0912be3f-e512-4438-8b77-2b0ae3f5067f"],
+Cell[2477, 56, 3890210, 100271, 70, "Input",ExpressionUUID->"aa3dccab-2303-4af2-b917-07e55bdc314e"],
+Cell[3892690, 100329, 68, 0, 70, "Section",ExpressionUUID->"50c574ee-e070-45f8-b9ab-2273961f8b3b"],
+Cell[3892761, 100331, 590, 9, 70, "Text",ExpressionUUID->"71b06f5e-f159-4946-a279-db78d0392c71"],
+Cell[3893354, 100342, 206763, 5296, 70, "Input",ExpressionUUID->"4559a265-6b26-4f4a-bed8-40e9032f96a7"],
+Cell[4100120, 105640, 8090, 215, 70, "Input",ExpressionUUID->"2d0492c3-c13a-4de0-a9d7-5665c0b77b1e"],
+Cell[4108213, 105857, 44, 0, 70, "Section",ExpressionUUID->"31637adc-8d7d-41ed-acee-6914fa80e2af"],
+Cell[4108260, 105859, 471, 7, 70, "Text",ExpressionUUID->"54f866ef-9163-4d73-87b4-a40db5238bbf"],
+Cell[4108734, 105868, 81743, 2232, 70, "Input",ExpressionUUID->"4a4c46de-5313-42fd-9e73-1c891ad5c3eb"],
+Cell[4190480, 108102, 26, 0, 70, "Section",ExpressionUUID->"16c73846-c827-4108-9864-453ab88336ca"],
+Cell[4190509, 108104, 277, 5, 70, "Text",ExpressionUUID->"15b60e8c-c001-4f84-b379-d00e725c0591"],
+Cell[4190789, 108111, 670, 12, 70, "Input",ExpressionUUID->"41af61eb-c46a-4db3-bbbc-10f0a533cea4"]
 }
 ]
 *)

@@ -10,10 +10,10 @@
 NotebookFileLineBreakTest
 NotebookFileLineBreakTest
 NotebookDataPosition[       158,          7]
-NotebookDataLength[  16915597,     432947]
-NotebookOptionsPosition[  16913375,     432916]
-NotebookOutlinePosition[  16913645,     432929]
-CellTagsIndexPosition[  16913602,     432926]
+NotebookDataLength[  16915749,     432950]
+NotebookOptionsPosition[  16913526,     432919]
+NotebookOutlinePosition[  16913796,     432932]
+CellTagsIndexPosition[  16913753,     432929]
 WindowFrame->Normal*)
 
 (* Beginning of Notebook Content *)
@@ -34,16 +34,18 @@ Conventions: L_SM contains mu^2 |phi|^2 - lambda |phi|^4 - (YE lbar phi e + \
 YD qbar phi d + YU qbar phi~ u + h.c.), D_mu = d_mu - i g A_mu, eps^{0123} = \
 +1 with X~_{mu nu} = 1/2 eps_{mu nu rho sigma} X^{rho sigma} (opposite to \
 Murphy's eps_{0123} = +1: coefficients of operators with one dual field \
-strength change sign in Murphy's convention). All operators are defined in \
-basis.fr. a..[f1, f2] (physical) and r..[f1, f2] (redundant) are the \
-coefficients of the dimension-8 two-fermion operators, a..bar and r..bar \
-those of the conjugate operators, a..[f1, f2, f3, f4] those of the \
-dimension-8 four-fermion operators (flavour indices in the order of the \
-fields in the definition, e.g. ae4D21, aq2e2D21, aledqB2bar); the dimension-6 \
-Warsaw coefficients are named a + Warsaw label (aeH = C_eH, aHl1 = C_Hl^(1), \
-aHud = C_Hud, ..). YEbar etc. are the complex-conjugate Yukawa matrices, \
-delta the flavour delta; f1, f2 are free flavour indices and p1, p2, .. are \
-summed.\
+strength change sign in Murphy's convention). All operators of dimensions six \
+and eight, including the redundant ones (r.., cR..), are defined in basis.fr; \
+the coefficients aH4, aYe, aYu, aYd, cK.. and cMH of renormalizable terms are \
+defined in divergencies-two-fermionic-dim8linear.nb. a..[f1, f2] (physical) \
+and r..[f1, f2] (redundant) are the coefficients of the dimension-8 \
+two-fermion operators, a..bar and r..bar those of the conjugate operators, \
+a..[f1, f2, f3, f4] those of the dimension-8 four-fermion operators (flavour \
+indices in the order of the fields in the definition, e.g. ae4D21, aq2e2D21, \
+aledqB2bar); the dimension-6 Warsaw coefficients are named a + Warsaw label \
+(aeH = C_eH, aHl1 = C_Hl^(1), aHud = C_Hud, ..). YEbar etc. are the \
+complex-conjugate Yukawa matrices, delta the flavour delta; f1, f2 are free \
+flavour indices and p1, p2, .. are summed.\
 \>", "Text"],
 
 Cell["Bosonic and two-fermion operators: dimension-8 Green's basis", "Section"],
@@ -12084,20 +12086,6 @@ Cell[BoxData[
         RowBox[{"32", " ", 
          SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "-", 
        FractionBox[
-        RowBox[{"3", " ", "aB2H42", " ", 
-         SuperscriptBox["g1", "2"], " ", 
-         RowBox[{"IndexDelta", "[", 
-          RowBox[{"f1", ",", "f2"}], "]"}]}], 
-        RowBox[{"4", " ", 
-         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "+", 
-       FractionBox[
-        RowBox[{"3", " ", "aBH4D22", " ", 
-         SuperscriptBox["g1", "3"], " ", 
-         RowBox[{"IndexDelta", "[", 
-          RowBox[{"f1", ",", "f2"}], "]"}]}], 
-        RowBox[{"32", " ", 
-         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "-", 
-       FractionBox[
         RowBox[{"9", " ", "\[ImaginaryI]", " ", "g1", " ", 
          RowBox[{"aleBH31bar", "[", 
           RowBox[{"p1", ",", "f1"}], "]"}], " ", 
@@ -12674,6 +12662,20 @@ Cell[BoxData[
          RowBox[{"YEbar", "[", 
           RowBox[{"p4", ",", "p3"}], "]"}]}], 
         RowBox[{"32", " ", 
+         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "-", 
+       FractionBox[
+        RowBox[{"3", " ", "aB2H42", " ", 
+         SuperscriptBox["g1", "2"], " ", 
+         RowBox[{"\[Delta]", "[", 
+          RowBox[{"f1", ",", "f2"}], "]"}]}], 
+        RowBox[{"4", " ", 
+         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "+", 
+       FractionBox[
+        RowBox[{"3", " ", "aBH4D22", " ", 
+         SuperscriptBox["g1", "3"], " ", 
+         RowBox[{"\[Delta]", "[", 
+          RowBox[{"f1", ",", "f2"}], "]"}]}], 
+        RowBox[{"32", " ", 
          SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]]}]}], ",", 
      RowBox[{
       RowBox[{"re2H4D3", "[", 
@@ -13123,13 +13125,6 @@ Cell[BoxData[
         RowBox[{"9", " ", 
          SuperscriptBox["g2", "3"], " ", 
          RowBox[{"al2WH2D8", "[", 
-          RowBox[{"f1", ",", "f2"}], "]"}]}], 
-        RowBox[{"64", " ", 
-         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "+", 
-       FractionBox[
-        RowBox[{"3", " ", "aWH4D24", " ", 
-         SuperscriptBox["g2", "3"], " ", 
-         RowBox[{"IndexDelta", "[", 
           RowBox[{"f1", ",", "f2"}], "]"}]}], 
         RowBox[{"64", " ", 
          SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "-", 
@@ -14156,6 +14151,13 @@ Cell[BoxData[
          RowBox[{"YUbar", "[", 
           RowBox[{"p1", ",", "p2"}], "]"}]}], 
         RowBox[{"8", " ", 
+         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "+", 
+       FractionBox[
+        RowBox[{"3", " ", "aWH4D24", " ", 
+         SuperscriptBox["g2", "3"], " ", 
+         RowBox[{"\[Delta]", "[", 
+          RowBox[{"f1", ",", "f2"}], "]"}]}], 
+        RowBox[{"64", " ", 
          SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]]}]}], ",", 
      RowBox[{
       RowBox[{"al2H4D2", "[", 
@@ -14384,13 +14386,6 @@ Cell[BoxData[
          RowBox[{"al2WH2D8", "[", 
           RowBox[{"f1", ",", "f2"}], "]"}]}], 
         RowBox[{"128", " ", 
-         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "-", 
-       FractionBox[
-        RowBox[{"3", " ", "aWH4D21", " ", 
-         SuperscriptBox["g2", "3"], " ", 
-         RowBox[{"IndexDelta", "[", 
-          RowBox[{"f1", ",", "f2"}], "]"}]}], 
-        RowBox[{"256", " ", 
          SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "-", 
        FractionBox[
         RowBox[{"3", " ", 
@@ -15359,6 +15354,13 @@ Cell[BoxData[
          RowBox[{"YUbar", "[", 
           RowBox[{"p1", ",", "p2"}], "]"}]}], 
         RowBox[{"8", " ", 
+         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "-", 
+       FractionBox[
+        RowBox[{"3", " ", "aWH4D21", " ", 
+         SuperscriptBox["g2", "3"], " ", 
+         RowBox[{"\[Delta]", "[", 
+          RowBox[{"f1", ",", "f2"}], "]"}]}], 
+        RowBox[{"256", " ", 
          SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]]}]}], ",", 
      RowBox[{
       RowBox[{"al2H4D3", "[", 
@@ -15478,27 +15480,6 @@ Cell[BoxData[
          RowBox[{"al2WH2D9", "[", 
           RowBox[{"f1", ",", "f2"}], "]"}]}], 
         RowBox[{"32", " ", 
-         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "+", 
-       FractionBox[
-        RowBox[{"3", " ", "aWH4D22", " ", 
-         SuperscriptBox["g1", "2"], " ", "g2", " ", 
-         RowBox[{"IndexDelta", "[", 
-          RowBox[{"f1", ",", "f2"}], "]"}]}], 
-        RowBox[{"256", " ", 
-         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "+", 
-       FractionBox[
-        RowBox[{"3", " ", "aBH4D22", " ", "g1", " ", 
-         SuperscriptBox["g2", "2"], " ", 
-         RowBox[{"IndexDelta", "[", 
-          RowBox[{"f1", ",", "f2"}], "]"}]}], 
-        RowBox[{"256", " ", 
-         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "+", 
-       FractionBox[
-        RowBox[{"3", " ", "aWH4D23", " ", 
-         SuperscriptBox["g2", "3"], " ", 
-         RowBox[{"IndexDelta", "[", 
-          RowBox[{"f1", ",", "f2"}], "]"}]}], 
-        RowBox[{"128", " ", 
          SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "-", 
        FractionBox[
         RowBox[{"3", " ", 
@@ -16567,6 +16548,27 @@ Cell[BoxData[
          RowBox[{"YUbar", "[", 
           RowBox[{"p1", ",", "p2"}], "]"}]}], 
         RowBox[{"8", " ", 
+         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "+", 
+       FractionBox[
+        RowBox[{"3", " ", "aWH4D22", " ", 
+         SuperscriptBox["g1", "2"], " ", "g2", " ", 
+         RowBox[{"\[Delta]", "[", 
+          RowBox[{"f1", ",", "f2"}], "]"}]}], 
+        RowBox[{"256", " ", 
+         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "+", 
+       FractionBox[
+        RowBox[{"3", " ", "aBH4D22", " ", "g1", " ", 
+         SuperscriptBox["g2", "2"], " ", 
+         RowBox[{"\[Delta]", "[", 
+          RowBox[{"f1", ",", "f2"}], "]"}]}], 
+        RowBox[{"256", " ", 
+         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "+", 
+       FractionBox[
+        RowBox[{"3", " ", "aWH4D23", " ", 
+         SuperscriptBox["g2", "3"], " ", 
+         RowBox[{"\[Delta]", "[", 
+          RowBox[{"f1", ",", "f2"}], "]"}]}], 
+        RowBox[{"128", " ", 
          SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]]}]}], ",", 
      RowBox[{
       RowBox[{"al2H4D4", "[", 
@@ -16816,20 +16818,6 @@ Cell[BoxData[
          RowBox[{"al2WH2D8", "[", 
           RowBox[{"f1", ",", "f2"}], "]"}]}], 
         RowBox[{"128", " ", 
-         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "+", 
-       FractionBox[
-        RowBox[{"3", " ", "aWH4D24", " ", 
-         SuperscriptBox["g1", "2"], " ", "g2", " ", 
-         RowBox[{"IndexDelta", "[", 
-          RowBox[{"f1", ",", "f2"}], "]"}]}], 
-        RowBox[{"128", " ", 
-         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "-", 
-       FractionBox[
-        RowBox[{"3", " ", "aWH4D21", " ", 
-         SuperscriptBox["g2", "3"], " ", 
-         RowBox[{"IndexDelta", "[", 
-          RowBox[{"f1", ",", "f2"}], "]"}]}], 
-        RowBox[{"256", " ", 
          SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "-", 
        FractionBox[
         RowBox[{"3", " ", 
@@ -17922,6 +17910,20 @@ Cell[BoxData[
          RowBox[{"YUbar", "[", 
           RowBox[{"p1", ",", "p2"}], "]"}]}], 
         RowBox[{"8", " ", 
+         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "+", 
+       FractionBox[
+        RowBox[{"3", " ", "aWH4D24", " ", 
+         SuperscriptBox["g1", "2"], " ", "g2", " ", 
+         RowBox[{"\[Delta]", "[", 
+          RowBox[{"f1", ",", "f2"}], "]"}]}], 
+        RowBox[{"128", " ", 
+         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "-", 
+       FractionBox[
+        RowBox[{"3", " ", "aWH4D21", " ", 
+         SuperscriptBox["g2", "3"], " ", 
+         RowBox[{"\[Delta]", "[", 
+          RowBox[{"f1", ",", "f2"}], "]"}]}], 
+        RowBox[{"256", " ", 
          SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]]}]}], ",", 
      RowBox[{
       RowBox[{"rl2H4D5", "[", 
@@ -17967,41 +17969,6 @@ Cell[BoxData[
          RowBox[{"al2WH2D6", "[", 
           RowBox[{"f1", ",", "f2"}], "]"}]}], 
         RowBox[{"64", " ", 
-         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "+", 
-       FractionBox[
-        RowBox[{"3", " ", "aB2H42", " ", 
-         SuperscriptBox["g1", "2"], " ", 
-         RowBox[{"IndexDelta", "[", 
-          RowBox[{"f1", ",", "f2"}], "]"}]}], 
-        RowBox[{"16", " ", 
-         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "-", 
-       FractionBox[
-        RowBox[{"3", " ", "aBH4D22", " ", 
-         SuperscriptBox["g1", "3"], " ", 
-         RowBox[{"IndexDelta", "[", 
-          RowBox[{"f1", ",", "f2"}], "]"}]}], 
-        RowBox[{"128", " ", 
-         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "+", 
-       FractionBox[
-        RowBox[{"9", " ", "aW2H42", " ", 
-         SuperscriptBox["g2", "2"], " ", 
-         RowBox[{"IndexDelta", "[", 
-          RowBox[{"f1", ",", "f2"}], "]"}]}], 
-        RowBox[{"16", " ", 
-         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "+", 
-       FractionBox[
-        RowBox[{"3", " ", "aW2H44", " ", 
-         SuperscriptBox["g2", "2"], " ", 
-         RowBox[{"IndexDelta", "[", 
-          RowBox[{"f1", ",", "f2"}], "]"}]}], 
-        RowBox[{"16", " ", 
-         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "-", 
-       FractionBox[
-        RowBox[{"9", " ", "aWH4D22", " ", 
-         SuperscriptBox["g2", "3"], " ", 
-         RowBox[{"IndexDelta", "[", 
-          RowBox[{"f1", ",", "f2"}], "]"}]}], 
-        RowBox[{"128", " ", 
          SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "+", 
        FractionBox[
         RowBox[{"3", " ", "\[ImaginaryI]", " ", "\[Lambda]", " ", 
@@ -19089,6 +19056,41 @@ Cell[BoxData[
           RowBox[{"f2", ",", "p2"}], "]"}], " ", 
          RowBox[{"YEbar", "[", 
           RowBox[{"p3", ",", "p4"}], "]"}]}], 
+        RowBox[{"128", " ", 
+         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "+", 
+       FractionBox[
+        RowBox[{"3", " ", "aB2H42", " ", 
+         SuperscriptBox["g1", "2"], " ", 
+         RowBox[{"\[Delta]", "[", 
+          RowBox[{"f1", ",", "f2"}], "]"}]}], 
+        RowBox[{"16", " ", 
+         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "-", 
+       FractionBox[
+        RowBox[{"3", " ", "aBH4D22", " ", 
+         SuperscriptBox["g1", "3"], " ", 
+         RowBox[{"\[Delta]", "[", 
+          RowBox[{"f1", ",", "f2"}], "]"}]}], 
+        RowBox[{"128", " ", 
+         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "+", 
+       FractionBox[
+        RowBox[{"9", " ", "aW2H42", " ", 
+         SuperscriptBox["g2", "2"], " ", 
+         RowBox[{"\[Delta]", "[", 
+          RowBox[{"f1", ",", "f2"}], "]"}]}], 
+        RowBox[{"16", " ", 
+         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "+", 
+       FractionBox[
+        RowBox[{"3", " ", "aW2H44", " ", 
+         SuperscriptBox["g2", "2"], " ", 
+         RowBox[{"\[Delta]", "[", 
+          RowBox[{"f1", ",", "f2"}], "]"}]}], 
+        RowBox[{"16", " ", 
+         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "-", 
+       FractionBox[
+        RowBox[{"9", " ", "aWH4D22", " ", 
+         SuperscriptBox["g2", "3"], " ", 
+         RowBox[{"\[Delta]", "[", 
+          RowBox[{"f1", ",", "f2"}], "]"}]}], 
         RowBox[{"128", " ", 
          SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]]}]}], ",", 
      RowBox[{
@@ -20363,33 +20365,6 @@ Cell[BoxData[
          RowBox[{"al2WH2D9", "[", 
           RowBox[{"f1", ",", "f2"}], "]"}]}], 
         RowBox[{"32", " ", 
-         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "+", 
-       FractionBox[
-        RowBox[{"3", " ", "aWBH42", " ", "g1", " ", "g2", " ", 
-         RowBox[{"IndexDelta", "[", 
-          RowBox[{"f1", ",", "f2"}], "]"}]}], 
-        RowBox[{"32", " ", 
-         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "-", 
-       FractionBox[
-        RowBox[{"3", " ", "aWH4D22", " ", 
-         SuperscriptBox["g1", "2"], " ", "g2", " ", 
-         RowBox[{"IndexDelta", "[", 
-          RowBox[{"f1", ",", "f2"}], "]"}]}], 
-        RowBox[{"256", " ", 
-         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "-", 
-       FractionBox[
-        RowBox[{"3", " ", "aBH4D22", " ", "g1", " ", 
-         SuperscriptBox["g2", "2"], " ", 
-         RowBox[{"IndexDelta", "[", 
-          RowBox[{"f1", ",", "f2"}], "]"}]}], 
-        RowBox[{"256", " ", 
-         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "+", 
-       FractionBox[
-        RowBox[{"3", " ", "aWH4D23", " ", 
-         SuperscriptBox["g2", "3"], " ", 
-         RowBox[{"IndexDelta", "[", 
-          RowBox[{"f1", ",", "f2"}], "]"}]}], 
-        RowBox[{"256", " ", 
          SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "-", 
        FractionBox[
         RowBox[{"3", " ", "\[ImaginaryI]", " ", "\[Lambda]", " ", 
@@ -21440,6 +21415,33 @@ Cell[BoxData[
          RowBox[{"YEbar", "[", 
           RowBox[{"p3", ",", "p4"}], "]"}]}], 
         RowBox[{"256", " ", 
+         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "+", 
+       FractionBox[
+        RowBox[{"3", " ", "aWBH42", " ", "g1", " ", "g2", " ", 
+         RowBox[{"\[Delta]", "[", 
+          RowBox[{"f1", ",", "f2"}], "]"}]}], 
+        RowBox[{"32", " ", 
+         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "-", 
+       FractionBox[
+        RowBox[{"3", " ", "aWH4D22", " ", 
+         SuperscriptBox["g1", "2"], " ", "g2", " ", 
+         RowBox[{"\[Delta]", "[", 
+          RowBox[{"f1", ",", "f2"}], "]"}]}], 
+        RowBox[{"256", " ", 
+         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "-", 
+       FractionBox[
+        RowBox[{"3", " ", "aBH4D22", " ", "g1", " ", 
+         SuperscriptBox["g2", "2"], " ", 
+         RowBox[{"\[Delta]", "[", 
+          RowBox[{"f1", ",", "f2"}], "]"}]}], 
+        RowBox[{"256", " ", 
+         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "+", 
+       FractionBox[
+        RowBox[{"3", " ", "aWH4D23", " ", 
+         SuperscriptBox["g2", "3"], " ", 
+         RowBox[{"\[Delta]", "[", 
+          RowBox[{"f1", ",", "f2"}], "]"}]}], 
+        RowBox[{"256", " ", 
          SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]]}]}], ",", 
      RowBox[{
       RowBox[{"au2H4D1", "[", 
@@ -22426,27 +22428,6 @@ Cell[BoxData[
          RowBox[{"au2WH2D3", "[", 
           RowBox[{"f1", ",", "f2"}], "]"}]}], 
         RowBox[{"32", " ", 
-         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "-", 
-       FractionBox[
-        RowBox[{"aB2H42", " ", 
-         SuperscriptBox["g1", "2"], " ", 
-         RowBox[{"IndexDelta", "[", 
-          RowBox[{"f1", ",", "f2"}], "]"}]}], 
-        RowBox[{"3", " ", 
-         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "+", 
-       FractionBox[
-        RowBox[{"aBH4D22", " ", 
-         SuperscriptBox["g1", "3"], " ", 
-         RowBox[{"IndexDelta", "[", 
-          RowBox[{"f1", ",", "f2"}], "]"}]}], 
-        RowBox[{"24", " ", 
-         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "-", 
-       FractionBox[
-        RowBox[{"aG2H42", " ", 
-         SuperscriptBox["gs", "2"], " ", 
-         RowBox[{"IndexDelta", "[", 
-          RowBox[{"f1", ",", "f2"}], "]"}]}], 
-        RowBox[{
          SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "+", 
        FractionBox[
         RowBox[{"7", " ", "\[ImaginaryI]", " ", "g1", " ", 
@@ -23267,6 +23248,27 @@ Cell[BoxData[
          RowBox[{"YUbar", "[", 
           RowBox[{"p4", ",", "p3"}], "]"}]}], 
         RowBox[{"64", " ", 
+         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "-", 
+       FractionBox[
+        RowBox[{"aB2H42", " ", 
+         SuperscriptBox["g1", "2"], " ", 
+         RowBox[{"\[Delta]", "[", 
+          RowBox[{"f1", ",", "f2"}], "]"}]}], 
+        RowBox[{"3", " ", 
+         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "+", 
+       FractionBox[
+        RowBox[{"aBH4D22", " ", 
+         SuperscriptBox["g1", "3"], " ", 
+         RowBox[{"\[Delta]", "[", 
+          RowBox[{"f1", ",", "f2"}], "]"}]}], 
+        RowBox[{"24", " ", 
+         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "-", 
+       FractionBox[
+        RowBox[{"aG2H42", " ", 
+         SuperscriptBox["gs", "2"], " ", 
+         RowBox[{"\[Delta]", "[", 
+          RowBox[{"f1", ",", "f2"}], "]"}]}], 
+        RowBox[{
          SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]]}]}], ",", 
      RowBox[{
       RowBox[{"ru2H4D3", "[", 
@@ -24547,27 +24549,6 @@ Cell[BoxData[
         RowBox[{"32", " ", 
          SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "-", 
        FractionBox[
-        RowBox[{"aB2H42", " ", 
-         SuperscriptBox["g1", "2"], " ", 
-         RowBox[{"IndexDelta", "[", 
-          RowBox[{"f1", ",", "f2"}], "]"}]}], 
-        RowBox[{"12", " ", 
-         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "+", 
-       FractionBox[
-        RowBox[{"aBH4D22", " ", 
-         SuperscriptBox["g1", "3"], " ", 
-         RowBox[{"IndexDelta", "[", 
-          RowBox[{"f1", ",", "f2"}], "]"}]}], 
-        RowBox[{"96", " ", 
-         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "-", 
-       FractionBox[
-        RowBox[{"aG2H42", " ", 
-         SuperscriptBox["gs", "2"], " ", 
-         RowBox[{"IndexDelta", "[", 
-          RowBox[{"f1", ",", "f2"}], "]"}]}], 
-        RowBox[{
-         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "-", 
-       FractionBox[
         RowBox[{"5", " ", "\[ImaginaryI]", " ", "g1", " ", 
          RowBox[{"aqdBH31bar", "[", 
           RowBox[{"p1", ",", "f1"}], "]"}], " ", 
@@ -25364,6 +25345,27 @@ Cell[BoxData[
          RowBox[{"YUbar", "[", 
           RowBox[{"p4", ",", "p3"}], "]"}]}], 
         RowBox[{"32", " ", 
+         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "-", 
+       FractionBox[
+        RowBox[{"aB2H42", " ", 
+         SuperscriptBox["g1", "2"], " ", 
+         RowBox[{"\[Delta]", "[", 
+          RowBox[{"f1", ",", "f2"}], "]"}]}], 
+        RowBox[{"12", " ", 
+         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "+", 
+       FractionBox[
+        RowBox[{"aBH4D22", " ", 
+         SuperscriptBox["g1", "3"], " ", 
+         RowBox[{"\[Delta]", "[", 
+          RowBox[{"f1", ",", "f2"}], "]"}]}], 
+        RowBox[{"96", " ", 
+         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "-", 
+       FractionBox[
+        RowBox[{"aG2H42", " ", 
+         SuperscriptBox["gs", "2"], " ", 
+         RowBox[{"\[Delta]", "[", 
+          RowBox[{"f1", ",", "f2"}], "]"}]}], 
+        RowBox[{
          SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]]}]}], ",", 
      RowBox[{
       RowBox[{"rd2H4D3", "[", 
@@ -27593,13 +27595,6 @@ Cell[BoxData[
          RowBox[{"aq2WH2D8", "[", 
           RowBox[{"f1", ",", "f2"}], "]"}]}], 
         RowBox[{"64", " ", 
-         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "+", 
-       FractionBox[
-        RowBox[{"3", " ", "aWH4D24", " ", 
-         SuperscriptBox["g2", "3"], " ", 
-         RowBox[{"IndexDelta", "[", 
-          RowBox[{"f1", ",", "f2"}], "]"}]}], 
-        RowBox[{"64", " ", 
          SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "-", 
        FractionBox[
         RowBox[{"g1", " ", 
@@ -29810,6 +29805,13 @@ Cell[BoxData[
          RowBox[{"YUbar", "[", 
           RowBox[{"p3", ",", "p4"}], "]"}]}], 
         RowBox[{"128", " ", 
+         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "+", 
+       FractionBox[
+        RowBox[{"3", " ", "aWH4D24", " ", 
+         SuperscriptBox["g2", "3"], " ", 
+         RowBox[{"\[Delta]", "[", 
+          RowBox[{"f1", ",", "f2"}], "]"}]}], 
+        RowBox[{"64", " ", 
          SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]]}]}], ",", 
      RowBox[{
       RowBox[{"aq2H4D2", "[", 
@@ -30040,13 +30042,6 @@ Cell[BoxData[
         RowBox[{"128", " ", 
          SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "-", 
        FractionBox[
-        RowBox[{"3", " ", "aWH4D21", " ", 
-         SuperscriptBox["g2", "3"], " ", 
-         RowBox[{"IndexDelta", "[", 
-          RowBox[{"f1", ",", "f2"}], "]"}]}], 
-        RowBox[{"256", " ", 
-         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "-", 
-       FractionBox[
         RowBox[{"g1", " ", 
          RowBox[{"aqdBH31bar", "[", 
           RowBox[{"f2", ",", "p1"}], "]"}], " ", 
@@ -32142,6 +32137,13 @@ Cell[BoxData[
           RowBox[{"f2", ",", "p2"}], "]"}], " ", 
          RowBox[{"YUbar", "[", 
           RowBox[{"p3", ",", "p4"}], "]"}]}], 
+        RowBox[{"256", " ", 
+         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "-", 
+       FractionBox[
+        RowBox[{"3", " ", "aWH4D21", " ", 
+         SuperscriptBox["g2", "3"], " ", 
+         RowBox[{"\[Delta]", "[", 
+          RowBox[{"f1", ",", "f2"}], "]"}]}], 
         RowBox[{"256", " ", 
          SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]]}]}], ",", 
      RowBox[{
@@ -32265,27 +32267,6 @@ Cell[BoxData[
         RowBox[{"32", " ", 
          SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "-", 
        FractionBox[
-        RowBox[{"aWH4D22", " ", 
-         SuperscriptBox["g1", "2"], " ", "g2", " ", 
-         RowBox[{"IndexDelta", "[", 
-          RowBox[{"f1", ",", "f2"}], "]"}]}], 
-        RowBox[{"256", " ", 
-         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "-", 
-       FractionBox[
-        RowBox[{"aBH4D22", " ", "g1", " ", 
-         SuperscriptBox["g2", "2"], " ", 
-         RowBox[{"IndexDelta", "[", 
-          RowBox[{"f1", ",", "f2"}], "]"}]}], 
-        RowBox[{"256", " ", 
-         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "+", 
-       FractionBox[
-        RowBox[{"3", " ", "aWH4D23", " ", 
-         SuperscriptBox["g2", "3"], " ", 
-         RowBox[{"IndexDelta", "[", 
-          RowBox[{"f1", ",", "f2"}], "]"}]}], 
-        RowBox[{"128", " ", 
-         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "-", 
-       FractionBox[
         RowBox[{"\[ImaginaryI]", " ", "g1", " ", 
          RowBox[{"aqdBH31bar", "[", 
           RowBox[{"f2", ",", "p1"}], "]"}], " ", 
@@ -34774,6 +34755,27 @@ Cell[BoxData[
          RowBox[{"YUbar", "[", 
           RowBox[{"p3", ",", "p4"}], "]"}]}], 
         RowBox[{"256", " ", 
+         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "-", 
+       FractionBox[
+        RowBox[{"aWH4D22", " ", 
+         SuperscriptBox["g1", "2"], " ", "g2", " ", 
+         RowBox[{"\[Delta]", "[", 
+          RowBox[{"f1", ",", "f2"}], "]"}]}], 
+        RowBox[{"256", " ", 
+         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "-", 
+       FractionBox[
+        RowBox[{"aBH4D22", " ", "g1", " ", 
+         SuperscriptBox["g2", "2"], " ", 
+         RowBox[{"\[Delta]", "[", 
+          RowBox[{"f1", ",", "f2"}], "]"}]}], 
+        RowBox[{"256", " ", 
+         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "+", 
+       FractionBox[
+        RowBox[{"3", " ", "aWH4D23", " ", 
+         SuperscriptBox["g2", "3"], " ", 
+         RowBox[{"\[Delta]", "[", 
+          RowBox[{"f1", ",", "f2"}], "]"}]}], 
+        RowBox[{"128", " ", 
          SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]]}]}], ",", 
      RowBox[{
       RowBox[{"aq2H4D4", "[", 
@@ -35025,20 +35027,6 @@ Cell[BoxData[
         RowBox[{"128", " ", 
          SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "-", 
        FractionBox[
-        RowBox[{"aWH4D24", " ", 
-         SuperscriptBox["g1", "2"], " ", "g2", " ", 
-         RowBox[{"IndexDelta", "[", 
-          RowBox[{"f1", ",", "f2"}], "]"}]}], 
-        RowBox[{"128", " ", 
-         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "-", 
-       FractionBox[
-        RowBox[{"3", " ", "aWH4D21", " ", 
-         SuperscriptBox["g2", "3"], " ", 
-         RowBox[{"IndexDelta", "[", 
-          RowBox[{"f1", ",", "f2"}], "]"}]}], 
-        RowBox[{"256", " ", 
-         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "-", 
-       FractionBox[
         RowBox[{"g1", " ", 
          RowBox[{"aqdBH31bar", "[", 
           RowBox[{"f2", ",", "p1"}], "]"}], " ", 
@@ -37575,6 +37563,20 @@ Cell[BoxData[
          RowBox[{"YUbar", "[", 
           RowBox[{"p3", ",", "p4"}], "]"}]}], 
         RowBox[{"256", " ", 
+         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "-", 
+       FractionBox[
+        RowBox[{"aWH4D24", " ", 
+         SuperscriptBox["g1", "2"], " ", "g2", " ", 
+         RowBox[{"\[Delta]", "[", 
+          RowBox[{"f1", ",", "f2"}], "]"}]}], 
+        RowBox[{"128", " ", 
+         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "-", 
+       FractionBox[
+        RowBox[{"3", " ", "aWH4D21", " ", 
+         SuperscriptBox["g2", "3"], " ", 
+         RowBox[{"\[Delta]", "[", 
+          RowBox[{"f1", ",", "f2"}], "]"}]}], 
+        RowBox[{"256", " ", 
          SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]]}]}], ",", 
      RowBox[{
       RowBox[{"rq2H4D5", "[", 
@@ -37620,48 +37622,6 @@ Cell[BoxData[
          RowBox[{"aq2WH2D6", "[", 
           RowBox[{"f1", ",", "f2"}], "]"}]}], 
         RowBox[{"64", " ", 
-         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "+", 
-       FractionBox[
-        RowBox[{"aB2H42", " ", 
-         SuperscriptBox["g1", "2"], " ", 
-         RowBox[{"IndexDelta", "[", 
-          RowBox[{"f1", ",", "f2"}], "]"}]}], 
-        RowBox[{"48", " ", 
-         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "-", 
-       FractionBox[
-        RowBox[{"aBH4D22", " ", 
-         SuperscriptBox["g1", "3"], " ", 
-         RowBox[{"IndexDelta", "[", 
-          RowBox[{"f1", ",", "f2"}], "]"}]}], 
-        RowBox[{"384", " ", 
-         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "+", 
-       FractionBox[
-        RowBox[{"9", " ", "aW2H42", " ", 
-         SuperscriptBox["g2", "2"], " ", 
-         RowBox[{"IndexDelta", "[", 
-          RowBox[{"f1", ",", "f2"}], "]"}]}], 
-        RowBox[{"16", " ", 
-         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "+", 
-       FractionBox[
-        RowBox[{"3", " ", "aW2H44", " ", 
-         SuperscriptBox["g2", "2"], " ", 
-         RowBox[{"IndexDelta", "[", 
-          RowBox[{"f1", ",", "f2"}], "]"}]}], 
-        RowBox[{"16", " ", 
-         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "-", 
-       FractionBox[
-        RowBox[{"9", " ", "aWH4D22", " ", 
-         SuperscriptBox["g2", "3"], " ", 
-         RowBox[{"IndexDelta", "[", 
-          RowBox[{"f1", ",", "f2"}], "]"}]}], 
-        RowBox[{"128", " ", 
-         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "+", 
-       FractionBox[
-        RowBox[{"aG2H42", " ", 
-         SuperscriptBox["gs", "2"], " ", 
-         RowBox[{"IndexDelta", "[", 
-          RowBox[{"f1", ",", "f2"}], "]"}]}], 
-        RowBox[{
          SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "-", 
        FractionBox[
         RowBox[{"\[ImaginaryI]", " ", "g1", " ", 
@@ -40062,6 +40022,48 @@ Cell[BoxData[
          RowBox[{"YUbar", "[", 
           RowBox[{"p3", ",", "p4"}], "]"}]}], 
         RowBox[{"64", " ", 
+         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "+", 
+       FractionBox[
+        RowBox[{"aB2H42", " ", 
+         SuperscriptBox["g1", "2"], " ", 
+         RowBox[{"\[Delta]", "[", 
+          RowBox[{"f1", ",", "f2"}], "]"}]}], 
+        RowBox[{"48", " ", 
+         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "-", 
+       FractionBox[
+        RowBox[{"aBH4D22", " ", 
+         SuperscriptBox["g1", "3"], " ", 
+         RowBox[{"\[Delta]", "[", 
+          RowBox[{"f1", ",", "f2"}], "]"}]}], 
+        RowBox[{"384", " ", 
+         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "+", 
+       FractionBox[
+        RowBox[{"9", " ", "aW2H42", " ", 
+         SuperscriptBox["g2", "2"], " ", 
+         RowBox[{"\[Delta]", "[", 
+          RowBox[{"f1", ",", "f2"}], "]"}]}], 
+        RowBox[{"16", " ", 
+         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "+", 
+       FractionBox[
+        RowBox[{"3", " ", "aW2H44", " ", 
+         SuperscriptBox["g2", "2"], " ", 
+         RowBox[{"\[Delta]", "[", 
+          RowBox[{"f1", ",", "f2"}], "]"}]}], 
+        RowBox[{"16", " ", 
+         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "-", 
+       FractionBox[
+        RowBox[{"9", " ", "aWH4D22", " ", 
+         SuperscriptBox["g2", "3"], " ", 
+         RowBox[{"\[Delta]", "[", 
+          RowBox[{"f1", ",", "f2"}], "]"}]}], 
+        RowBox[{"128", " ", 
+         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "+", 
+       FractionBox[
+        RowBox[{"aG2H42", " ", 
+         SuperscriptBox["gs", "2"], " ", 
+         RowBox[{"\[Delta]", "[", 
+          RowBox[{"f1", ",", "f2"}], "]"}]}], 
+        RowBox[{
          SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]]}]}], ",", 
      RowBox[{
       RowBox[{"rq2H4D6", "[", 
@@ -42418,33 +42420,6 @@ Cell[BoxData[
          RowBox[{"aq2WH2D9", "[", 
           RowBox[{"f1", ",", "f2"}], "]"}]}], 
         RowBox[{"32", " ", 
-         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "-", 
-       FractionBox[
-        RowBox[{"aWBH42", " ", "g1", " ", "g2", " ", 
-         RowBox[{"IndexDelta", "[", 
-          RowBox[{"f1", ",", "f2"}], "]"}]}], 
-        RowBox[{"32", " ", 
-         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "+", 
-       FractionBox[
-        RowBox[{"aWH4D22", " ", 
-         SuperscriptBox["g1", "2"], " ", "g2", " ", 
-         RowBox[{"IndexDelta", "[", 
-          RowBox[{"f1", ",", "f2"}], "]"}]}], 
-        RowBox[{"256", " ", 
-         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "+", 
-       FractionBox[
-        RowBox[{"aBH4D22", " ", "g1", " ", 
-         SuperscriptBox["g2", "2"], " ", 
-         RowBox[{"IndexDelta", "[", 
-          RowBox[{"f1", ",", "f2"}], "]"}]}], 
-        RowBox[{"256", " ", 
-         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "+", 
-       FractionBox[
-        RowBox[{"3", " ", "aWH4D23", " ", 
-         SuperscriptBox["g2", "3"], " ", 
-         RowBox[{"IndexDelta", "[", 
-          RowBox[{"f1", ",", "f2"}], "]"}]}], 
-        RowBox[{"256", " ", 
          SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "+", 
        FractionBox[
         RowBox[{"\[ImaginaryI]", " ", "g1", " ", 
@@ -44769,6 +44744,33 @@ Cell[BoxData[
          RowBox[{"YUbar", "[", 
           RowBox[{"p3", ",", "p4"}], "]"}]}], 
         RowBox[{"128", " ", 
+         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "-", 
+       FractionBox[
+        RowBox[{"aWBH42", " ", "g1", " ", "g2", " ", 
+         RowBox[{"\[Delta]", "[", 
+          RowBox[{"f1", ",", "f2"}], "]"}]}], 
+        RowBox[{"32", " ", 
+         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "+", 
+       FractionBox[
+        RowBox[{"aWH4D22", " ", 
+         SuperscriptBox["g1", "2"], " ", "g2", " ", 
+         RowBox[{"\[Delta]", "[", 
+          RowBox[{"f1", ",", "f2"}], "]"}]}], 
+        RowBox[{"256", " ", 
+         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "+", 
+       FractionBox[
+        RowBox[{"aBH4D22", " ", "g1", " ", 
+         SuperscriptBox["g2", "2"], " ", 
+         RowBox[{"\[Delta]", "[", 
+          RowBox[{"f1", ",", "f2"}], "]"}]}], 
+        RowBox[{"256", " ", 
+         SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]], "+", 
+       FractionBox[
+        RowBox[{"3", " ", "aWH4D23", " ", 
+         SuperscriptBox["g2", "3"], " ", 
+         RowBox[{"\[Delta]", "[", 
+          RowBox[{"f1", ",", "f2"}], "]"}]}], 
+        RowBox[{"256", " ", 
          SuperscriptBox["\[Pi]", "2"], " ", "\[Epsilon]"}]]}]}], ",", 
      RowBox[{
       RowBox[{"aleBH31", "[", 
@@ -421272,11 +421274,12 @@ Cell["\<\
 One-loop divergences with insertions of the Higgs mass term of the \
 dimension-8 bosonic and two-fermion operators that can be generated at tree \
 level, computed off shell in the dimension-6 Green's basis of Gherardi, \
-Marzocca and Venturini (arXiv:2003.12525). In this section cR.. are the \
-coefficients of the redundant operators of that basis, with the name of the \
-operator after cR (primes written as p, pp; T for a dual field strength; \
-..bar for conjugates), and cK.., cMH those of the divergent kinetic and mass \
-terms. Dimension-6 Warsaw two-fermion coefficients (direct part):\
+Marzocca and Venturini (arXiv:2003.12525; definitions in basis.fr). In this \
+section cR.. are the coefficients of the redundant operators of that basis, \
+with the name of the operator after cR (primes written as p, pp; T for a dual \
+field strength; ..bar for conjugates), and cK.., cMH those of the divergent \
+kinetic and mass terms. Dimension-6 Warsaw two-fermion coefficients (direct \
+part):\
 \>", "Text"],
 
 Cell[BoxData[
@@ -432928,27 +432931,27 @@ CellTagsIndex->{}
 *)
 (*NotebookFileOutline
 Notebook[{
-Cell[558, 20, 567, 9, 70, "Text",ExpressionUUID->"faefe838-f10c-4778-b19a-797db95e5f69"],
-Cell[1128, 31, 1016, 15, 70, "Text",ExpressionUUID->"c3482947-b6ea-4a08-ae17-683dde51f31e"],
-Cell[2147, 48, 79, 0, 70, "Section",ExpressionUUID->"d8db955e-005c-4f47-a60e-09e77f99a2c8"],
-Cell[2229, 50, 180, 4, 70, "Text",ExpressionUUID->"8353767e-f256-4be9-bc01-fd52629663e4"],
-Cell[2412, 56, 10760965, 274715, 70, "Input",ExpressionUUID->"1d5d5d7c-5083-4cf8-81cc-e3e1b91206fd"],
-Cell[10763380, 274773, 88, 2, 70, "Section",ExpressionUUID->"10fdf147-dcd4-4ae1-b783-8116613aba52"],
-Cell[10763471, 274777, 329, 6, 70, "Text",ExpressionUUID->"5d1b22cd-c7e8-4166-9605-53fa53c9e0d0"],
-Cell[10763803, 274785, 5719712, 146459, 70, "Input",ExpressionUUID->"8d6c8096-4001-453a-a435-e131c80e9c10"],
-Cell[16483518, 421246, 444, 7, 70, "Text",ExpressionUUID->"20e7b374-702d-4104-81f6-f384f80e0dcb"],
-Cell[16483965, 421255, 632, 11, 70, "Input",ExpressionUUID->"3185f278-1f85-4026-a776-093423854635"],
-Cell[16484600, 421268, 75, 0, 70, "Section",ExpressionUUID->"ba9a5829-e1ab-41b2-a56f-97d64d21281b"],
-Cell[16484678, 421270, 616, 9, 70, "Text",ExpressionUUID->"0537cffa-a0dd-4288-89f0-d8f9a86a725e"],
-Cell[16485297, 421281, 258121, 6984, 70, "Input",ExpressionUUID->"9cda3f31-3ca1-4a9b-97f7-b2d6541a2aa5"],
-Cell[16743421, 428267, 85, 2, 70, "Text",ExpressionUUID->"8302e306-8ca8-482c-8712-1307d3ed0650"],
-Cell[16743509, 428271, 154832, 4202, 70, "Input",ExpressionUUID->"a07e0340-6d4c-44fe-b295-a8a6098a5588"],
-Cell[16898344, 432475, 131, 3, 70, "Text",ExpressionUUID->"0357396e-9da5-4d7a-9b94-a26f05ab5c79"],
-Cell[16898478, 432480, 1367, 39, 70, "Input",ExpressionUUID->"bcff87c7-33df-48ee-8860-b2fc9ba6c61f"],
-Cell[16899848, 432521, 217, 4, 70, "Text",ExpressionUUID->"34d60630-c0d1-407c-939c-d11e7696bc4f"],
-Cell[16900068, 432527, 9104, 263, 70, "Input",ExpressionUUID->"ddb4e778-a168-49e5-8504-2474660bbbb8"],
-Cell[16909175, 432792, 462, 7, 70, "Text",ExpressionUUID->"6bff5642-d867-487a-a5ce-2dec642091d7"],
-Cell[16909640, 432801, 3731, 113, 70, "Input",ExpressionUUID->"e518cf74-c268-4d52-aaaa-25bb78304b66"]
+Cell[558, 20, 567, 9, 70, "Text",ExpressionUUID->"37b1d389-c08c-4767-9aa6-853931f669c5"],
+Cell[1128, 31, 1222, 17, 70, "Text",ExpressionUUID->"ea075494-1484-4ed6-ac83-826e298434aa"],
+Cell[2353, 50, 79, 0, 70, "Section",ExpressionUUID->"73a41eb2-fd7a-4b23-8acb-81c1d0eb3d5b"],
+Cell[2435, 52, 180, 4, 70, "Text",ExpressionUUID->"6602cf32-6558-47c9-9a77-f7d39045389b"],
+Cell[2618, 58, 10760883, 274715, 70, "Input",ExpressionUUID->"89de6a1a-eadb-47d1-ba1d-430f98e70da5"],
+Cell[10763504, 274775, 88, 2, 70, "Section",ExpressionUUID->"058c8e85-ffa5-4c60-826b-3477007d431a"],
+Cell[10763595, 274779, 329, 6, 70, "Text",ExpressionUUID->"f98dc2d3-329f-449e-96ac-e5924df2bcf3"],
+Cell[10763927, 274787, 5719712, 146459, 70, "Input",ExpressionUUID->"13500bb5-cd42-4f8a-b507-cfd411cefb99"],
+Cell[16483642, 421248, 444, 7, 70, "Text",ExpressionUUID->"5a5982e5-7ffc-463a-a3dc-663f4a01de30"],
+Cell[16484089, 421257, 632, 11, 70, "Input",ExpressionUUID->"ee040f40-b4a4-40bc-bdcd-3a08255deef6"],
+Cell[16484724, 421270, 75, 0, 70, "Section",ExpressionUUID->"9ee25ba5-c60e-4689-94a7-bc71c12ecbd3"],
+Cell[16484802, 421272, 643, 10, 70, "Text",ExpressionUUID->"c84c7308-660b-4dbf-a171-a6d16a270361"],
+Cell[16485448, 421284, 258121, 6984, 70, "Input",ExpressionUUID->"aeec5b28-57be-41be-bdd7-256aadb74b7e"],
+Cell[16743572, 428270, 85, 2, 70, "Text",ExpressionUUID->"5a998b52-5f6d-48e1-9b3e-7571156204ac"],
+Cell[16743660, 428274, 154832, 4202, 70, "Input",ExpressionUUID->"266e0dc5-bb23-4ec4-93eb-8dc2221acea7"],
+Cell[16898495, 432478, 131, 3, 70, "Text",ExpressionUUID->"d22fa96e-95bd-4a72-b3f3-92dc4cf923b8"],
+Cell[16898629, 432483, 1367, 39, 70, "Input",ExpressionUUID->"7950d709-e1f3-455b-b6ea-23adbcf98a0a"],
+Cell[16899999, 432524, 217, 4, 70, "Text",ExpressionUUID->"bc69d264-2964-40f6-bd78-0337fe7a0620"],
+Cell[16900219, 432530, 9104, 263, 70, "Input",ExpressionUUID->"e7bd102a-ea93-4e26-9aac-d66e36fc57d3"],
+Cell[16909326, 432795, 462, 7, 70, "Text",ExpressionUUID->"19fad2a0-109a-443a-9264-2094b4d0bb3d"],
+Cell[16909791, 432804, 3731, 113, 70, "Input",ExpressionUUID->"9d0823ac-6806-4bd6-9200-65bdb5f32b40"]
 }
 ]
 *)
