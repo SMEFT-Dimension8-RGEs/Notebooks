@@ -50,7 +50,11 @@ The values are unchanged. In detail:
   - six coefficients: `ae2H4D` → `ae2H4D1`, `ad2H4D` → `ad2H4D1`, `au2H4D` → `au2H4D1`, `audH2D3` → `audH2D31` (and `bar`), `aHBox` → `aHbox`.
 - **Kronecker delta:** all notebooks write the flavour Kronecker delta as `δ`; the two-fermion notebooks used `IndexDelta` in some lists.
 - **Text cells:** the dimension-six-squared notebooks, `RGE-bosonic-dim5-dim7.nb` and `RGEs-bosonic-dim8.nb` now state their conventions. `rges` of `RGEs-two-fermionic-dim6squared.nb` gives μ dC/dμ, without the factor 16π² used in the other RGE notebooks.
-- `RGEs-bosonic-dim6squared.nb` keeps its notation for now.
+- **`RGEs-bosonic-dim6squared.nb`:** rewritten from the notation of arXiv:2106.05291 (λ′, cH′, …, matrix traces) in the notation of the other notebooks.
+  - The RGEs are `RGEλ`, `RGEaH`, `RGEaHD`, `RGEaHbox`, `RGEaH8`, `RGEaH61`, … in index form, with summed indices `p1`, `p2`, … and in canonical form.
+  - The coefficients are renamed: c_φ → `aH`, c_φD → `aHD`, c_φDD (= c_φ□ of the paper) → `aHbox`, c_φl^(1) → `aHl1`, …, c_eφ → `aeH`, …, y^l → `YE`, …, and the dimension-eight c.. → a...
+  - The coefficients include their powers of 1/Λ, as in the other notebooks.
+  - The new expressions equal the old ones numerically, with random complex matrices.
 
 ### `basis.fr` replaces `basis_2fermions.fr`
 - **Content:** `basis.fr` has one section for dimension six and one for dimension eight; within each class the physical operators come first, then the redundant ones.
