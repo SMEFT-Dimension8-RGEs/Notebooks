@@ -21,6 +21,11 @@ Results of *Renormalization of the SMEFT to dimension eight: Fermionic interacti
 - **`redundanciesGreen6` (new):** the on-shell relations of the dimension-six Green's basis of arXiv:2003.12525 for the two-fermion Warsaw coefficients, `aH4` and the Yukawa matrices.
 - **Example (new):** a cell that rebuilds `allrges4f` from `alldivs4f` and these relations.
 
+### Stored outputs of the example cells
+The outputs saved with the example cells were computed from the lists before the corrections of 2026-11-30 and are now recomputed from the current lists:
+- **`RGEs-two-fermionic-dim8linear.nb`** (`ae2H2D31[f1, f2] /. allrges`): the term `-32 g1^2 Pi^2 rB2D4 δ[f1, f2]` is gone, since the pure-gauge redundant coefficients are zero.
+- **`divergencies-two-fermionic-dim6squared.nb`** (three cells) and **`RGEs-two-fermionic-dim6squared.nb`** (one cell): the inputs ended with a renaming of the old summed indices, `/. {fl1 -> p, fl2 -> q, ..}`, which no longer applies and was removed. The new outputs use the labels `p1`, `p2`, …; their values are unchanged.
+
 ### `basis.fr` replaces `basis_2fermions.fr`
 - **Content:** `basis.fr` contains
   - the dimension-six Warsaw operators;
