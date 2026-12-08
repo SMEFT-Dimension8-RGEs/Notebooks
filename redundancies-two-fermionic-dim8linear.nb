@@ -10,10 +10,10 @@
 NotebookFileLineBreakTest
 NotebookFileLineBreakTest
 NotebookDataPosition[       158,          7]
-NotebookDataLength[   4193064,     108150]
-NotebookOptionsPosition[   4191463,     108125]
-NotebookOutlinePosition[   4191733,     108138]
-CellTagsIndexPosition[   4191690,     108135]
+NotebookDataLength[   4193037,     108149]
+NotebookOptionsPosition[   4191436,     108124]
+NotebookOutlinePosition[   4191706,     108137]
+CellTagsIndexPosition[   4191663,     108134]
 WindowFrame->Normal*)
 
 (* Beginning of Notebook Content *)
@@ -94,7 +94,7 @@ Cell[BoxData[
         RowBox[{
          SuperscriptBox["g1", "2"], " ", "rB2H2D211"}], "4"], "-", 
        FractionBox[
-        RowBox[{"g1", " ", "g2", " ", "rWBH2D217"}], "8"], "-", 
+        RowBox[{"g1", " ", "g2", " ", "rWBH2D217"}], "4"], "-", 
        FractionBox[
         RowBox[{"g1", " ", "g2", " ", "rWBH2D219"}], "8"], "-", 
        RowBox[{"4", " ", "rB2H2D29", " ", "\[Lambda]"}]}]}], ",", 
@@ -117,8 +117,7 @@ Cell[BoxData[
      RowBox[{"aBH4D22", "\[Rule]", 
       RowBox[{
        RowBox[{"g1", " ", "rB2H2D211"}], "-", 
-       FractionBox[
-        RowBox[{"3", " ", "g2", " ", "rWBH2D217"}], "2"], "-", 
+       RowBox[{"3", " ", "g2", " ", "rWBH2D217"}], "-", 
        FractionBox[
         RowBox[{"3", " ", "g2", " ", "rWBH2D219"}], "2"]}]}], ",", 
      RowBox[{"aG2H2D22", "\[Rule]", 
@@ -505,7 +504,7 @@ Cell[BoxData[
         SuperscriptBox["g2", "2"], " ", "rW3D24"}], "-", 
        FractionBox[
         RowBox[{
-         SuperscriptBox["g2", "2"], " ", "rWBH2D217"}], "8"], "-", 
+         SuperscriptBox["g2", "2"], " ", "rWBH2D217"}], "4"], "-", 
        FractionBox[
         RowBox[{
          SuperscriptBox["g2", "2"], " ", "rWBH2D219"}], "8"], "+", 
@@ -3511,7 +3510,7 @@ Cell[BoxData[
         RowBox[{"YEbar", "[", 
          RowBox[{"p1", ",", "p2"}], "]"}]}], "-", 
        RowBox[{
-        FractionBox["1", "4"], " ", "g2", " ", "rWBH2D217", " ", 
+        FractionBox["1", "2"], " ", "g2", " ", "rWBH2D217", " ", 
         RowBox[{"\[Delta]", "[", 
          RowBox[{"f1", ",", "f2"}], "]"}]}], "-", 
        RowBox[{
@@ -31550,7 +31549,7 @@ Cell[BoxData[
         RowBox[{"YUbar", "[", 
          RowBox[{"p1", ",", "p2"}], "]"}]}], "-", 
        RowBox[{
-        FractionBox["1", "4"], " ", "g2", " ", "rWBH2D217", " ", 
+        FractionBox["1", "2"], " ", "g2", " ", "rWBH2D217", " ", 
         RowBox[{"\[Delta]", "[", 
          RowBox[{"f1", ",", "f2"}], "]"}]}], "-", 
        RowBox[{
@@ -108141,17 +108140,17 @@ Cell[558, 20, 416, 7, 70, "Text",ExpressionUUID->"eaf273f6-0767-4e80-8543-2f593b
 Cell[977, 29, 1222, 17, 70, "Text",ExpressionUUID->"6e7cf5b6-74c9-4a61-b44c-7d898788fd37"],
 Cell[2202, 48, 30, 0, 70, "Section",ExpressionUUID->"4d59ecd2-4c59-45ec-99bc-649edf65c2b8"],
 Cell[2235, 50, 239, 4, 70, "Text",ExpressionUUID->"0912be3f-e512-4438-8b77-2b0ae3f5067f"],
-Cell[2477, 56, 3890210, 100271, 70, "Input",ExpressionUUID->"aa3dccab-2303-4af2-b917-07e55bdc314e"],
-Cell[3892690, 100329, 68, 0, 70, "Section",ExpressionUUID->"50c574ee-e070-45f8-b9ab-2273961f8b3b"],
-Cell[3892761, 100331, 590, 9, 70, "Text",ExpressionUUID->"71b06f5e-f159-4946-a279-db78d0392c71"],
-Cell[3893354, 100342, 206763, 5296, 70, "Input",ExpressionUUID->"4559a265-6b26-4f4a-bed8-40e9032f96a7"],
-Cell[4100120, 105640, 8090, 215, 70, "Input",ExpressionUUID->"2d0492c3-c13a-4de0-a9d7-5665c0b77b1e"],
-Cell[4108213, 105857, 44, 0, 70, "Section",ExpressionUUID->"31637adc-8d7d-41ed-acee-6914fa80e2af"],
-Cell[4108260, 105859, 471, 7, 70, "Text",ExpressionUUID->"54f866ef-9163-4d73-87b4-a40db5238bbf"],
-Cell[4108734, 105868, 81743, 2232, 70, "Input",ExpressionUUID->"4a4c46de-5313-42fd-9e73-1c891ad5c3eb"],
-Cell[4190480, 108102, 26, 0, 70, "Section",ExpressionUUID->"16c73846-c827-4108-9864-453ab88336ca"],
-Cell[4190509, 108104, 277, 5, 70, "Text",ExpressionUUID->"15b60e8c-c001-4f84-b379-d00e725c0591"],
-Cell[4190789, 108111, 670, 12, 70, "Input",ExpressionUUID->"41af61eb-c46a-4db3-bbbc-10f0a533cea4"]
+Cell[2477, 56, 3890183, 100270, 70, "Input",ExpressionUUID->"aa3dccab-2303-4af2-b917-07e55bdc314e"],
+Cell[3892663, 100328, 68, 0, 70, "Section",ExpressionUUID->"50c574ee-e070-45f8-b9ab-2273961f8b3b"],
+Cell[3892734, 100330, 590, 9, 70, "Text",ExpressionUUID->"71b06f5e-f159-4946-a279-db78d0392c71"],
+Cell[3893327, 100341, 206763, 5296, 70, "Input",ExpressionUUID->"4559a265-6b26-4f4a-bed8-40e9032f96a7"],
+Cell[4100093, 105639, 8090, 215, 70, "Input",ExpressionUUID->"2d0492c3-c13a-4de0-a9d7-5665c0b77b1e"],
+Cell[4108186, 105856, 44, 0, 70, "Section",ExpressionUUID->"31637adc-8d7d-41ed-acee-6914fa80e2af"],
+Cell[4108233, 105858, 471, 7, 70, "Text",ExpressionUUID->"54f866ef-9163-4d73-87b4-a40db5238bbf"],
+Cell[4108707, 105867, 81743, 2232, 70, "Input",ExpressionUUID->"4a4c46de-5313-42fd-9e73-1c891ad5c3eb"],
+Cell[4190453, 108101, 26, 0, 70, "Section",ExpressionUUID->"16c73846-c827-4108-9864-453ab88336ca"],
+Cell[4190482, 108103, 277, 5, 70, "Text",ExpressionUUID->"15b60e8c-c001-4f84-b379-d00e725c0591"],
+Cell[4190762, 108110, 670, 12, 70, "Input",ExpressionUUID->"41af61eb-c46a-4db3-bbbc-10f0a533cea4"]
 }
 ]
 *)
