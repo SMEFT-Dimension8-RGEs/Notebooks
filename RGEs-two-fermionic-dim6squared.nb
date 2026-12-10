@@ -36,7 +36,7 @@ operators, r.. those of the redundant dimension-8 operators, and cR.. those \
 of the redundant operators of the dimension-6 Green's basis of \
 arXiv:2003.12525. a..bar, r..bar and cR..bar are the coefficients of the \
 conjugate operators; they are listed only for operators that enter as O + \
-h.c. aYe, aYu, aYd are the coefficients of the terms lbar phi e, qbar phi d, \
+h.c. aYe, aYd, aYu are the coefficients of the terms lbar phi e, qbar phi d, \
 qbar phi~ u (+ h.c.) of the Lagrangian, i.e. -YE, -YD, -YU. YEbar etc. are \
 the complex-conjugate Yukawa matrices, delta the flavour delta; f1, f2 are \
 free flavour indices and p1, p2, .. are summed.\

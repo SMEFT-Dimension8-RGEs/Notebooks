@@ -10,10 +10,10 @@
 NotebookFileLineBreakTest
 NotebookFileLineBreakTest
 NotebookDataPosition[       158,          7]
-NotebookDataLength[   4193037,     108149]
-NotebookOptionsPosition[   4191436,     108124]
-NotebookOutlinePosition[   4191706,     108137]
-CellTagsIndexPosition[   4191663,     108134]
+NotebookDataLength[   4193058,     108149]
+NotebookOptionsPosition[   4191457,     108124]
+NotebookOutlinePosition[   4191727,     108137]
+CellTagsIndexPosition[   4191684,     108134]
 WindowFrame->Normal*)
 
 (* Beginning of Notebook Content *)
@@ -108102,8 +108102,8 @@ Cell[BoxData[
 Cell["Example", "Section"],
 
 Cell["\<\
-After evaluating divergencies-two-fermionic-dim8linear.nb, the physical RGEs \
-of the four-fermion operators (allrges4f of RGEs-two-fermionic-dim8linear.nb) \
+After evaluating divergencies-two-fermionic-dim8linear.nb, the contributions \
+of the four-fermion operators to the physical RGEs (allrges4f of RGEs-two-fermionic-dim8linear.nb) \
 follow as below; the summed labels of the inserted expressions are renamed to \
 avoid clashes.\
 \>", "Text"],
@@ -108149,8 +108149,8 @@ Cell[4108186, 105856, 44, 0, 70, "Section",ExpressionUUID->"31637adc-8d7d-41ed-a
 Cell[4108233, 105858, 471, 7, 70, "Text",ExpressionUUID->"54f866ef-9163-4d73-87b4-a40db5238bbf"],
 Cell[4108707, 105867, 81743, 2232, 70, "Input",ExpressionUUID->"4a4c46de-5313-42fd-9e73-1c891ad5c3eb"],
 Cell[4190453, 108101, 26, 0, 70, "Section",ExpressionUUID->"16c73846-c827-4108-9864-453ab88336ca"],
-Cell[4190482, 108103, 277, 5, 70, "Text",ExpressionUUID->"15b60e8c-c001-4f84-b379-d00e725c0591"],
-Cell[4190762, 108110, 670, 12, 70, "Input",ExpressionUUID->"41af61eb-c46a-4db3-bbbc-10f0a533cea4"]
+Cell[4190482, 108103, 298, 5, 70, "Text",ExpressionUUID->"15b60e8c-c001-4f84-b379-d00e725c0591"],
+Cell[4190783, 108110, 670, 12, 70, "Input",ExpressionUUID->"41af61eb-c46a-4db3-bbbc-10f0a533cea4"]
 }
 ]
 *)

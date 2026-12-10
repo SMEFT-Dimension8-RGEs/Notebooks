@@ -1,5 +1,13 @@
 # Changes
 
+## 2026-12-10: divergences without the factor 1/ε; plain-text versions; `RGEλ`
+
+**Divergences.** The values of `alldivs` (in `divergencies-two-fermionic-dim6squared.nb` and `divergencies-two-fermionic-dim8linear.nb`) and of the lists of divergences in `RGE-bosonic-dim5-dim7.nb` no longer contain the factor 1/ε. Like all other lists of divergences (`alldivs4f`, `alldivsDim6`, …), they give the coefficient of the 1/ε pole, as the text of the notebooks states, so the RGE is 16π² μ dC/dμ = −32π² times the value; the examples are adapted. Code that multiplied `alldivs` by ε must drop that factor. In `RGE-bosonic-dim5-dim7.nb`, the divergence of `aHD` no longer contains the bare term `aHD`, which was not a divergence.
+
+**Plain-text versions.** The new folder `results_txt/` contains, for every notebook, a plain-text file with the same name and the same results, in Mathematica InputForm with one list entry per line and the text of the notebook as comments. `Get` of a txt file defines the same variables as evaluating the notebook. The large two-fermion notebooks can be very slow to open (Mathematica 13.3 may hang); the txt files give the same results without opening them. In `results_txt/RGE-bosonic-dim5-dim7.txt`, the lists of divergences that the notebook only displays are called `lnvDivsDim6`, `lnvDivsH4`, `lnvDivsH6` and `lnvDivsH8`.
+
+**Corrections.** In `RGE-bosonic-dim5-dim7.nb`, the RGE of λ is now called `RGEλ`, as stated in the entry of 2026-12-04; the notebook still defined it as `γλ`. In the text of the notebooks, garbled λ and μ are corrected, and `aYe`, `aYd`, `aYu` are listed in the order of the terms l̄φe, q̄φd, q̄φ̃u. A new `README.md` describes the contents of the repository.
+
 ## 2026-12-08: normalization of `rWBH2D217`
 
 `rWBH2D217` is now the coefficient of (φ†σ^Iφ)(D^ρD_μW^{Iμν})B̃_{νρ}, with the Pauli matrices σ^I, as in `basis.fr` and arXiv:2112.12724; the previous values referred to the same operator with σ^I/2. Its divergence in `divergencies-two-fermionic-dim8linear.nb` is therefore halved, and its coefficient in the relations of `redundancies-two-fermionic-dim8linear.nb` (`aB2H42`, `aBH4D22`, `aWBH42`, `al2BH2D2`, `aq2BH2D2`) is doubled. **The RGEs are unchanged**, since they depend only on the product of the two.

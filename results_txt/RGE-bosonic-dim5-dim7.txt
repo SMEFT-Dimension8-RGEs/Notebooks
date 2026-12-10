@@ -1,0 +1,165 @@
+(* RGE-bosonic-dim5-dim7.txt
+
+   Plain-text version of the notebook RGE-bosonic-dim5-dim7.nb (in the folder above). It contains the same
+   definitions, in Mathematica InputForm with one list entry per line; the text of the notebook is kept as
+   comments. The file is plain ASCII: Greek letters and other special characters are written as \[Epsilon],
+   \[Lambda], \[Mu], ...
+
+   In Mathematica, Get["<path>/RGE-bosonic-dim5-dim7.txt"] defines the same variables as evaluating the notebook:
+   lnvDivsDim6, lnvDivsH4, lnvDivsH6, lnvDivsH8, RGE\[Lambda], RGEaH, RGEaHbox, RGEaHD, RGEaH8, RGEaH61, RGEaH62,
+   RGEaH42, RGEaW2H41, RGEaW2H42, RGEaW2H43, RGEaW2H44, RGEaWBH41, RGEaWBH42, RGEaWH4D21, RGEaWH4D22, RGEaWH4D23,
+   RGEaWH4D24. The lists of divergences, which the notebook only displays, are called lnvDivsDim6, lnvDivsH4,
+   lnvDivsH6, lnvDivsH8 here; the comments inside them are those of the notebook.
+
+   Generated from the notebook on 2026-12-10; the definitions are identical to those of the notebook. *)
+
+(* In this notebook we show the contributions from LNV operators to the RGEs of SMEFT operators with mass dimension
+   equal to or lower than 8. *)
+
+(* Only non-zero RGEs are shown. *)
+
+(* Notation: a.. are the coefficients of the physical operators of dimensions 6 and 8, r.. those of the redundant
+   dimension-8 operators, and cR.. those of the redundant operators of the dimension-6 Green's basis of
+   arXiv:2003.12525, all defined in basis.fr. aLH5, aLH7, aLHD1, aLHD2, aLHDe, aLHW are the coefficients of the
+   lepton-number-violating operators of dimensions 5 and 7 (not part of basis.fr), and ..bar those of the conjugate
+   operators. The divergences give the coefficient of the 1/epsilon pole (D = 4 - 2 epsilon), including the loop
+   factor 1/(16 Pi^2). RGE + coefficient name is 16 Pi^2 mu dC/dmu of that coefficient (e.g. RGEaH8 of aH8,
+   RGEaW2H41 of aW2H41), and RGE\[Lambda] the same for lambda. *)
+
+(* ################################################################################################################
+   Divergences
+   ################################################################################################################ *)
+
+(* ================================================================================================================
+   All d6 contributions (at order 1/\[CapitalLambda]^2)
+   ================================================================================================================ *)
+
+lnvDivsDim6 = {
+aH -> 0,
+aHbox -> 0,
+aHD -> (* d5d5: 1/\[CapitalLambda]^2 *) (aLH5[p1, p2] aLH5bar[p2, p1])/(4 Pi^2),
+cRHDp -> (* d5d5: 1/\[CapitalLambda]^2 *) (aLH5[p1, p2] aLH5bar[p2, p1])/(4 Pi^2),
+cRHDpp -> 0,
+aHG -> 0,
+aHGT -> 0,
+aHW -> 0,
+aHWT -> 0,
+aHB -> 0,
+aHBT -> 0,
+aHWB -> 0,
+aHWBT -> 0,
+cRDH -> 0,
+cRBDH -> 0,
+cRWDH -> 0
+};
+
+(* ================================================================================================================
+   All 4-Higgs contributions (at order 1/\[CapitalLambda]^4)
+   ================================================================================================================ *)
+
+lnvDivsH4 = {
+aH41 -> 0,
+aH42 -> (* d5d7: 1/\[CapitalLambda]^4 *) (aLH5bar[p1, p2] aLHD2[p2, p1])/(8 Pi^2) + (aLH5[p1, p2] aLHD2bar[p2, p1])/(8 Pi^2),
+aH43 -> 0,
+rH44 -> 0,
+rH45 -> 0,
+rH46 -> 0,
+rH47 -> 0,
+rH48 -> 0,
+rH49 -> 0,
+rH410 -> (* d5d7: 1/\[CapitalLambda]^4 *) (aLH5bar[p1, p2] aLHD2[p2, p1])/(16 Pi^2) + (aLH5[p1, p2] aLHD2bar[p2, p1])/(16 Pi^2),
+rH411 -> (* d5d7: 1/\[CapitalLambda]^4 *) (aLH5bar[p1, p2] aLHD2[p2, p1])/(16 Pi^2) + (aLH5[p1, p2] aLHD2bar[p2, p1])/(16 Pi^2),
+rH412 -> (* d5d7: 1/\[CapitalLambda]^4 *) (aLH5bar[p1, p2] aLHD2[p2, p1])/(8 Pi^2) + (aLH5[p1, p2] aLHD2bar[p2, p1])/(8 Pi^2),
+rH413 -> 0,
+aG2H41 -> 0,
+aG2H42 -> 0,
+aW2H41 -> (* d5d7: 1/\[CapitalLambda]^4 *) (g2^2 aLH5bar[p1, p2] aLHD1[p2, p1])/(192 Pi^2) + (g2^2 aLH5[p1, p2] aLHD1bar[p2, p1])/(192 Pi^2) + (g2^2 aLH5bar[p1, p2] aLHD2[p2, p1])/(384 Pi^2) + (g2^2 aLH5[p1, p2] aLHD2bar[p2, p1])/(384 Pi^2) - (g2 aLH5bar[p1, p2] aLHW[p2, p1])/(16 Pi^2) - (g2 aLH5[p1, p2] aLHWbar[p2, p1])/(16 Pi^2),
+aW2H42 -> (* d5d7: 1/\[CapitalLambda]^4 *) -(I g2^2 aLH5bar[p1, p2] aLHD1[p2, p1])/(128 Pi^2) + (I g2^2 aLH5[p1, p2] aLHD1bar[p2, p1])/(128 Pi^2) - (I g2^2 aLH5bar[p1, p2] aLHD2[p2, p1])/(256 Pi^2) + (I g2^2 aLH5[p1, p2] aLHD2bar[p2, p1])/(256 Pi^2) + (I g2 aLH5bar[p1, p2] aLHW[p2, p1])/(16 Pi^2) - (I g2 aLH5[p1, p2] aLHWbar[p2, p1])/(16 Pi^2),
+aW2H43 -> (* d5d7: 1/\[CapitalLambda]^4 *) (g2^2 aLH5bar[p1, p2] aLHD1[p2, p1])/(192 Pi^2) + (g2^2 aLH5[p1, p2] aLHD1bar[p2, p1])/(192 Pi^2) + (g2^2 aLH5bar[p1, p2] aLHD2[p2, p1])/(384 Pi^2) + (g2^2 aLH5[p1, p2] aLHD2bar[p2, p1])/(384 Pi^2) + (g2 aLH5bar[p1, p2] aLHW[p2, p1])/(16 Pi^2) + (g2 aLH5[p1, p2] aLHWbar[p2, p1])/(16 Pi^2),
+aW2H44 -> (* d5d7: 1/\[CapitalLambda]^4 *) -(I g2^2 aLH5bar[p1, p2] aLHD1[p2, p1])/(128 Pi^2) + (I g2^2 aLH5[p1, p2] aLHD1bar[p2, p1])/(128 Pi^2) - (I g2^2 aLH5bar[p1, p2] aLHD2[p2, p1])/(256 Pi^2) + (I g2^2 aLH5[p1, p2] aLHD2bar[p2, p1])/(256 Pi^2) - (I g2 aLH5bar[p1, p2] aLHW[p2, p1])/(16 Pi^2) + (I g2 aLH5[p1, p2] aLHWbar[p2, p1])/(16 Pi^2),
+aWBH41 -> (* d5d7: 1/\[CapitalLambda]^4 *) (g1 g2 aLH5bar[p1, p2] aLHD1[p2, p1])/(96 Pi^2) + (g1 g2 aLH5[p1, p2] aLHD1bar[p2, p1])/(96 Pi^2) + (g1 g2 aLH5bar[p1, p2] aLHD2[p2, p1])/(192 Pi^2) + (g1 g2 aLH5[p1, p2] aLHD2bar[p2, p1])/(192 Pi^2),
+aWBH42 -> (* d5d7: 1/\[CapitalLambda]^4 *) -(I g1 g2 aLH5bar[p1, p2] aLHD1[p2, p1])/(64 Pi^2) + (I g1 g2 aLH5[p1, p2] aLHD1bar[p2, p1])/(64 Pi^2) - (I g1 g2 aLH5bar[p1, p2] aLHD2[p2, p1])/(128 Pi^2) + (I g1 g2 aLH5[p1, p2] aLHD2bar[p2, p1])/(128 Pi^2),
+aB2H41 -> 0,
+aB2H42 -> 0,
+aWH4D21 -> (* d5d7: 1/\[CapitalLambda]^4 *) (g2 aLH5bar[p1, p2] aLHD1[p2, p1])/(12 Pi^2) + (g2 aLH5[p1, p2] aLHD1bar[p2, p1])/(12 Pi^2) + (g2 aLH5bar[p1, p2] aLHD2[p2, p1])/(24 Pi^2) + (g2 aLH5[p1, p2] aLHD2bar[p2, p1])/(24 Pi^2),
+aWH4D22 -> (* d5d7: 1/\[CapitalLambda]^4 *) -(I g2 aLH5bar[p1, p2] aLHD1[p2, p1])/(8 Pi^2) + (I g2 aLH5[p1, p2] aLHD1bar[p2, p1])/(8 Pi^2) - (I g2 aLH5bar[p1, p2] aLHD2[p2, p1])/(16 Pi^2) + (I g2 aLH5[p1, p2] aLHD2bar[p2, p1])/(16 Pi^2),
+aWH4D23 -> (* d5d7: 1/\[CapitalLambda]^4 *) -(I g2 aLH5bar[p1, p2] aLHD1[p2, p1])/(16 Pi^2) + (I g2 aLH5[p1, p2] aLHD1bar[p2, p1])/(16 Pi^2) - (I g2 aLH5bar[p1, p2] aLHD2[p2, p1])/(32 Pi^2) + (I g2 aLH5[p1, p2] aLHD2bar[p2, p1])/(32 Pi^2),
+aWH4D24 -> (* d5d7: 1/\[CapitalLambda]^4 *) -(g2 aLH5bar[p1, p2] aLHD1[p2, p1])/(16 Pi^2) - (g2 aLH5[p1, p2] aLHD1bar[p2, p1])/(16 Pi^2) - (g2 aLH5bar[p1, p2] aLHD2[p2, p1])/(32 Pi^2) - (g2 aLH5[p1, p2] aLHD2bar[p2, p1])/(32 Pi^2),
+rWH4D25 -> (* d5d7: 1/\[CapitalLambda]^4 *) -(I g2 aLH5bar[p1, p2] aLHD1[p2, p1])/(48 Pi^2) + (I g2 aLH5[p1, p2] aLHD1bar[p2, p1])/(48 Pi^2) - (I g2 aLH5bar[p1, p2] aLHD2[p2, p1])/(96 Pi^2) + (I g2 aLH5[p1, p2] aLHD2bar[p2, p1])/(96 Pi^2),
+rWH4D26 -> (* d5d7: 1/\[CapitalLambda]^4 *) (g2 aLH5bar[p1, p2] aLHD1[p2, p1])/(48 Pi^2) + (g2 aLH5[p1, p2] aLHD1bar[p2, p1])/(48 Pi^2) + (g2 aLH5bar[p1, p2] aLHD2[p2, p1])/(96 Pi^2) + (g2 aLH5[p1, p2] aLHD2bar[p2, p1])/(96 Pi^2),
+rWH4D27 -> (* d5d7: 1/\[CapitalLambda]^4 *) (g2 aLH5bar[p1, p2] aLHD1[p2, p1])/(48 Pi^2) + (g2 aLH5[p1, p2] aLHD1bar[p2, p1])/(48 Pi^2) + (g2 aLH5bar[p1, p2] aLHD2[p2, p1])/(96 Pi^2) + (g2 aLH5[p1, p2] aLHD2bar[p2, p1])/(96 Pi^2),
+aBH4D21 -> 0,
+aBH4D22 -> 0,
+rBH4D23 -> 0
+};
+
+(* ================================================================================================================
+   All 6-Higgs contributions (at order 1/\[CapitalLambda]^4)
+   ================================================================================================================ *)
+
+lnvDivsH6 = {
+aH61 -> (* d5d5d6: 1/\[CapitalLambda]^4 *) -(3 aHl1[p1, p2] aLH5[p3, p1] aLH5bar[p2, p3])/(2 Pi^2) + (2 aHl3[p1, p2] aLH5[p3, p1] aLH5bar[p2, p3])/Pi^2 + (* d5d7: 1/\[CapitalLambda]^4 *) (aLH5bar[p1, p2] aLH7[p2, p1])/(4 Pi^2) + (aLH5[p1, p2] aLH7bar[p2, p1])/(4 Pi^2) - (I aLH5[p1, p2] aLHDebar[p1, p3] YE[p2, p3])/(8 Pi^2) + (I aLH5bar[p2, p1] aLHDe[p1, p3] YEbar[p2, p3])/(8 Pi^2) + (aLH5bar[p2, p1] aLHD1[p1, p3] YE[p3, p4] YEbar[p2, p4])/(32 Pi^2) + (aLH5bar[p2, p1] aLHD1[p3, p1] YE[p3, p4] YEbar[p2, p4])/(32 Pi^2) + (aLH5bar[p2, p1] aLHD2[p1, p3] YE[p3, p4] YEbar[p2, p4])/(32 Pi^2) + (aLH5[p2, p1] aLHD1bar[p1, p3] YE[p2, p4] YEbar[p3, p4])/(32 Pi^2) + (aLH5[p1, p2] aLHD1bar[p3, p1] YE[p2, p4] YEbar[p3, p4])/(32 Pi^2) + (aLH5[p2, p1] aLHD2bar[p1, p3] YE[p2, p4] YEbar[p3, p4])/(32 Pi^2),
+aH62 -> (* d5d5d6: 1/\[CapitalLambda]^4 *) -(aHl1[p1, p2] aLH5[p3, p1] aLH5bar[p2, p3])/Pi^2 + (aHl3[p1, p2] aLH5[p3, p1] aLH5bar[p2, p3])/(2 Pi^2) + (* d5d7: 1/\[CapitalLambda]^4 *) (aLH5bar[p1, p2] aLH7[p2, p1])/(8 Pi^2) + (aLH5[p1, p2] aLH7bar[p2, p1])/(8 Pi^2) + (I aLH5[p1, p2] aLHDebar[p1, p3] YE[p2, p3])/(8 Pi^2) - (I aLH5bar[p2, p1] aLHDe[p1, p3] YEbar[p2, p3])/(8 Pi^2) - (aLH5bar[p2, p1] aLHD1[p1, p3] YE[p3, p4] YEbar[p2, p4])/(32 Pi^2) - (aLH5bar[p2, p1] aLHD1[p3, p1] YE[p3, p4] YEbar[p2, p4])/(32 Pi^2) - (aLH5bar[p2, p1] aLHD2[p1, p3] YE[p3, p4] YEbar[p2, p4])/(32 Pi^2) - (aLH5[p2, p1] aLHD1bar[p1, p3] YE[p2, p4] YEbar[p3, p4])/(32 Pi^2) - (aLH5[p1, p2] aLHD1bar[p3, p1] YE[p2, p4] YEbar[p3, p4])/(32 Pi^2) - (aLH5[p2, p1] aLHD2bar[p1, p3] YE[p2, p4] YEbar[p3, p4])/(32 Pi^2),
+rH63 -> (* d5d5d6: 1/\[CapitalLambda]^4 *) -(aHl1[p1, p2] aLH5[p3, p1] aLH5bar[p2, p3])/(4 Pi^2) + (aHl3[p1, p2] aLH5[p3, p1] aLH5bar[p2, p3])/(4 Pi^2) + (* d5d7: 1/\[CapitalLambda]^4 *) -(aLH5bar[p1, p2] aLH7[p2, p1])/(16 Pi^2) - (aLH5[p1, p2] aLH7bar[p2, p1])/(16 Pi^2),
+rH64 -> (* d5d7: 1/\[CapitalLambda]^4 *) -(I aLH5bar[p1, p2] aLH7[p2, p1])/(16 Pi^2) + (I aLH5[p1, p2] aLH7bar[p2, p1])/(16 Pi^2)
+};
+
+(* ================================================================================================================
+   All 8-Higgs contributions (at order 1/\[CapitalLambda]^4)
+   ================================================================================================================ *)
+
+lnvDivsH8 = {
+aH8 -> (* d5^4: 1/\[CapitalLambda]^4 *) -(aLH5[p2, p1] aLH5[p3, p4] aLH5bar[p1, p3] aLH5bar[p4, p2])/(2 Pi^2)
+};
+
+(* ################################################################################################################
+   RGEs
+   ################################################################################################################ *)
+
+(* ================================================================================================================
+   Dimension 4 (at order 1/\[CapitalLambda]^4)
+   ================================================================================================================ *)
+
+RGE\[Lambda] = -4*\[Mu]^4*aLH5bar[p1, p2]*aLHD2[p2, p1] - 4*\[Mu]^4*aLH5[p1, p2]*aLHD2bar[p2, p1];
+
+(* ================================================================================================================
+   Dimension 6 (at order 1/\[CapitalLambda]^4)
+   ================================================================================================================ *)
+
+RGEaH = -4*aHD*\[Mu]^2*aLH5[p1, p2]*aLH5bar[p2, p1] + 16*\[Mu]^2*aHl1[p1, p2]*aLH5[p3, p1]*aLH5bar[p2, p3] - 16*\[Mu]^2*aHl3[p1, p2]*aLH5[p3, p1]*aLH5bar[p2, p3] + 4*\[Mu]^2*aLH5bar[p1, p2]*aLH7[p2, p1] + 4*\[Mu]^2*aLH5[p1, p2]*aLH7bar[p2, p1] + (g2^2*\[Mu]^2*aLH5bar[p1, p2]*aLHD1[p2, p1])/2 + (g2^2*\[Mu]^2*aLH5[p1, p2]*aLHD1bar[p2, p1])/2 + (g2^2*\[Mu]^2*aLH5bar[p1, p2]*aLHD2[p2, p1])/4 + 8*\[Lambda]*\[Mu]^2*aLH5bar[p1, p2]*aLHD2[p2, p1] + (g2^2*\[Mu]^2*aLH5[p1, p2]*aLHD2bar[p2, p1])/4 + 8*\[Lambda]*\[Mu]^2*aLH5[p1, p2]*aLHD2bar[p2, p1];
+
+RGEaHbox = 8*\[Mu]^2*aLH5bar[p1, p2]*aLHD2[p2, p1] + 8*\[Mu]^2*aLH5[p1, p2]*aLHD2bar[p2, p1];
+
+RGEaHD = 8*\[Mu]^2*aLH5bar[p1, p2]*aLHD2[p2, p1] + 8*\[Mu]^2*aLH5[p1, p2]*aLHD2bar[p2, p1];
+
+(* ================================================================================================================
+   Dimension 8 (at order 1/\[CapitalLambda]^4)
+   ================================================================================================================ *)
+
+RGEaH8 = 8*aHD*\[Lambda]*aLH5[p1, p2]*aLH5bar[p2, p1] - 32*\[Lambda]*aHl1[p1, p2]*aLH5[p3, p1]*aLH5bar[p2, p3] + 32*\[Lambda]*aHl3[p1, p2]*aLH5[p3, p1]*aLH5bar[p2, p3] + 16*aLH5[p2, p1]*aLH5[p3, p4]*aLH5bar[p1, p3]*aLH5bar[p4, p2] - 8*\[Lambda]*aLH5bar[p1, p2]*aLH7[p2, p1] - 8*\[Lambda]*aLH5[p1, p2]*aLH7bar[p2, p1] - g2^2*\[Lambda]*aLH5bar[p1, p2]*aLHD1[p2, p1] - g2^2*\[Lambda]*aLH5[p1, p2]*aLHD1bar[p2, p1] - (g2^2*\[Lambda]*aLH5bar[p1, p2]*aLHD2[p2, p1])/2 - (g2^2*\[Lambda]*aLH5[p1, p2]*aLHD2bar[p2, p1])/2;
+
+RGEaH61 = 4*aHD*aLH5[p1, p2]*aLH5bar[p2, p1] + 48*aHl1[p1, p2]*aLH5[p3, p1]*aLH5bar[p2, p3] - 64*aHl3[p1, p2]*aLH5[p3, p1]*aLH5bar[p2, p3] - 8*aLH5bar[p1, p2]*aLH7[p2, p1] - 8*aLH5[p1, p2]*aLH7bar[p2, p1] + (7*g2^2*aLH5bar[p1, p2]*aLHD1[p2, p1])/3 + (7*g2^2*aLH5[p1, p2]*aLHD1bar[p2, p1])/3 + (7*g2^2*aLH5bar[p1, p2]*aLHD2[p2, p1])/6 - 16*\[Lambda]*aLH5bar[p1, p2]*aLHD2[p2, p1] + (7*g2^2*aLH5[p1, p2]*aLHD2bar[p2, p1])/6 - 16*\[Lambda]*aLH5[p1, p2]*aLHD2bar[p2, p1] + (2*I)*aLH5[p1, p2]*aLHDebar[p1, p3]*YE[p2, p3] - (2*I)*aLH5bar[p2, p1]*aLHDe[p1, p3]*YEbar[p2, p3] - aLH5bar[p2, p1]*aLHD1[p1, p3]*YE[p3, p4]*YEbar[p2, p4] - aLH5bar[p2, p1]*aLHD1[p3, p1]*YE[p3, p4]*YEbar[p2, p4] - aLH5bar[p2, p1]*aLHD2[p1, p3]*YE[p3, p4]*YEbar[p2, p4] - aLH5[p2, p1]*aLHD1bar[p1, p3]*YE[p2, p4]*YEbar[p3, p4] - aLH5[p1, p2]*aLHD1bar[p3, p1]*YE[p2, p4]*YEbar[p3, p4] - aLH5[p2, p1]*aLHD2bar[p1, p3]*YE[p2, p4]*YEbar[p3, p4];
+
+RGEaH62 = 8*aHD*aLH5[p1, p2]*aLH5bar[p2, p1] + 32*aHl1[p1, p2]*aLH5[p3, p1]*aLH5bar[p2, p3] - 16*aHl3[p1, p2]*aLH5[p3, p1]*aLH5bar[p2, p3] - 4*aLH5bar[p1, p2]*aLH7[p2, p1] - 4*aLH5[p1, p2]*aLH7bar[p2, p1] + (g2^2*aLH5bar[p1, p2]*aLHD1[p2, p1])/6 + (g2^2*aLH5[p1, p2]*aLHD1bar[p2, p1])/6 + (g2^2*aLH5bar[p1, p2]*aLHD2[p2, p1])/12 - 8*\[Lambda]*aLH5bar[p1, p2]*aLHD2[p2, p1] + (g2^2*aLH5[p1, p2]*aLHD2bar[p2, p1])/12 - 8*\[Lambda]*aLH5[p1, p2]*aLHD2bar[p2, p1] - (2*I)*aLH5[p1, p2]*aLHDebar[p1, p3]*YE[p2, p3] + (2*I)*aLH5bar[p2, p1]*aLHDe[p1, p3]*YEbar[p2, p3] + aLH5bar[p2, p1]*aLHD1[p1, p3]*YE[p3, p4]*YEbar[p2, p4] + aLH5bar[p2, p1]*aLHD1[p3, p1]*YE[p3, p4]*YEbar[p2, p4] + aLH5bar[p2, p1]*aLHD2[p1, p3]*YE[p3, p4]*YEbar[p2, p4] + aLH5[p2, p1]*aLHD1bar[p1, p3]*YE[p2, p4]*YEbar[p3, p4] + aLH5[p1, p2]*aLHD1bar[p3, p1]*YE[p2, p4]*YEbar[p3, p4] + aLH5[p2, p1]*aLHD2bar[p1, p3]*YE[p2, p4]*YEbar[p3, p4];
+
+RGEaH42 = -4*aLH5bar[p1, p2]*aLHD2[p2, p1] - 4*aLH5[p1, p2]*aLHD2bar[p2, p1];
+
+RGEaW2H41 = -1/4*(g2^2*aLH5bar[p1, p2]*aLHD1[p2, p1]) - (g2^2*aLH5[p1, p2]*aLHD1bar[p2, p1])/4 - (g2^2*aLH5bar[p1, p2]*aLHD2[p2, p1])/8 - (g2^2*aLH5[p1, p2]*aLHD2bar[p2, p1])/8 + 2*g2*aLH5bar[p1, p2]*aLHW[p2, p1] + 2*g2*aLH5[p1, p2]*aLHWbar[p2, p1];
+
+RGEaW2H42 = (I/4)*g2^2*aLH5bar[p1, p2]*aLHD1[p2, p1] - (I/4)*g2^2*aLH5[p1, p2]*aLHD1bar[p2, p1] + (I/8)*g2^2*aLH5bar[p1, p2]*aLHD2[p2, p1] - (I/8)*g2^2*aLH5[p1, p2]*aLHD2bar[p2, p1] - (2*I)*g2*aLH5bar[p1, p2]*aLHW[p2, p1] + (2*I)*g2*aLH5[p1, p2]*aLHWbar[p2, p1];
+
+RGEaW2H43 = -1/4*(g2^2*aLH5bar[p1, p2]*aLHD1[p2, p1]) - (g2^2*aLH5[p1, p2]*aLHD1bar[p2, p1])/4 - (g2^2*aLH5bar[p1, p2]*aLHD2[p2, p1])/8 - (g2^2*aLH5[p1, p2]*aLHD2bar[p2, p1])/8 - 2*g2*aLH5bar[p1, p2]*aLHW[p2, p1] - 2*g2*aLH5[p1, p2]*aLHWbar[p2, p1];
+
+RGEaW2H44 = (I/4)*g2^2*aLH5bar[p1, p2]*aLHD1[p2, p1] - (I/4)*g2^2*aLH5[p1, p2]*aLHD1bar[p2, p1] + (I/8)*g2^2*aLH5bar[p1, p2]*aLHD2[p2, p1] - (I/8)*g2^2*aLH5[p1, p2]*aLHD2bar[p2, p1] + (2*I)*g2*aLH5bar[p1, p2]*aLHW[p2, p1] - (2*I)*g2*aLH5[p1, p2]*aLHWbar[p2, p1];
+
+RGEaWBH41 = -1/2*(g1*g2*aLH5bar[p1, p2]*aLHD1[p2, p1]) - (g1*g2*aLH5[p1, p2]*aLHD1bar[p2, p1])/2 - (g1*g2*aLH5bar[p1, p2]*aLHD2[p2, p1])/4 - (g1*g2*aLH5[p1, p2]*aLHD2bar[p2, p1])/4;
+
+RGEaWBH42 = (I/2)*g1*g2*aLH5bar[p1, p2]*aLHD1[p2, p1] - (I/2)*g1*g2*aLH5[p1, p2]*aLHD1bar[p2, p1] + (I/4)*g1*g2*aLH5bar[p1, p2]*aLHD2[p2, p1] - (I/4)*g1*g2*aLH5[p1, p2]*aLHD2bar[p2, p1];
+
+RGEaWH4D21 = -4*g2*aLH5bar[p1, p2]*aLHD1[p2, p1] - 4*g2*aLH5[p1, p2]*aLHD1bar[p2, p1] - 2*g2*aLH5bar[p1, p2]*aLHD2[p2, p1] - 2*g2*aLH5[p1, p2]*aLHD2bar[p2, p1];
+
+RGEaWH4D22 = (4*I)*g2*aLH5bar[p1, p2]*aLHD1[p2, p1] - (4*I)*g2*aLH5[p1, p2]*aLHD1bar[p2, p1] + (2*I)*g2*aLH5bar[p1, p2]*aLHD2[p2, p1] - (2*I)*g2*aLH5[p1, p2]*aLHD2bar[p2, p1];
+
+RGEaWH4D23 = (2*I)*g2*aLH5bar[p1, p2]*aLHD1[p2, p1] - (2*I)*g2*aLH5[p1, p2]*aLHD1bar[p2, p1] + I*g2*aLH5bar[p1, p2]*aLHD2[p2, p1] - I*g2*aLH5[p1, p2]*aLHD2bar[p2, p1];
+
+RGEaWH4D24 = 2*g2*aLH5bar[p1, p2]*aLHD1[p2, p1] + 2*g2*aLH5[p1, p2]*aLHD1bar[p2, p1] + g2*aLH5bar[p1, p2]*aLHD2[p2, p1] + g2*aLH5[p1, p2]*aLHD2bar[p2, p1];
