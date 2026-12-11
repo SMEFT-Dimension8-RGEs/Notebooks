@@ -727,8 +727,8 @@ aquGH31[f1_, f2_] -> (3*gs*adH[f1, p1]*aHudbar[f2, p1])/(64*Pi^2) + (gs*adHbar[p
 aquGH31bar[f1_, f2_] -> (3*gs*adHbar[f1, p1]*aHud[f2, p1])/(64*Pi^2) + (gs*adH[p1, p2]*aquqd1bar[p1, f2, f1, p2])/(32*Pi^2) - (gs*adH[p1, p2]*aquqd8bar[p1, f2, f1, p2])/(192*Pi^2) - (gs*aHu[f2, p1]*auHbar[f1, p1])/(32*Pi^2) + (gs*aHq1[p1, f1]*auHbar[p1, f2])/(32*Pi^2) - (gs*aHq3[p1, f1]*auHbar[p1, f2])/(8*Pi^2) - (aHbox*gs*aHud[f2, p1]*YDbar[f1, p1])/(32*Pi^2) + (3*aHD*gs*aHud[f2, p1]*YDbar[f1, p1])/(128*Pi^2) + (gs*aHq3[p1, f1]*aHud[f2, p2]*YDbar[p1, p2])/(32*Pi^2) - (aHD*gs*aHu[f2, p1]*YUbar[f1, p1])/(64*Pi^2) + (aHD*gs*aHq1[p1, f1]*YUbar[p1, f2])/(64*Pi^2) + (aHbox*gs*aHq3[p1, f1]*YUbar[p1, f2])/(16*Pi^2) - (aHD*gs*aHq3[p1, f1]*YUbar[p1, f2])/(32*Pi^2) - (gs*aHq1[p1, f1]*aHu[f2, p2]*YUbar[p1, p2])/(16*Pi^2) - (gs*aHq3[p1, f1]*aHu[f2, p2]*YUbar[p1, p2])/(8*Pi^2)
 };
 
-(* Example (an input of the notebook): HoldForm[Expand[-32*Pi^2*rleH3D29[m, n] /. alldivs]] *)
+(* Example (an input of the notebook): HoldForm[Expand[-32*Pi^2*rleH3D29[f1, f2] /. alldivs]] *)
 
-(* Example (an input of the notebook): HoldForm[Expand[-32*Pi^2*rleH3D27[m, n] /. alldivs]] *)
+(* Example (an input of the notebook): HoldForm[Expand[-32*Pi^2*rleH3D27[f1, f2] /. alldivs]] *)
 
-(* Example (an input of the notebook): HoldForm[Expand[-32*Pi^2*rleH3D214[m, n] /. alldivs]] *)
+(* Example (an input of the notebook): HoldForm[Expand[-32*Pi^2*rleH3D214[f1, f2] /. alldivs]] *)

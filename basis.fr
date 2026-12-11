@@ -1839,14 +1839,14 @@ OlequB2   := ExpandIndices[(alequB2[f1,f2,f3,f4] Eps[i1,i2] LLbar[sp1,i1,f1]. ER
 OlequB3   := ExpandIndices[(alequB3[f1,f2,f3,f4] Eps[i1,i2] LLbar[sp1,i1,f1]. sigma[mu,rho,sp1,sp2]. ER[sp2,f2] QLbar[sp3,i2,c1,f3]. sigma[rho,nu,sp3,sp4]. UR[sp4,c1,f4] FS[B,mu,nu])]  (* + h.c. *)
 
 (* Class 19 (B-violating): psi^4 X  + h.c. *)
-(* Color conventions: c1 = gamma (q_s color), c2 = delta (summed with T),     *)
-(*                    c3 = alpha (d/q_p color), c4 = beta (u/q_r color).       *)
+(* Colour conventions: c1 = gamma (q_s colour), c2 = delta (summed with T),   *)
+(*                     c3 = alpha (d/q_p colour), c4 = beta (u/q_r colour).    *)
 (* FeynRules: T[A,i,j] = (T^A)_{ij}, row i; a quark field psi_j contracts with the COLUMN index, (T^A psi)_i.      *)
 
 (***************************************************************************************************)
 OlqudG1   := ExpandIndices[(alqudG1[f1,f2,f3,f4] T[d1,c2,c1] Eps[c2,c3,c4] Eps[i1,i2] anti[CC[DR]][sp1,c3,f1]. sigma[mu,nu,sp1,sp2]. UR[sp2,c4,f2] anti[CC[QL]][sp3,i1,c1,f3]. LL[sp3,i2,f4] FS[G,mu,nu,d1])]  (* + h.c. *)
 OlqudG2   := ExpandIndices[(alqudG2[f1,f2,f3,f4] T[d1,c2,c1] Eps[c2,c3,c4] Eps[i1,i2] anti[CC[DR]][sp1,c3,f1]. UR[sp1,c4,f2] anti[CC[QL]][sp3,i1,c1,f3]. sigma[mu,nu,sp3,sp4]. LL[sp4,i2,f4] FS[G,mu,nu,d1])]  (* + h.c. *)
-(* Symmetrisations D_(mu D_nu) and colour (ab) are written without a factor 1/2. *)
+(* Symmetrizations D_(mu D_nu) and colour (ab) are written without a factor 1/2. *)
 OlqudG3   := ExpandIndices[(alqudG3[f1,f2,f3,f4] (T[d1,c2,c3] Eps[c4,c1,c2] + T[d1,c2,c4] Eps[c3,c1,c2]) Eps[i1,i2] anti[CC[DR]][sp1,c3,f1]. sigma[mu,nu,sp1,sp2]. UR[sp2,c4,f2] anti[CC[QL]][sp3,i1,c1,f3]. LL[sp3,i2,f4] FS[G,mu,nu,d1])]  (* + h.c. *)
 OlqudG4   := ExpandIndices[(alqudG4[f1,f2,f3,f4] (T[d1,c2,c3] Eps[c4,c1,c2] + T[d1,c2,c4] Eps[c3,c1,c2]) Eps[i1,i2] anti[CC[DR]][sp1,c3,f1]. UR[sp1,c4,f2] anti[CC[QL]][sp3,i1,c1,f3]. sigma[mu,nu,sp3,sp4]. LL[sp4,i2,f4] FS[G,mu,nu,d1])]  (* + h.c. *)
 OlqudW1   := ExpandIndices[(alqudW1[f1,f2,f3,f4] Eps[c1,c2,c3] Eps[i1,i4] 2 Ta[j1,i4,i2] anti[CC[DR]][sp1,c1,f1]. sigma[mu,nu,sp1,sp2]. UR[sp2,c2,f2] anti[CC[QL]][sp3,i1,c3,f3]. LL[sp3,i2,f4] FS[Wi,mu,nu,j1])]  (* + h.c. *)
@@ -1854,7 +1854,7 @@ OlqudW2   := ExpandIndices[(alqudW2[f1,f2,f3,f4] Eps[c1,c2,c3] Eps[i1,i4] 2 Ta[j
 OlqudB1   := ExpandIndices[(alqudB1[f1,f2,f3,f4] Eps[c1,c2,c3] Eps[i1,i2] anti[CC[DR]][sp1,c1,f1]. sigma[mu,nu,sp1,sp2]. UR[sp2,c2,f2] anti[CC[QL]][sp3,i1,c3,f3]. LL[sp3,i2,f4] FS[B,mu,nu])]  (* + h.c. *)
 OlqudB2   := ExpandIndices[(alqudB2[f1,f2,f3,f4] Eps[c1,c2,c3] Eps[i1,i2] anti[CC[DR]][sp1,c1,f1]. UR[sp1,c2,f2] anti[CC[QL]][sp3,i1,c3,f3]. sigma[mu,nu,sp3,sp4]. LL[sp4,i2,f4] FS[B,mu,nu])]  (* + h.c. *)
 
-(* Oeq2uG1/2 and Oeu2dG2/3 use the colour tensor (T^A)^delta_alpha eps_{beta gamma delta}; the (anti)symmetrised
+(* Oeq2uG1/2 and Oeu2dG2/3 use the colour tensor (T^A)^delta_alpha eps_{beta gamma delta}; the (anti)symmetrized
    tensors of Murphy's table cover only half of the flavour space. *)
 Oeq2uG1   := ExpandIndices[(aeq2uG1[f1,f2,f3,f4] T[d1,c2,c3] Eps[c4,c1,c2] Eps[i1,i2] anti[CC[QL]][sp1,i1,c3,f1]. sigma[mu,nu,sp1,sp2]. QL[sp2,i2,c4,f2] anti[CC[UR]][sp3,c1,f3]. ER[sp3,f4] FS[G,mu,nu,d1])]  (* + h.c. *)
 Oeq2uG2   := ExpandIndices[(aeq2uG2[f1,f2,f3,f4] T[d1,c2,c3] Eps[c4,c1,c2] Eps[i1,i2] anti[CC[QL]][sp1,i1,c3,f1]. QL[sp1,i2,c4,f2] anti[CC[UR]][sp3,c1,f3]. sigma[mu,nu,sp3,sp4]. ER[sp4,f4] FS[G,mu,nu,d1])]  (* + h.c. *)

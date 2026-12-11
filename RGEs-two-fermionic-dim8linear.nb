@@ -10,10 +10,10 @@
 NotebookFileLineBreakTest
 NotebookFileLineBreakTest
 NotebookDataPosition[       158,          7]
-NotebookDataLength[  14799140,     369032]
-NotebookOptionsPosition[  14796822,     369000]
-NotebookOutlinePosition[  14797092,     369013]
-CellTagsIndexPosition[  14797049,     369010]
+NotebookDataLength[  14799126,     369027]
+NotebookOptionsPosition[  14796808,     368995]
+NotebookOutlinePosition[  14797078,     369008]
+CellTagsIndexPosition[  14797035,     369005]
 WindowFrame->Normal*)
 
 (* Beginning of Notebook Content *)
@@ -368263,12 +368263,7 @@ Cell[BoxData[
 
 Cell["Yukawa matrices (proportional to mu^4)", "Section"],
 
-Cell["\<\
-Contributions proportional to mu^4 to the Yukawa matrices (L_SM conventions \
-above). From the dimension-8 bosonic and two-fermion operators, including the \
-field normalisation from the one-loop divergences of the Higgs and fermion \
-kinetic terms:\
-\>", "Text"],
+Cell["Contributions proportional to mu^4 to the Yukawa matrices (L_SM conventions above). From the dimension-8 bosonic and two-fermion operators, including the field normalization from the one-loop divergences of the Higgs and fermion kinetic terms:", "Text"],
 
 Cell[BoxData[
  RowBox[{
@@ -369030,10 +369025,10 @@ Cell[13778402, 343450, 472881, 12141, 70, "Input",ExpressionUUID->"1a7b9e2a-484a
 Cell[14251286, 355593, 60, 0, 70, "Text",ExpressionUUID->"c778bc8a-cd65-4e02-873c-fef19f22a7ad"],
 Cell[14251349, 355595, 516846, 12666, 70, "Input",ExpressionUUID->"55df9c4f-e9da-42bd-ad43-5a61487987cd"],
 Cell[14768198, 368263, 57, 0, 70, "Section",ExpressionUUID->"3edd21af-46d5-429d-b726-54f0d253dd4b"],
-Cell[14768258, 368265, 273, 5, 70, "Text",ExpressionUUID->"124f8eed-04ba-411e-9411-f9f30c650ee5"],
-Cell[14768534, 368272, 14481, 382, 70, "Input",ExpressionUUID->"4fc6f555-bcd5-488b-91df-7c20cb354914"],
-Cell[14783018, 368656, 60, 0, 70, "Text",ExpressionUUID->"d46dc4ae-7b37-4733-8785-1da090a0195a"],
-Cell[14783081, 368658, 13737, 340, 70, "Input",ExpressionUUID->"024f5a61-aa05-41e7-9c3e-3f723d2365bf"]
+Cell[14768258, 368265, 259, 0, 70, "Text",ExpressionUUID->"124f8eed-04ba-411e-9411-f9f30c650ee5"],
+Cell[14768520, 368267, 14481, 382, 70, "Input",ExpressionUUID->"4fc6f555-bcd5-488b-91df-7c20cb354914"],
+Cell[14783004, 368651, 60, 0, 70, "Text",ExpressionUUID->"d46dc4ae-7b37-4733-8785-1da090a0195a"],
+Cell[14783067, 368653, 13737, 340, 70, "Input",ExpressionUUID->"024f5a61-aa05-41e7-9c3e-3f723d2365bf"]
 }
 ]
 *)

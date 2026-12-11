@@ -918,7 +918,7 @@ auWbar[f1_, f2_] -> (-5*g2*\[Mu]^2*aq2udD21bar[p1, f2, f1, p2]*YD[p1, p2])/12 - 
    ================================================================================================================ *)
 
 (* Contributions proportional to mu^4 to the Yukawa matrices (L_SM conventions above). From the dimension-8 bosonic
-   and two-fermion operators, including the field normalisation from the one-loop divergences of the Higgs and
+   and two-fermion operators, including the field normalization from the one-loop divergences of the Higgs and
    fermion kinetic terms: *)
 
 allrgesdim4 = {

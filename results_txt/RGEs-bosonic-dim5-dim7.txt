@@ -6,15 +6,15 @@
    \[Lambda], \[Mu], ...
 
    In Mathematica, Get["<path>/RGEs-bosonic-dim5-dim7.txt"] defines the same variables as evaluating the notebook:
-   lnvdivsdim6, lnvdivsh4, lnvdivsh6, lnvdivsh8, RGE\[Lambda], RGE\[Mu]2, RGEaH, RGEaHbox, RGEaHD, RGEaHG, RGEaHGT,
-   RGEaHW, RGEaHWT, RGEaHB, RGEaHBT, RGEaHWB, RGEaHWBT, RGEaH8, RGEaH61, RGEaH62, RGEaH42, RGEaW2H41, RGEaW2H42,
+   lnvdivsdim6, lnvdivsh4, lnvdivsh6, lnvdivsh8, RGEaH8, RGEaH61, RGEaH62, RGEaH42, RGEaW2H41, RGEaW2H42,
    RGEaW2H43, RGEaW2H44, RGEaWBH41, RGEaWBH42, RGEaWH4D21, RGEaWH4D22, RGEaWH4D23, RGEaWH4D24, RGEaH41, RGEaH43,
    RGEaG3H21, RGEaG3H22, RGEaW3H21, RGEaW3H22, RGEaW2BH21, RGEaW2BH22, RGEaB2H41, RGEaB2H42, RGEaG2H41, RGEaG2H42,
    RGEaBH4D21, RGEaBH4D22, RGEaB2H2D21, RGEaB2H2D22, RGEaB2H2D23, RGEaW2H2D21, RGEaW2H2D22, RGEaW2H2D23,
    RGEaW2H2D24, RGEaW2H2D25, RGEaW2H2D26, RGEaWBH2D21, RGEaWBH2D22, RGEaWBH2D23, RGEaWBH2D24, RGEaWBH2D25,
-   RGEaWBH2D26, RGEaG2H2D21, RGEaG2H2D22, RGEaG2H2D23. The lists of divergences, which the notebook only displays,
-   are called lnvdivsdim6, lnvdivsh4, lnvdivsh6, lnvdivsh8 here; the comments inside them are those of the
-   notebook.
+   RGEaWBH2D26, RGEaG2H2D21, RGEaG2H2D22, RGEaG2H2D23, RGEaH, RGEaHbox, RGEaHD, RGEaHG, RGEaHGT, RGEaHW, RGEaHWT,
+   RGEaHB, RGEaHBT, RGEaHWB, RGEaHWBT, RGE\[Lambda], RGE\[Mu]2. The lists of divergences, which the notebook only
+   displays, are called lnvdivsdim6, lnvdivsh4, lnvdivsh6, lnvdivsh8 here; the comments inside them are those of
+   the notebook.
 
    Generated from the notebook on 2026-12-11; the definitions are identical to those of the notebook. *)
 
@@ -39,7 +39,7 @@
    ################################################################################################################ *)
 
 (* ================================================================================================================
-   All d6 contributions (at order 1/\[CapitalLambda]^2)
+   All dimension-6 contributions (at order 1/\[CapitalLambda]^2)
    ================================================================================================================ *)
 
 lnvdivsdim6 = {
@@ -121,45 +121,11 @@ aH8 -> (* d5^4: 1/\[CapitalLambda]^4 *) -(aLH5[p2, p1] aLH5[p3, p4] aLH5bar[p1, 
 };
 
 (* ################################################################################################################
-   RGEs
+   RGEs (at order 1/\[CapitalLambda]^4)
    ################################################################################################################ *)
 
 (* ================================================================================================================
-   Dimension 4 (at order 1/\[CapitalLambda]^4)
-   ================================================================================================================ *)
-
-RGE\[Lambda] = -4*\[Mu]^4*aLH5bar[p1, p2]*aLHD2[p2, p1] - 4*\[Mu]^4*aLH5[p1, p2]*aLHD2bar[p2, p1];
-
-RGE\[Mu]2 = 0;
-
-(* ================================================================================================================
-   Dimension 6 (at order 1/\[CapitalLambda]^4)
-   ================================================================================================================ *)
-
-RGEaH = -4*aHD*\[Mu]^2*aLH5[p1, p2]*aLH5bar[p2, p1] + 16*\[Mu]^2*aHl1[p1, p2]*aLH5[p3, p1]*aLH5bar[p2, p3] - 16*\[Mu]^2*aHl3[p1, p2]*aLH5[p3, p1]*aLH5bar[p2, p3] + 4*\[Mu]^2*aLH5bar[p1, p2]*aLH7[p2, p1] + 4*\[Mu]^2*aLH5[p1, p2]*aLH7bar[p2, p1] + (g2^2*\[Mu]^2*aLH5bar[p1, p2]*aLHD1[p2, p1])/2 + (g2^2*\[Mu]^2*aLH5[p1, p2]*aLHD1bar[p2, p1])/2 + (g2^2*\[Mu]^2*aLH5bar[p1, p2]*aLHD2[p2, p1])/4 + 8*\[Lambda]*\[Mu]^2*aLH5bar[p1, p2]*aLHD2[p2, p1] + (g2^2*\[Mu]^2*aLH5[p1, p2]*aLHD2bar[p2, p1])/4 + 8*\[Lambda]*\[Mu]^2*aLH5[p1, p2]*aLHD2bar[p2, p1];
-
-RGEaHbox = 8*\[Mu]^2*aLH5bar[p1, p2]*aLHD2[p2, p1] + 8*\[Mu]^2*aLH5[p1, p2]*aLHD2bar[p2, p1];
-
-RGEaHD = 8*\[Mu]^2*aLH5bar[p1, p2]*aLHD2[p2, p1] + 8*\[Mu]^2*aLH5[p1, p2]*aLHD2bar[p2, p1];
-
-RGEaHG = 0;
-
-RGEaHGT = 0;
-
-RGEaHW = 0;
-
-RGEaHWT = 0;
-
-RGEaHB = 0;
-
-RGEaHBT = 0;
-
-RGEaHWB = 0;
-
-RGEaHWBT = 0;
-
-(* ================================================================================================================
-   Dimension 8 (at order 1/\[CapitalLambda]^4)
+   Dimension 8
    ================================================================================================================ *)
 
 RGEaH8 = 8*aHD*\[Lambda]*aLH5[p1, p2]*aLH5bar[p2, p1] - 32*\[Lambda]*aHl1[p1, p2]*aLH5[p3, p1]*aLH5bar[p2, p3] + 32*\[Lambda]*aHl3[p1, p2]*aLH5[p3, p1]*aLH5bar[p2, p3] + 16*aLH5[p2, p1]*aLH5[p3, p4]*aLH5bar[p1, p3]*aLH5bar[p4, p2] - 8*\[Lambda]*aLH5bar[p1, p2]*aLH7[p2, p1] - 8*\[Lambda]*aLH5[p1, p2]*aLH7bar[p2, p1] - g2^2*\[Lambda]*aLH5bar[p1, p2]*aLHD1[p2, p1] - g2^2*\[Lambda]*aLH5[p1, p2]*aLHD1bar[p2, p1] - (g2^2*\[Lambda]*aLH5bar[p1, p2]*aLHD2[p2, p1])/2 - (g2^2*\[Lambda]*aLH5[p1, p2]*aLHD2bar[p2, p1])/2;
@@ -253,3 +219,37 @@ RGEaG2H2D21 = 0;
 RGEaG2H2D22 = 0;
 
 RGEaG2H2D23 = 0;
+
+(* ================================================================================================================
+   Dimension 6
+   ================================================================================================================ *)
+
+RGEaH = -4*aHD*\[Mu]^2*aLH5[p1, p2]*aLH5bar[p2, p1] + 16*\[Mu]^2*aHl1[p1, p2]*aLH5[p3, p1]*aLH5bar[p2, p3] - 16*\[Mu]^2*aHl3[p1, p2]*aLH5[p3, p1]*aLH5bar[p2, p3] + 4*\[Mu]^2*aLH5bar[p1, p2]*aLH7[p2, p1] + 4*\[Mu]^2*aLH5[p1, p2]*aLH7bar[p2, p1] + (g2^2*\[Mu]^2*aLH5bar[p1, p2]*aLHD1[p2, p1])/2 + (g2^2*\[Mu]^2*aLH5[p1, p2]*aLHD1bar[p2, p1])/2 + (g2^2*\[Mu]^2*aLH5bar[p1, p2]*aLHD2[p2, p1])/4 + 8*\[Lambda]*\[Mu]^2*aLH5bar[p1, p2]*aLHD2[p2, p1] + (g2^2*\[Mu]^2*aLH5[p1, p2]*aLHD2bar[p2, p1])/4 + 8*\[Lambda]*\[Mu]^2*aLH5[p1, p2]*aLHD2bar[p2, p1];
+
+RGEaHbox = 8*\[Mu]^2*aLH5bar[p1, p2]*aLHD2[p2, p1] + 8*\[Mu]^2*aLH5[p1, p2]*aLHD2bar[p2, p1];
+
+RGEaHD = 8*\[Mu]^2*aLH5bar[p1, p2]*aLHD2[p2, p1] + 8*\[Mu]^2*aLH5[p1, p2]*aLHD2bar[p2, p1];
+
+RGEaHG = 0;
+
+RGEaHGT = 0;
+
+RGEaHW = 0;
+
+RGEaHWT = 0;
+
+RGEaHB = 0;
+
+RGEaHBT = 0;
+
+RGEaHWB = 0;
+
+RGEaHWBT = 0;
+
+(* ================================================================================================================
+   Dimension 4
+   ================================================================================================================ *)
+
+RGE\[Lambda] = -4*\[Mu]^4*aLH5bar[p1, p2]*aLHD2[p2, p1] - 4*\[Mu]^4*aLH5[p1, p2]*aLHD2bar[p2, p1];
+
+RGE\[Mu]2 = 0;
