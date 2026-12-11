@@ -6,10 +6,15 @@
    \[Lambda], \[Mu], ...
 
    In Mathematica, Get["<path>/RGEs-bosonic-dim6squared.txt"] defines the same variables as evaluating the
-   notebook: RGE\[Lambda], RGEaH, RGEaHD, RGEaHbox, RGEaH8, RGEaH61, RGEaH62, RGEaH41, RGEaH42, RGEaH43, RGEaW2H41,
-   RGEaB2H41, RGEaWH4D21, RGEaBH4D21.
+   notebook: RGE\[Lambda], RGE\[Mu]2, RGEaH, RGEaHD, RGEaHbox, RGEaHG, RGEaHGT, RGEaHW, RGEaHWT, RGEaHB, RGEaHBT,
+   RGEaHWB, RGEaHWBT, RGEaH8, RGEaH61, RGEaH62, RGEaH41, RGEaH42, RGEaH43, RGEaW2H41, RGEaB2H41, RGEaWH4D21,
+   RGEaBH4D21, RGEaG3H21, RGEaG3H22, RGEaW3H21, RGEaW3H22, RGEaW2BH21, RGEaW2BH22, RGEaW2H42, RGEaW2H43, RGEaW2H44,
+   RGEaWBH41, RGEaWBH42, RGEaB2H42, RGEaG2H41, RGEaG2H42, RGEaWH4D22, RGEaWH4D23, RGEaWH4D24, RGEaBH4D22,
+   RGEaB2H2D21, RGEaB2H2D22, RGEaB2H2D23, RGEaW2H2D21, RGEaW2H2D22, RGEaW2H2D23, RGEaW2H2D24, RGEaW2H2D25,
+   RGEaW2H2D26, RGEaWBH2D21, RGEaWBH2D22, RGEaWBH2D23, RGEaWBH2D24, RGEaWBH2D25, RGEaWBH2D26, RGEaG2H2D21,
+   RGEaG2H2D22, RGEaG2H2D23.
 
-   Generated from the notebook on 2026-12-08; the definitions are identical to those of the notebook. *)
+   Generated from the notebook on 2026-12-11; the definitions are identical to those of the notebook. *)
 
 (* One-loop RGEs of the bosonic operators, quadratic in the dimension-6 Wilson coefficients (arXiv:2106.05291): 16
    Pi^2 mu dC/dmu, with the names of basis.fr. aH, aHbox, aHD are C_H, C_Hbox, C_HD; aHl1, aHl3, aHq1, aHq3, aHe,
@@ -17,15 +22,17 @@
    operators; aH8, aH61, .. those of the dimension-8 bosonic operators. All coefficients include their powers of
    1/Lambda. ..bar denotes the complex conjugate, and the Hermiticity of aHl1, aHl3, aHq1, aHq3, aHe, aHu, aHd is
    used. Conventions as in the other notebooks: L_SM contains mu^2 |phi|^2 - lambda |phi|^4 - (YE lbar phi e + YD
-   qbar phi d + YU qbar phi~ u + h.c.), D_mu = d_mu - i g A_mu; p1, p2, .. are summed flavour indices. The
-   contributions linear in the dimension-8 coefficients are in RGEs-bosonic-dim8.nb, under the same names; the
-   complete RGE is the sum of the two. *)
+   qbar phi d + YU qbar phi~ u + h.c.), D_mu = d_mu - i g A_mu, eps^{0123} = +1; p1, p2, .. are summed flavour
+   indices. The contributions linear in the dimension-8 coefficients are in RGEs-bosonic-dim8.nb, under the same
+   names; the complete RGE is the sum of the two. RGEs that vanish at this order are set to 0. *)
 
 (* ================================================================================================================
    dim-4
    ================================================================================================================ *)
 
 RGE\[Lambda] = 24*aHbox^2*\[Mu]^4 - 24*aHbox*aHD*\[Mu]^4 + 5*aHD^2*\[Mu]^4;
+
+RGE\[Mu]2 = 0;
 
 (* ================================================================================================================
    dim-6
@@ -36,6 +43,22 @@ RGEaH = -222*aH*aHbox*\[Mu]^2 + 51*aH*aHD*\[Mu]^2 + (20*aHbox^2*g1^2*\[Mu]^2)/3 
 RGEaHD = -4*aHbox*aHD*\[Mu]^2 + 10*aHD^2*\[Mu]^2;
 
 RGEaHbox = -36*aHbox^2*\[Mu]^2 + 14*aHbox*aHD*\[Mu]^2 + (3*aHD^2*\[Mu]^2)/2;
+
+RGEaHG = 0;
+
+RGEaHGT = 0;
+
+RGEaHW = 0;
+
+RGEaHWT = 0;
+
+RGEaHB = 0;
+
+RGEaHBT = 0;
+
+RGEaHWB = 0;
+
+RGEaHWBT = 0;
 
 (* ================================================================================================================
    dim-8
@@ -60,3 +83,75 @@ RGEaB2H41 = (aHD^2*g1^2)/8 + g1^2*aHd[p1, p2]*aHd[p2, p1] + (g1^2*aHe[p1, p2]*aH
 RGEaWH4D21 = -(aHD^2*g2) - 8*g2*aHd[p1, p2]*aHd[p2, p1] - (8*g2*aHe[p1, p2]*aHe[p2, p1])/3 - (16*g2*aHl1[p1, p2]*aHl1[p2, p1])/3 + 16*g2*aHl3[p1, p2]*aHl3[p2, p1] - 16*g2*aHq1[p1, p2]*aHq1[p2, p1] + 48*g2*aHq3[p1, p2]*aHq3[p2, p1] - 8*g2*aHu[p1, p2]*aHu[p2, p1] - 8*g2*aHud[p1, p2]*aHudbar[p1, p2];
 
 RGEaBH4D21 = aHD^2*g1 + 8*g1*aHd[p1, p2]*aHd[p2, p1] + (8*g1*aHe[p1, p2]*aHe[p2, p1])/3 + (16*g1*aHl1[p1, p2]*aHl1[p2, p1])/3 - 16*g1*aHl3[p1, p2]*aHl3[p2, p1] + 16*g1*aHq1[p1, p2]*aHq1[p2, p1] - 48*g1*aHq3[p1, p2]*aHq3[p2, p1] + 8*g1*aHu[p1, p2]*aHu[p2, p1] + 8*g1*aHud[p1, p2]*aHudbar[p1, p2];
+
+RGEaG3H21 = 0;
+
+RGEaG3H22 = 0;
+
+RGEaW3H21 = 0;
+
+RGEaW3H22 = 0;
+
+RGEaW2BH21 = 0;
+
+RGEaW2BH22 = 0;
+
+RGEaW2H42 = 0;
+
+RGEaW2H43 = 0;
+
+RGEaW2H44 = 0;
+
+RGEaWBH41 = 0;
+
+RGEaWBH42 = 0;
+
+RGEaB2H42 = 0;
+
+RGEaG2H41 = 0;
+
+RGEaG2H42 = 0;
+
+RGEaWH4D22 = 0;
+
+RGEaWH4D23 = 0;
+
+RGEaWH4D24 = 0;
+
+RGEaBH4D22 = 0;
+
+RGEaB2H2D21 = 0;
+
+RGEaB2H2D22 = 0;
+
+RGEaB2H2D23 = 0;
+
+RGEaW2H2D21 = 0;
+
+RGEaW2H2D22 = 0;
+
+RGEaW2H2D23 = 0;
+
+RGEaW2H2D24 = 0;
+
+RGEaW2H2D25 = 0;
+
+RGEaW2H2D26 = 0;
+
+RGEaWBH2D21 = 0;
+
+RGEaWBH2D22 = 0;
+
+RGEaWBH2D23 = 0;
+
+RGEaWBH2D24 = 0;
+
+RGEaWBH2D25 = 0;
+
+RGEaWBH2D26 = 0;
+
+RGEaG2H2D21 = 0;
+
+RGEaG2H2D22 = 0;
+
+RGEaG2H2D23 = 0;

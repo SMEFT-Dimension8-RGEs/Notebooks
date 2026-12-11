@@ -10,29 +10,15 @@
 NotebookFileLineBreakTest
 NotebookFileLineBreakTest
 NotebookDataPosition[       158,          7]
-NotebookDataLength[    111359,       3112]
-NotebookOptionsPosition[    110369,       3086]
-NotebookOutlinePosition[    110734,       3102]
-CellTagsIndexPosition[    110691,       3099]
+NotebookDataLength[    113122,       3098]
+NotebookOptionsPosition[    112133,       3072]
+NotebookOutlinePosition[    112498,       3088]
+CellTagsIndexPosition[    112455,       3085]
 WindowFrame->Normal*)
 
 (* Beginning of Notebook Content *)
 Notebook[{
-Cell["\<\
-One-loop RGEs of the bosonic operators, quadratic in the dimension-6 Wilson \
-coefficients (arXiv:2106.05291): 16 Pi^2 mu dC/dmu, with the names of \
-basis.fr. aH, aHbox, aHD are C_H, C_Hbox, C_HD; aHl1, aHl3, aHq1, aHq3, aHe, \
-aHu, aHd, aHud the coefficients of the Higgs-current operators; aeH, auH, adH \
-those of the Yukawa-like operators; aH8, aH61, .. those of the dimension-8 \
-bosonic operators. All coefficients include their powers of 1/Lambda. ..bar \
-denotes the complex conjugate, and the Hermiticity of aHl1, aHl3, aHq1, aHq3, \
-aHe, aHu, aHd is used. Conventions as in the other notebooks: L_SM contains \
-mu^2 |phi|^2 - lambda |phi|^4 - (YE lbar phi e + YD qbar phi d + YU qbar phi~ \
-u + h.c.), D_mu = d_mu - i g A_mu; p1, p2, .. are summed flavour indices. The \
-contributions linear in the dimension-8 coefficients are in \
-RGEs-bosonic-dim8.nb, under the same names; the complete RGE is the sum of \
-the two.\
-\>", "Text"],
+Cell["One-loop RGEs of the bosonic operators, quadratic in the dimension-6 Wilson coefficients (arXiv:2106.05291): 16 Pi^2 mu dC/dmu, with the names of basis.fr. aH, aHbox, aHD are C_H, C_Hbox, C_HD; aHl1, aHl3, aHq1, aHq3, aHe, aHu, aHd, aHud the coefficients of the Higgs-current operators; aeH, auH, adH those of the Yukawa-like operators; aH8, aH61, .. those of the dimension-8 bosonic operators. All coefficients include their powers of 1/Lambda. ..bar denotes the complex conjugate, and the Hermiticity of aHl1, aHl3, aHq1, aHq3, aHe, aHu, aHd is used. Conventions as in the other notebooks: L_SM contains mu^2 |phi|^2 - lambda |phi|^4 - (YE lbar phi e + YD qbar phi d + YU qbar phi~ u + h.c.), D_mu = d_mu - i g A_mu, eps^{0123} = +1; p1, p2, .. are summed flavour indices. The contributions linear in the dimension-8 coefficients are in RGEs-bosonic-dim8.nb, under the same names; the complete RGE is the sum of the two. RGEs that vanish at this order are set to 0.", "Text"],
 
 Cell[CellGroupData[{
 
@@ -50,7 +36,7 @@ Cell[BoxData[
      SuperscriptBox["\[Mu]", "4"]}], "+", 
     RowBox[{"5", " ", 
      SuperscriptBox["aHD", "2"], " ", 
-     SuperscriptBox["\[Mu]", "4"]}]}]}], ";"}]], "Input"]
+     SuperscriptBox["\[Mu]", "4"]}]}]}], ";", RowBox[{"RGE\[Mu]2", "=", "0"}], ";"}]], "Input"]
 }, Closed]],
 
 Cell[CellGroupData[{
@@ -777,7 +763,7 @@ Cell[BoxData[
     FractionBox[
      RowBox[{"3", " ", 
       SuperscriptBox["aHD", "2"], " ", 
-      SuperscriptBox["\[Mu]", "2"]}], "2"]}]}], ";"}]], "Input"]
+      SuperscriptBox["\[Mu]", "2"]}], "2"]}]}], ";", RowBox[{"RGEaHG", "=", "0"}], ";", RowBox[{"RGEaHGT", "=", "0"}], ";", RowBox[{"RGEaHW", "=", "0"}], ";", RowBox[{"RGEaHWT", "=", "0"}], ";", RowBox[{"RGEaHB", "=", "0"}], ";", RowBox[{"RGEaHBT", "=", "0"}], ";", RowBox[{"RGEaHWB", "=", "0"}], ";", RowBox[{"RGEaHWBT", "=", "0"}], ";"}]], "Input"]
 }, Closed]],
 
 Cell[CellGroupData[{
@@ -3081,7 +3067,7 @@ Cell[BoxData[
      RowBox[{"aHud", "[", 
       RowBox[{"p1", ",", "p2"}], "]"}], " ", 
      RowBox[{"aHudbar", "[", 
-      RowBox[{"p1", ",", "p2"}], "]"}]}]}]}], ";"}]], "Input"]
+      RowBox[{"p1", ",", "p2"}], "]"}]}]}]}], ";", RowBox[{"RGEaG3H21", "=", "0"}], ";", RowBox[{"RGEaG3H22", "=", "0"}], ";", RowBox[{"RGEaW3H21", "=", "0"}], ";", RowBox[{"RGEaW3H22", "=", "0"}], ";", RowBox[{"RGEaW2BH21", "=", "0"}], ";", RowBox[{"RGEaW2BH22", "=", "0"}], ";", RowBox[{"RGEaW2H42", "=", "0"}], ";", RowBox[{"RGEaW2H43", "=", "0"}], ";", RowBox[{"RGEaW2H44", "=", "0"}], ";", RowBox[{"RGEaWBH41", "=", "0"}], ";", RowBox[{"RGEaWBH42", "=", "0"}], ";", RowBox[{"RGEaB2H42", "=", "0"}], ";", RowBox[{"RGEaG2H41", "=", "0"}], ";", RowBox[{"RGEaG2H42", "=", "0"}], ";", RowBox[{"RGEaWH4D22", "=", "0"}], ";", RowBox[{"RGEaWH4D23", "=", "0"}], ";", RowBox[{"RGEaWH4D24", "=", "0"}], ";", RowBox[{"RGEaBH4D22", "=", "0"}], ";", RowBox[{"RGEaB2H2D21", "=", "0"}], ";", RowBox[{"RGEaB2H2D22", "=", "0"}], ";", RowBox[{"RGEaB2H2D23", "=", "0"}], ";", RowBox[{"RGEaW2H2D21", "=", "0"}], ";", RowBox[{"RGEaW2H2D22", "=", "0"}], ";", RowBox[{"RGEaW2H2D23", "=", "0"}], ";", RowBox[{"RGEaW2H2D24", "=", "0"}], ";", RowBox[{"RGEaW2H2D25", "=", "0"}], ";", RowBox[{"RGEaW2H2D26", "=", "0"}], ";", RowBox[{"RGEaWBH2D21", "=", "0"}], ";", RowBox[{"RGEaWBH2D22", "=", "0"}], ";", RowBox[{"RGEaWBH2D23", "=", "0"}], ";", RowBox[{"RGEaWBH2D24", "=", "0"}], ";", RowBox[{"RGEaWBH2D25", "=", "0"}], ";", RowBox[{"RGEaWBH2D26", "=", "0"}], ";", RowBox[{"RGEaG2H2D21", "=", "0"}], ";", RowBox[{"RGEaG2H2D22", "=", "0"}], ";", RowBox[{"RGEaG2H2D23", "=", "0"}], ";"}]], "Input"]
 }, Closed]]
 },
 WindowSize->{1848, 1016},
@@ -3101,18 +3087,18 @@ CellTagsIndex->{}
 *)
 (*NotebookFileOutline
 Notebook[{
-Cell[558, 20, 953, 14, 105, "Text",ExpressionUUID->"c664f81e-f574-4832-9dc6-71e904046e35"],
+Cell[558, 20, 983, 0, 105, "Text",ExpressionUUID->"c664f81e-f574-4832-9dc6-71e904046e35"],
 Cell[CellGroupData[{
-Cell[1536, 38, 94, 1, 105, "Section",ExpressionUUID->"97cceb25-0418-4aa3-a10e-546e74fbe27a"],
-Cell[1633, 41, 388, 11, 105, "Input",ExpressionUUID->"76a35ca5-0f53-489d-bbe5-c104e583060a"]
+Cell[1566, 24, 94, 1, 105, "Section",ExpressionUUID->"97cceb25-0418-4aa3-a10e-546e74fbe27a"],
+Cell[1663, 27, 426, 11, 105, "Input",ExpressionUUID->"76a35ca5-0f53-489d-bbe5-c104e583060a"]
 }, Closed]],
 Cell[CellGroupData[{
-Cell[2058, 57, 92, 1, 105, "Section",ExpressionUUID->"ab4a3de5-d9c3-4806-8f1a-f5c48df4eb64"],
-Cell[2153, 60, 25857, 719, 105, "Input",ExpressionUUID->"491c7924-27d7-4ed9-8ee2-9d3d9c101348"]
+Cell[2126, 43, 92, 1, 105, "Section",ExpressionUUID->"ab4a3de5-d9c3-4806-8f1a-f5c48df4eb64"],
+Cell[2221, 46, 26143, 719, 105, "Input",ExpressionUUID->"491c7924-27d7-4ed9-8ee2-9d3d9c101348"]
 }, Closed]],
 Cell[CellGroupData[{
-Cell[28047, 784, 94, 1, 105, "Section",ExpressionUUID->"f2ba2d41-5000-4c0e-9b37-4d58e0483ca6"],
-Cell[28144, 787, 82209, 2296, 105, "Input",ExpressionUUID->"ac446726-d3a6-4260-beb1-874e457a61c0"]
+Cell[28401, 770, 94, 1, 105, "Section",ExpressionUUID->"f2ba2d41-5000-4c0e-9b37-4d58e0483ca6"],
+Cell[28498, 773, 83619, 2296, 105, "Input",ExpressionUUID->"ac446726-d3a6-4260-beb1-874e457a61c0"]
 }, Closed]]
 }
 ]

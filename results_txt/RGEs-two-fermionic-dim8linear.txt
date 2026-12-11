@@ -8,12 +8,12 @@
    In Mathematica, Get["<path>/RGEs-two-fermionic-dim8linear.txt"] defines the same variables as evaluating the
    notebook: allrges, allrges4f, allrgesdim6, allrges4fdim6, allrgesdim4, allrges4fdim4.
 
-   Generated from the notebook on 2026-12-08; the definitions are identical to those of the notebook. *)
+   Generated from the notebook on 2026-12-11; the definitions are identical to those of the notebook. *)
 
 (* One-loop RGEs of the two-fermion operators, linear in the dimension-8 Wilson coefficients: 16 Pi^2 mu dC/dmu =
    (right-hand side), i.e. -32 Pi^2 times the coefficient of the 1/epsilon pole of the one-loop divergence. Three
    generations, full dependence on g1, g2, gs, lambda and the Yukawa matrices. The divergences in the Green's basis
-   are given in divergencies-two-fermionic-dim8linear.nb and the on-shell relations in
+   are given in divergences-two-fermionic-dim8linear.nb and the on-shell relations in
    redundancies-two-fermionic-dim8linear.nb. The contributions of the dimension-8 operators to lambda and mu^2 are
    given in RGEs-bosonic-dim8.nb (RGE\[Lambda], RGE\[Mu]2). *)
 
@@ -21,13 +21,15 @@
    h.c.), D_mu = d_mu - i g A_mu, eps^{0123} = +1 with X~_{mu nu} = 1/2 eps_{mu nu rho sigma} X^{rho sigma}
    (opposite to Murphy's eps_{0123} = +1: coefficients of operators with one dual field strength change sign in
    Murphy's convention). All operators of dimensions six and eight, including the redundant ones (r.., cR..), are
-   defined in basis.fr; the coefficients aH4, aYe, aYu, aYd, cK.. and cMH of renormalizable terms are defined in
-   divergencies-two-fermionic-dim8linear.nb. a..[f1, f2] (physical) and r..[f1, f2] (redundant) are the
-   coefficients of the dimension-8 two-fermion operators, a..bar and r..bar those of the conjugate operators,
+   defined in basis.fr; the coefficients cK.. and cMH of the divergent kinetic and mass terms are defined in
+   divergences-two-fermionic-dim8linear.nb. a..[f1, f2] (physical) and r..[f1, f2] (redundant) are the coefficients
+   of the dimension-8 two-fermion operators, a..bar and r..bar those of the conjugate operators (for the operators
+   that enter as O + h.c.; the conjugates of the other coefficients are written with permuted flavour indices),
    a..[f1, f2, f3, f4] those of the dimension-8 four-fermion operators (flavour indices in the order of the fields
    in the definition, e.g. ae4D21, aq2e2D21, aledqB2bar); the dimension-6 Warsaw coefficients are named a + Warsaw
    label (aeH = C_eH, aHl1 = C_Hl^(1), aHud = C_Hud, ..). YEbar etc. are the complex-conjugate Yukawa matrices,
-   delta the flavour delta; f1, f2 are free flavour indices and p1, p2, .. are summed. *)
+   delta the flavour delta; f1, f2 are free flavour indices and p1, p2, .. are summed. All coefficients include
+   their powers of 1/Lambda. *)
 
 (* ================================================================================================================
    Dimension-8 two-fermion operators

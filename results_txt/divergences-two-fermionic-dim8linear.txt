@@ -1,15 +1,15 @@
-(* divergencies-two-fermionic-dim8linear.txt
+(* divergences-two-fermionic-dim8linear.txt
 
-   Plain-text version of the notebook divergencies-two-fermionic-dim8linear.nb (in the folder above). It contains
+   Plain-text version of the notebook divergences-two-fermionic-dim8linear.nb (in the folder above). It contains
    the same definitions, in Mathematica InputForm with one list entry per line; the text of the notebook is kept as
    comments. The file is plain ASCII: Greek letters and other special characters are written as \[Epsilon],
    \[Lambda], \[Mu], ...
 
-   In Mathematica, Get["<path>/divergencies-two-fermionic-dim8linear.txt"] defines the same variables as evaluating
-   the notebook: alldivs, alldivs4f, alldivsDim6, alldivsDim6Redundant, alldivsDim6BosonicPhysical, alldivsDim4,
-   alldivsKinetic.
+   In Mathematica, Get["<path>/divergences-two-fermionic-dim8linear.txt"] defines the same variables as evaluating
+   the notebook: alldivs, alldivs4f, alldivsdim6, alldivsdim6redundant, alldivsdim6bosonicphysical, alldivsdim4,
+   alldivskinetic.
 
-   Generated from the notebook on 2026-12-10; the definitions are identical to those of the notebook. *)
+   Generated from the notebook on 2026-12-11; the definitions are identical to those of the notebook. *)
 
 (* One-loop divergences in the Green's basis, linear in the dimension-8 Wilson coefficients. Each list gives, for
    the coefficient on the left-hand side, the coefficient of the 1/epsilon pole (D = 4 - 2 epsilon) of the one-loop
@@ -21,13 +21,15 @@
    h.c.), D_mu = d_mu - i g A_mu, eps^{0123} = +1 with X~_{mu nu} = 1/2 eps_{mu nu rho sigma} X^{rho sigma}
    (opposite to Murphy's eps_{0123} = +1: coefficients of operators with one dual field strength change sign in
    Murphy's convention). All operators of dimensions six and eight, including the redundant ones (r.., cR..), are
-   defined in basis.fr; the coefficients aH4, aYe, aYu, aYd, cK.. and cMH of renormalizable terms are defined in
-   divergencies-two-fermionic-dim8linear.nb. a..[f1, f2] (physical) and r..[f1, f2] (redundant) are the
-   coefficients of the dimension-8 two-fermion operators, a..bar and r..bar those of the conjugate operators,
+   defined in basis.fr; the coefficients cK.. and cMH of the divergent kinetic and mass terms are defined in
+   divergences-two-fermionic-dim8linear.nb. a..[f1, f2] (physical) and r..[f1, f2] (redundant) are the coefficients
+   of the dimension-8 two-fermion operators, a..bar and r..bar those of the conjugate operators (for the operators
+   that enter as O + h.c.; the conjugates of the other coefficients are written with permuted flavour indices),
    a..[f1, f2, f3, f4] those of the dimension-8 four-fermion operators (flavour indices in the order of the fields
    in the definition, e.g. ae4D21, aq2e2D21, aledqB2bar); the dimension-6 Warsaw coefficients are named a + Warsaw
    label (aeH = C_eH, aHl1 = C_Hl^(1), aHud = C_Hud, ..). YEbar etc. are the complex-conjugate Yukawa matrices,
-   delta the flavour delta; f1, f2 are free flavour indices and p1, p2, .. are summed. *)
+   delta the flavour delta; f1, f2 are free flavour indices and p1, p2, .. are summed. All coefficients include
+   their powers of 1/Lambda. *)
 
 (* ================================================================================================================
    Bosonic and two-fermion operators: dimension-8 Green's basis
@@ -2566,7 +2568,7 @@ re2B2D5[f1_, f2_] -> + (-1/24*(g1*ae4B2[f1, f2, p1, p1])/Pi^2 + (g1*ae4B2[p1, p1
    field strength; ..bar for conjugates), and cK.., cMH those of the divergent kinetic and mass terms. Dimension-6
    Warsaw two-fermion coefficients (direct part): *)
 
-alldivsDim6 = {
+alldivsdim6 = {
 adB[f1_, f2_] -> (3*\[Mu]^2*aqdBH31[f1, f2])/(16*Pi^2) + ((I/32)*g1*\[Mu]^2*aqdH3D23[f1, f2])/Pi^2 - (\[Mu]^2*ad2BH2D1[p1, f2]*YD[f1, p1])/(64*Pi^2) + ((I/64)*\[Mu]^2*ad2BH2D2[p1, f2]*YD[f1, p1])/Pi^2 + ((I/64)*\[Mu]^2*ad2BH2D3[p1, f2]*YD[f1, p1])/Pi^2 + (\[Mu]^2*ad2BH2D4[p1, f2]*YD[f1, p1])/(64*Pi^2) + (g1*\[Mu]^2*ad2H2D31[p1, f2]*YD[f1, p1])/(192*Pi^2) + (5*g1*\[Mu]^2*ad2H2D32[p1, f2]*YD[f1, p1])/(192*Pi^2) - (3*\[Mu]^2*aq2BH2D1[f1, p1]*YD[p1, f2])/(64*Pi^2) + (((3*I)/64)*\[Mu]^2*aq2BH2D2[f1, p1]*YD[p1, f2])/Pi^2 + (((3*I)/64)*\[Mu]^2*aq2BH2D3[f1, p1]*YD[p1, f2])/Pi^2 + (3*\[Mu]^2*aq2BH2D4[f1, p1]*YD[p1, f2])/(64*Pi^2) - (\[Mu]^2*aq2BH2D5[f1, p1]*YD[p1, f2])/(64*Pi^2) + ((I/64)*\[Mu]^2*aq2BH2D6[f1, p1]*YD[p1, f2])/Pi^2 + ((I/64)*\[Mu]^2*aq2BH2D7[f1, p1]*YD[p1, f2])/Pi^2 + (\[Mu]^2*aq2BH2D8[f1, p1]*YD[p1, f2])/(64*Pi^2) - (11*g1*\[Mu]^2*aq2H2D31[f1, p1]*YD[p1, f2])/(384*Pi^2) + (g1*\[Mu]^2*aq2H2D32[f1, p1]*YD[p1, f2])/(192*Pi^2) - (11*g1*\[Mu]^2*aq2H2D33[f1, p1]*YD[p1, f2])/(128*Pi^2) + (g1*\[Mu]^2*aq2H2D34[f1, p1]*YD[p1, f2])/(64*Pi^2) + (\[Mu]^2*audBH2D1[p1, f2]*YU[f1, p1])/(64*Pi^2) - ((I/64)*\[Mu]^2*audBH2D2[p1, f2]*YU[f1, p1])/Pi^2 - (g1*\[Mu]^2*audH2D31[p1, f2]*YU[f1, p1])/(192*Pi^2),
 adBbar[f1_, f2_] -> (3*\[Mu]^2*aqdBH31bar[f1, f2])/(16*Pi^2) - ((I/32)*g1*\[Mu]^2*aqdH3D23bar[f1, f2])/Pi^2 - (\[Mu]^2*ad2BH2D1[f2, p1]*YDbar[f1, p1])/(64*Pi^2) - ((I/64)*\[Mu]^2*ad2BH2D2[f2, p1]*YDbar[f1, p1])/Pi^2 - ((I/64)*\[Mu]^2*ad2BH2D3[f2, p1]*YDbar[f1, p1])/Pi^2 + (\[Mu]^2*ad2BH2D4[f2, p1]*YDbar[f1, p1])/(64*Pi^2) + (g1*\[Mu]^2*ad2H2D31[f2, p1]*YDbar[f1, p1])/(192*Pi^2) + (5*g1*\[Mu]^2*ad2H2D32[f2, p1]*YDbar[f1, p1])/(192*Pi^2) - (3*\[Mu]^2*aq2BH2D1[p1, f1]*YDbar[p1, f2])/(64*Pi^2) - (((3*I)/64)*\[Mu]^2*aq2BH2D2[p1, f1]*YDbar[p1, f2])/Pi^2 - (((3*I)/64)*\[Mu]^2*aq2BH2D3[p1, f1]*YDbar[p1, f2])/Pi^2 + (3*\[Mu]^2*aq2BH2D4[p1, f1]*YDbar[p1, f2])/(64*Pi^2) - (\[Mu]^2*aq2BH2D5[p1, f1]*YDbar[p1, f2])/(64*Pi^2) - ((I/64)*\[Mu]^2*aq2BH2D6[p1, f1]*YDbar[p1, f2])/Pi^2 - ((I/64)*\[Mu]^2*aq2BH2D7[p1, f1]*YDbar[p1, f2])/Pi^2 + (\[Mu]^2*aq2BH2D8[p1, f1]*YDbar[p1, f2])/(64*Pi^2) - (11*g1*\[Mu]^2*aq2H2D31[p1, f1]*YDbar[p1, f2])/(384*Pi^2) + (g1*\[Mu]^2*aq2H2D32[p1, f1]*YDbar[p1, f2])/(192*Pi^2) - (11*g1*\[Mu]^2*aq2H2D33[p1, f1]*YDbar[p1, f2])/(128*Pi^2) + (g1*\[Mu]^2*aq2H2D34[p1, f1]*YDbar[p1, f2])/(64*Pi^2) + (\[Mu]^2*audBH2D1bar[p1, f2]*YUbar[f1, p1])/(64*Pi^2) + ((I/64)*\[Mu]^2*audBH2D2bar[p1, f2]*YUbar[f1, p1])/Pi^2 - (g1*\[Mu]^2*audH2D31bar[p1, f2]*YUbar[f1, p1])/(192*Pi^2),
 adG[f1_, f2_] -> (3*\[Mu]^2*aqdGH31[f1, f2])/(16*Pi^2) - (\[Mu]^2*ad2GH2D1[p1, f2]*YD[f1, p1])/(64*Pi^2) + ((I/64)*\[Mu]^2*ad2GH2D2[p1, f2]*YD[f1, p1])/Pi^2 + ((I/64)*\[Mu]^2*ad2GH2D3[p1, f2]*YD[f1, p1])/Pi^2 + (\[Mu]^2*ad2GH2D4[p1, f2]*YD[f1, p1])/(64*Pi^2) - (gs*\[Mu]^2*ad2H2D31[p1, f2]*YD[f1, p1])/(64*Pi^2) + (gs*\[Mu]^2*ad2H2D32[p1, f2]*YD[f1, p1])/(64*Pi^2) - (3*\[Mu]^2*aq2GH2D1[f1, p1]*YD[p1, f2])/(64*Pi^2) + (((3*I)/64)*\[Mu]^2*aq2GH2D2[f1, p1]*YD[p1, f2])/Pi^2 + (((3*I)/64)*\[Mu]^2*aq2GH2D3[f1, p1]*YD[p1, f2])/Pi^2 + (3*\[Mu]^2*aq2GH2D4[f1, p1]*YD[p1, f2])/(64*Pi^2) - (\[Mu]^2*aq2GH2D5[f1, p1]*YD[p1, f2])/(64*Pi^2) + ((I/64)*\[Mu]^2*aq2GH2D6[f1, p1]*YD[p1, f2])/Pi^2 + ((I/64)*\[Mu]^2*aq2GH2D7[f1, p1]*YD[p1, f2])/Pi^2 + (\[Mu]^2*aq2GH2D8[f1, p1]*YD[p1, f2])/(64*Pi^2) + (gs*\[Mu]^2*aq2H2D31[f1, p1]*YD[p1, f2])/(64*Pi^2) - (gs*\[Mu]^2*aq2H2D32[f1, p1]*YD[p1, f2])/(64*Pi^2) + (3*gs*\[Mu]^2*aq2H2D33[f1, p1]*YD[p1, f2])/(64*Pi^2) - (3*gs*\[Mu]^2*aq2H2D34[f1, p1]*YD[p1, f2])/(64*Pi^2) + (\[Mu]^2*audGH2D1[p1, f2]*YU[f1, p1])/(64*Pi^2) - ((I/64)*\[Mu]^2*audGH2D2[p1, f2]*YU[f1, p1])/Pi^2 + (gs*\[Mu]^2*audH2D31[p1, f2]*YU[f1, p1])/(64*Pi^2),
@@ -2602,7 +2604,7 @@ auWbar[f1_, f2_] -> ((-1/32*I)*g2*\[Mu]^2*aquH3D24bar[f1, f2])/Pi^2 + (3*\[Mu]^2
 
 (* Redundant dimension-6 coefficients (two-fermion and bosonic): *)
 
-alldivsDim6Redundant = {
+alldivsdim6redundant = {
 cRHep[f1_, f2_] -> (g1^2*\[Mu]^2*ae2H2D31[f1, f2])/(16*Pi^2) - (3*\[Lambda]*\[Mu]^2*ae2H2D31[f1, f2])/(8*Pi^2) - (g1^2*\[Mu]^2*ae2H2D32[f1, f2])/(16*Pi^2) - (3*\[Lambda]*\[Mu]^2*ae2H2D32[f1, f2])/(8*Pi^2) + (\[Mu]^2*ae2H2D31[p1, f2]*YE[p2, p1]*YEbar[p2, f1])/(64*Pi^2) - (\[Mu]^2*ae2H2D32[p1, f2]*YE[p2, p1]*YEbar[p2, f1])/(64*Pi^2) + (\[Mu]^2*ae2H2D31[f1, p1]*YE[p2, f2]*YEbar[p2, p1])/(64*Pi^2) - (\[Mu]^2*ae2H2D32[f1, p1]*YE[p2, f2]*YEbar[p2, p1])/(64*Pi^2),
 cRHepp[f1_, f2_] -> (-3*g1*\[Mu]^2*ae2BH2D3[f1, f2])/(64*Pi^2) - (9*g2*\[Mu]^2*ae2WH2D3[f1, f2])/(64*Pi^2) + ((I/128)*\[Mu]^2*aleH3D21bar[p1, f1]*YE[p1, f2])/Pi^2 + (((3*I)/128)*\[Mu]^2*aleH3D22bar[p1, f1]*YE[p1, f2])/Pi^2 - (3*\[Mu]^2*aleH3D23bar[p1, f1]*YE[p1, f2])/(128*Pi^2) - (9*\[Mu]^2*aleH3D24bar[p1, f1]*YE[p1, f2])/(128*Pi^2) + (((3*I)/128)*\[Mu]^2*aleH3D25bar[p1, f1]*YE[p1, f2])/Pi^2 - (3*\[Mu]^2*aleH3D26bar[p1, f1]*YE[p1, f2])/(128*Pi^2) - ((I/128)*\[Mu]^2*aleH3D21[p1, f2]*YEbar[p1, f1])/Pi^2 - (((3*I)/128)*\[Mu]^2*aleH3D22[p1, f2]*YEbar[p1, f1])/Pi^2 - (3*\[Mu]^2*aleH3D23[p1, f2]*YEbar[p1, f1])/(128*Pi^2) - (9*\[Mu]^2*aleH3D24[p1, f2]*YEbar[p1, f1])/(128*Pi^2) - (((3*I)/128)*\[Mu]^2*aleH3D25[p1, f2]*YEbar[p1, f1])/Pi^2 - (3*\[Mu]^2*aleH3D26[p1, f2]*YEbar[p1, f1])/(128*Pi^2) - ((I/32)*\[Mu]^2*ae2H2D31[p1, f2]*YE[p2, p1]*YEbar[p2, f1])/Pi^2 + ((I/64)*\[Mu]^2*ae2H2D32[p1, f2]*YE[p2, p1]*YEbar[p2, f1])/Pi^2 + ((I/32)*\[Mu]^2*ae2H2D31[f1, p1]*YE[p2, f2]*YEbar[p2, p1])/Pi^2 - ((I/64)*\[Mu]^2*ae2H2D32[f1, p1]*YE[p2, f2]*YEbar[p2, p1])/Pi^2,
 cRHl1p[f1_, f2_] -> (g1^2*\[Mu]^2*al2H2D31[f1, f2])/(32*Pi^2) - (3*\[Lambda]*\[Mu]^2*al2H2D31[f1, f2])/(8*Pi^2) - (g1^2*\[Mu]^2*al2H2D32[f1, f2])/(32*Pi^2) - (3*\[Lambda]*\[Mu]^2*al2H2D32[f1, f2])/(8*Pi^2) - (3*g2^2*\[Mu]^2*al2H2D33[f1, f2])/(32*Pi^2) + (3*g2^2*\[Mu]^2*al2H2D34[f1, f2])/(32*Pi^2) - (\[Mu]^2*al2H2D31[f1, p1]*YE[p1, p2]*YEbar[f2, p2])/(128*Pi^2) + (\[Mu]^2*al2H2D32[f1, p1]*YE[p1, p2]*YEbar[f2, p2])/(128*Pi^2) - (3*\[Mu]^2*al2H2D33[f1, p1]*YE[p1, p2]*YEbar[f2, p2])/(128*Pi^2) + (3*\[Mu]^2*al2H2D34[f1, p1]*YE[p1, p2]*YEbar[f2, p2])/(128*Pi^2) - (\[Mu]^2*al2H2D31[p1, f2]*YE[f1, p2]*YEbar[p1, p2])/(128*Pi^2) + (\[Mu]^2*al2H2D32[p1, f2]*YE[f1, p2]*YEbar[p1, p2])/(128*Pi^2) - (3*\[Mu]^2*al2H2D33[p1, f2]*YE[f1, p2]*YEbar[p1, p2])/(128*Pi^2) + (3*\[Mu]^2*al2H2D34[p1, f2]*YE[f1, p2]*YEbar[p1, p2])/(128*Pi^2),
@@ -2685,22 +2687,21 @@ cRWDH -> (aWH4D21*\[Mu]^2)/(16*Pi^2) + (aH42*g2*\[Mu]^2)/(64*Pi^2) - (aH43*g2*\[
 
 (* Physical bosonic coefficients aHbox and aHD (not used for the two-fermion RGEs; listed for completeness): *)
 
-alldivsDim6BosonicPhysical = {
+alldivsdim6bosonicphysical = {
 aHbox -> -1/16*(aH41*\[Lambda]*\[Mu]^2)/Pi^2 - (aH42*\[Lambda]*\[Mu]^2)/(4*Pi^2) - (aH43*\[Lambda]*\[Mu]^2)/(16*Pi^2),
 aHD -> (aH62*\[Mu]^2)/(2*Pi^2) + (3*aH41*\[Lambda]*\[Mu]^2)/(8*Pi^2) - (3*aH42*\[Lambda]*\[Mu]^2)/(8*Pi^2)
 };
 
-(* aH4 and aYe, aYu, aYd, defined by L \[Superset] aH4 (H^dag H)^2 + (aYe lbar H e + aYd qbar H d + aYu qbar H~ u +
-   h.c.), i.e. delta lambda = -aH4 and delta Y = -aY (direct part, proportional to mu^4): *)
+(* lambda and the Yukawa matrices YE, YD, YU, in the conventions of L_SM above (direct part, proportional to mu^4): *)
 
-alldivsDim4 = {
-aH4 -> -1/8*(aH61*\[Mu]^4)/Pi^2,
-aYe[f1_, f2_] -> -1/8*(\[Mu]^4*aleH3D21[f1, f2])/Pi^2 + (\[Mu]^4*ae2H2D32[p1, f2]*YE[f1, p1])/(8*Pi^2) + (\[Mu]^4*al2H2D31[f1, p1]*YE[p1, f2])/(8*Pi^2) + (3*\[Mu]^4*al2H2D33[f1, p1]*YE[p1, f2])/(8*Pi^2),
-aYebar[f1_, f2_] -> -1/8*(\[Mu]^4*aleH3D21bar[f1, f2])/Pi^2 + (\[Mu]^4*ae2H2D32[f2, p1]*YEbar[f1, p1])/(8*Pi^2) + (\[Mu]^4*al2H2D31[p1, f1]*YEbar[p1, f2])/(8*Pi^2) + (3*\[Mu]^4*al2H2D33[p1, f1]*YEbar[p1, f2])/(8*Pi^2),
-aYu[f1_, f2_] -> -1/8*(\[Mu]^4*aquH3D21[f1, f2])/Pi^2 + (\[Mu]^4*audH2D31bar[f2, p1]*YD[f1, p1])/(8*Pi^2) + (\[Mu]^4*au2H2D31[p1, f2]*YU[f1, p1])/(8*Pi^2) + (\[Mu]^4*aq2H2D32[f1, p1]*YU[p1, f2])/(8*Pi^2) - (3*\[Mu]^4*aq2H2D34[f1, p1]*YU[p1, f2])/(8*Pi^2),
-aYubar[f1_, f2_] -> -1/8*(\[Mu]^4*aquH3D21bar[f1, f2])/Pi^2 + (\[Mu]^4*audH2D31[f2, p1]*YDbar[f1, p1])/(8*Pi^2) + (\[Mu]^4*au2H2D31[f2, p1]*YUbar[f1, p1])/(8*Pi^2) + (\[Mu]^4*aq2H2D32[p1, f1]*YUbar[p1, f2])/(8*Pi^2) - (3*\[Mu]^4*aq2H2D34[p1, f1]*YUbar[p1, f2])/(8*Pi^2),
-aYd[f1_, f2_] -> -1/8*(\[Mu]^4*aqdH3D21[f1, f2])/Pi^2 + (\[Mu]^4*ad2H2D32[p1, f2]*YD[f1, p1])/(8*Pi^2) + (\[Mu]^4*aq2H2D31[f1, p1]*YD[p1, f2])/(8*Pi^2) + (3*\[Mu]^4*aq2H2D33[f1, p1]*YD[p1, f2])/(8*Pi^2),
-aYdbar[f1_, f2_] -> -1/8*(\[Mu]^4*aqdH3D21bar[f1, f2])/Pi^2 + (\[Mu]^4*ad2H2D32[f2, p1]*YDbar[f1, p1])/(8*Pi^2) + (\[Mu]^4*aq2H2D31[p1, f1]*YDbar[p1, f2])/(8*Pi^2) + (3*\[Mu]^4*aq2H2D33[p1, f1]*YDbar[p1, f2])/(8*Pi^2)
+alldivsdim4 = {
+\[Lambda] -> (aH61*\[Mu]^4)/(8*Pi^2),
+YE[f1_, f2_] -> (\[Mu]^4*aleH3D21[f1, f2])/(8*Pi^2) - (\[Mu]^4*ae2H2D32[p1, f2]*YE[f1, p1])/(8*Pi^2) - (\[Mu]^4*al2H2D31[f1, p1]*YE[p1, f2])/(8*Pi^2) - (3*\[Mu]^4*al2H2D33[f1, p1]*YE[p1, f2])/(8*Pi^2),
+YEbar[f1_, f2_] -> (\[Mu]^4*aleH3D21bar[f1, f2])/(8*Pi^2) - (\[Mu]^4*ae2H2D32[f2, p1]*YEbar[f1, p1])/(8*Pi^2) - (\[Mu]^4*al2H2D31[p1, f1]*YEbar[p1, f2])/(8*Pi^2) - (3*\[Mu]^4*al2H2D33[p1, f1]*YEbar[p1, f2])/(8*Pi^2),
+YU[f1_, f2_] -> (\[Mu]^4*aquH3D21[f1, f2])/(8*Pi^2) - (\[Mu]^4*audH2D31bar[f2, p1]*YD[f1, p1])/(8*Pi^2) - (\[Mu]^4*au2H2D31[p1, f2]*YU[f1, p1])/(8*Pi^2) - (\[Mu]^4*aq2H2D32[f1, p1]*YU[p1, f2])/(8*Pi^2) + (3*\[Mu]^4*aq2H2D34[f1, p1]*YU[p1, f2])/(8*Pi^2),
+YUbar[f1_, f2_] -> (\[Mu]^4*aquH3D21bar[f1, f2])/(8*Pi^2) - (\[Mu]^4*audH2D31[f2, p1]*YDbar[f1, p1])/(8*Pi^2) - (\[Mu]^4*au2H2D31[f2, p1]*YUbar[f1, p1])/(8*Pi^2) - (\[Mu]^4*aq2H2D32[p1, f1]*YUbar[p1, f2])/(8*Pi^2) + (3*\[Mu]^4*aq2H2D34[p1, f1]*YUbar[p1, f2])/(8*Pi^2),
+YD[f1_, f2_] -> (\[Mu]^4*aqdH3D21[f1, f2])/(8*Pi^2) - (\[Mu]^4*ad2H2D32[p1, f2]*YD[f1, p1])/(8*Pi^2) - (\[Mu]^4*aq2H2D31[f1, p1]*YD[p1, f2])/(8*Pi^2) - (3*\[Mu]^4*aq2H2D33[f1, p1]*YD[p1, f2])/(8*Pi^2),
+YDbar[f1_, f2_] -> (\[Mu]^4*aqdH3D21bar[f1, f2])/(8*Pi^2) - (\[Mu]^4*ad2H2D32[f2, p1]*YDbar[f1, p1])/(8*Pi^2) - (\[Mu]^4*aq2H2D31[p1, f1]*YDbar[p1, f2])/(8*Pi^2) - (3*\[Mu]^4*aq2H2D33[p1, f1]*YDbar[p1, f2])/(8*Pi^2)
 };
 
 (* Divergent kinetic and mass terms: cKH of (D phi)^dag (D phi), cKl, cKe, cKq, cKu, cKd of the fermion kinetic
@@ -2709,7 +2710,7 @@ aYdbar[f1_, f2_] -> -1/8*(\[Mu]^4*aqdH3D21bar[f1, f2])/Pi^2 + (\[Mu]^4*ad2H2D32[
    K_H and 16 Pi^2 mu dY/dmu \[Superset] -(K_H Y + K_L Y + Y K_R)/2 (K_L = cKl, cKq and K_R = cKe, cKu, cKd as
    matrices in flavour space). *)
 
-alldivsKinetic = {
+alldivskinetic = {
 cKH -> (-3*aH41*\[Mu]^4)/(16*Pi^2) - (3*aH42*\[Mu]^4)/(32*Pi^2) - (9*aH43*\[Mu]^4)/(32*Pi^2),
 cMH -> 0,
 cKe[f1_, f2_] -> (\[Mu]^4*ae2H2D31[f1, f2])/(8*Pi^2) + (\[Mu]^4*ae2H2D32[f1, f2])/(8*Pi^2),

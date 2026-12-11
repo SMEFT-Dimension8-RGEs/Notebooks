@@ -6,12 +6,12 @@
    characters are written as \[Epsilon], \[Lambda], \[Mu], ...
 
    In Mathematica, Get["<path>/redundancies-two-fermionic-dim8linear.txt"] defines the same variables as evaluating
-   the notebook: redundancies, redundanciesDim6, redundanciesDim4, redundanciesGreen6.
+   the notebook: redundancies, redundanciesdim6, redundanciesdim4, redundanciesgreen6.
 
-   Generated from the notebook on 2026-12-10; the definitions are identical to those of the notebook. *)
+   Generated from the notebook on 2026-12-11; the definitions are identical to those of the notebook. *)
 
 (* On-shell relations of the Green's basis, used to obtain RGEs-two-fermionic-dim8linear.nb from the divergences of
-   divergencies-two-fermionic-dim8linear.nb. In every list, the coefficient on the left-hand side is shifted by the
+   divergences-two-fermionic-dim8linear.nb. In every list, the coefficient on the left-hand side is shifted by the
    right-hand side, a.. -> a.. + (right-hand side), which is linear in the redundant coefficients; the same
    relations apply to the divergences and to the RGEs. *)
 
@@ -19,13 +19,15 @@
    h.c.), D_mu = d_mu - i g A_mu, eps^{0123} = +1 with X~_{mu nu} = 1/2 eps_{mu nu rho sigma} X^{rho sigma}
    (opposite to Murphy's eps_{0123} = +1: coefficients of operators with one dual field strength change sign in
    Murphy's convention). All operators of dimensions six and eight, including the redundant ones (r.., cR..), are
-   defined in basis.fr; the coefficients aH4, aYe, aYu, aYd, cK.. and cMH of renormalizable terms are defined in
-   divergencies-two-fermionic-dim8linear.nb. a..[f1, f2] (physical) and r..[f1, f2] (redundant) are the
-   coefficients of the dimension-8 two-fermion operators, a..bar and r..bar those of the conjugate operators,
+   defined in basis.fr; the coefficients cK.. and cMH of the divergent kinetic and mass terms are defined in
+   divergences-two-fermionic-dim8linear.nb. a..[f1, f2] (physical) and r..[f1, f2] (redundant) are the coefficients
+   of the dimension-8 two-fermion operators, a..bar and r..bar those of the conjugate operators (for the operators
+   that enter as O + h.c.; the conjugates of the other coefficients are written with permuted flavour indices),
    a..[f1, f2, f3, f4] those of the dimension-8 four-fermion operators (flavour indices in the order of the fields
    in the definition, e.g. ae4D21, aq2e2D21, aledqB2bar); the dimension-6 Warsaw coefficients are named a + Warsaw
    label (aeH = C_eH, aHl1 = C_Hl^(1), aHud = C_Hud, ..). YEbar etc. are the complex-conjugate Yukawa matrices,
-   delta the flavour delta; f1, f2 are free flavour indices and p1, p2, .. are summed. *)
+   delta the flavour delta; f1, f2 are free flavour indices and p1, p2, .. are summed. All coefficients include
+   their powers of 1/Lambda. *)
 
 (* ================================================================================================================
    Dimension 8
@@ -460,13 +462,12 @@ audWH2D2bar[f1_, f2_] -> (I/4)*g2*rudH2D32bar[f1, f2] - (I/2)*g2*rudH2D39bar[f1,
    ================================================================================================================ *)
 
 (* Terms of the dimension-8 on-shell relations proportional to mu^2, which shift the dimension-6 two-fermion Warsaw
-   coefficients, and to mu^4, which shift aH4 and aYe, aYu, aYd (delta lambda = -aH4, delta Y = -aY). Applied to
-   the divergences of the redundant coefficients in alldivs and alldivs4f of
-   divergencies-two-fermionic-dim8linear.nb, they give the corresponding contributions of the bosonic and
-   two-fermion operators and of the four-fermion operators. Relations of the dimension-6 bosonic and four-fermion
-   coefficients are not used and not listed. *)
+   coefficients, and to mu^4, which shift lambda and the Yukawa matrices YE, YD, YU. Applied to the divergences of
+   the redundant coefficients in alldivs and alldivs4f of divergences-two-fermionic-dim8linear.nb, they give the
+   corresponding contributions of the bosonic and two-fermion operators and of the four-fermion operators.
+   Relations of the dimension-6 bosonic and four-fermion coefficients are not used and not listed. *)
 
-redundanciesDim6 = {
+redundanciesdim6 = {
 adB[f1_, f2_] -> (\[Mu]^2*rqdBHD211[f1, f2])/4 - (\[Mu]^2*rqdBHD212[f1, f2])/4 - (\[Mu]^2*rqdBHD213[f1, f2])/4 - (I/4)*\[Mu]^2*rqdBHD24[f1, f2] + \[Mu]^2*rqdBHD29[f1, f2] + (g1*\[Mu]^2*rqdHD41[f1, f2])/6 + (g1*\[Mu]^2*rqdHD44[f1, f2])/8 - (g1*\[Mu]^2*rqdHD45[f1, f2])/6 - (13*g1*\[Mu]^2*rqdHD46[f1, f2])/48 + (I/6)*g1*\[Mu]^2*rqdHD47[f1, f2] + (I/8)*g1*\[Mu]^2*rqdHD48[f1, f2] - ((5*I)/48)*g1*\[Mu]^2*rqdHD49[f1, f2] - (I/4)*\[Mu]^2*rd2BD310[p1, f2]*YD[f1, p1] - (I/4)*\[Mu]^2*rd2BD35[p1, f2]*YD[f1, p1] + (\[Mu]^2*rd2BD36[p1, f2]*YD[f1, p1])/4 - (\[Mu]^2*rd2BD39[p1, f2]*YD[f1, p1])/4 + (I/4)*\[Mu]^2*rq2BD310[f1, p1]*YD[p1, f2] - (I/4)*\[Mu]^2*rq2BD35[f1, p1]*YD[p1, f2] - (\[Mu]^2*rq2BD36[f1, p1]*YD[p1, f2])/4 - (\[Mu]^2*rq2BD39[f1, p1]*YD[p1, f2])/4 + (g1*\[Mu]^2*rq2D51[f1, p1]*YD[p1, f2])/12,
 adBbar[f1_, f2_] -> (\[Mu]^2*rqdBHD211bar[f1, f2])/4 - (\[Mu]^2*rqdBHD212bar[f1, f2])/4 - (\[Mu]^2*rqdBHD213bar[f1, f2])/4 + (I/4)*\[Mu]^2*rqdBHD24bar[f1, f2] + \[Mu]^2*rqdBHD29bar[f1, f2] + (g1*\[Mu]^2*rqdHD41bar[f1, f2])/6 + (g1*\[Mu]^2*rqdHD44bar[f1, f2])/8 - (g1*\[Mu]^2*rqdHD45bar[f1, f2])/6 - (13*g1*\[Mu]^2*rqdHD46bar[f1, f2])/48 - (I/6)*g1*\[Mu]^2*rqdHD47bar[f1, f2] - (I/8)*g1*\[Mu]^2*rqdHD48bar[f1, f2] + ((5*I)/48)*g1*\[Mu]^2*rqdHD49bar[f1, f2] + (I/4)*\[Mu]^2*rd2BD310[f2, p1]*YDbar[f1, p1] + (I/4)*\[Mu]^2*rd2BD35[f2, p1]*YDbar[f1, p1] + (\[Mu]^2*rd2BD36[f2, p1]*YDbar[f1, p1])/4 - (\[Mu]^2*rd2BD39[f2, p1]*YDbar[f1, p1])/4 + (g1*\[Mu]^2*rd2D51[f2, p1]*YDbar[f1, p1])/6 - (I/4)*\[Mu]^2*rq2BD310[p1, f1]*YDbar[p1, f2] + (I/4)*\[Mu]^2*rq2BD35[p1, f1]*YDbar[p1, f2] - (\[Mu]^2*rq2BD36[p1, f1]*YDbar[p1, f2])/4 - (\[Mu]^2*rq2BD39[p1, f1]*YDbar[p1, f2])/4,
 adG[f1_, f2_] -> (\[Mu]^2*rqdGHD211[f1, f2])/4 - (\[Mu]^2*rqdGHD212[f1, f2])/4 - (\[Mu]^2*rqdGHD213[f1, f2])/4 - (I/4)*\[Mu]^2*rqdGHD24[f1, f2] + \[Mu]^2*rqdGHD29[f1, f2] - (gs*\[Mu]^2*rqdHD41[f1, f2])/2 + (gs*\[Mu]^2*rqdHD45[f1, f2])/2 + (gs*\[Mu]^2*rqdHD46[f1, f2])/4 - (I/2)*gs*\[Mu]^2*rqdHD47[f1, f2] - (I/4)*gs*\[Mu]^2*rqdHD49[f1, f2] - (I/4)*\[Mu]^2*rd2GD310[p1, f2]*YD[f1, p1] - (I/4)*\[Mu]^2*rd2GD35[p1, f2]*YD[f1, p1] + (\[Mu]^2*rd2GD36[p1, f2]*YD[f1, p1])/4 - (\[Mu]^2*rd2GD39[p1, f2]*YD[f1, p1])/4 + (gs*\[Mu]^2*rq2D51[f1, p1]*YD[p1, f2])/2 + (I/4)*\[Mu]^2*rq2GD310[f1, p1]*YD[p1, f2] - (I/4)*\[Mu]^2*rq2GD35[f1, p1]*YD[p1, f2] - (\[Mu]^2*rq2GD36[f1, p1]*YD[p1, f2])/4 - (\[Mu]^2*rq2GD39[f1, p1]*YD[p1, f2])/4,
@@ -500,14 +501,14 @@ auW[f1_, f2_] -> (g2*\[Mu]^2*rquHD44[f1, f2])/8 - (3*g2*\[Mu]^2*rquHD46[f1, f2])
 auWbar[f1_, f2_] -> (g2*\[Mu]^2*rquHD44bar[f1, f2])/8 - (3*g2*\[Mu]^2*rquHD46bar[f1, f2])/16 - (I/8)*g2*\[Mu]^2*rquHD48bar[f1, f2] + ((3*I)/16)*g2*\[Mu]^2*rquHD49bar[f1, f2] + (\[Mu]^2*rquWHD211bar[f1, f2])/4 - (\[Mu]^2*rquWHD212bar[f1, f2])/4 - (\[Mu]^2*rquWHD213bar[f1, f2])/4 + (I/4)*\[Mu]^2*rquWHD24bar[f1, f2] + \[Mu]^2*rquWHD29bar[f1, f2] - (I/4)*\[Mu]^2*rq2WD310[p1, f1]*YUbar[p1, f2] + (I/4)*\[Mu]^2*rq2WD35[p1, f1]*YUbar[p1, f2] - (\[Mu]^2*rq2WD36[p1, f1]*YUbar[p1, f2])/4 - (\[Mu]^2*rq2WD39[p1, f1]*YUbar[p1, f2])/4
 };
 
-redundanciesDim4 = {
-aH4 -> g2^2*rH2*\[Mu]^4 + rH410*\[Mu]^4 + rH411*\[Mu]^4 - 2*rH44*\[Mu]^4 + 2*rH48*\[Mu]^4 - 2*g2*rWH2D41*\[Mu]^4 + 2*g2*rWH2D43*\[Mu]^4 - 8*rH2*\[Lambda]*\[Mu]^4,
-aYd[f1_, f2_] -> \[Mu]^4*rqdHD42[f1, f2] - (\[Mu]^4*rqdHD44[f1, f2])/2 + (\[Mu]^4*rqdHD46[f1, f2])/4 - (I/2)*\[Mu]^4*rqdHD48[f1, f2] + (I/4)*\[Mu]^4*rqdHD49[f1, f2] - 2*rH2*\[Mu]^4*YD[f1, f2],
-aYdbar[f1_, f2_] -> \[Mu]^4*rqdHD42bar[f1, f2] - (\[Mu]^4*rqdHD44bar[f1, f2])/2 + (\[Mu]^4*rqdHD46bar[f1, f2])/4 + (I/2)*\[Mu]^4*rqdHD48bar[f1, f2] - (I/4)*\[Mu]^4*rqdHD49bar[f1, f2] - 2*rH2*\[Mu]^4*YDbar[f1, f2],
-aYe[f1_, f2_] -> \[Mu]^4*rleHD42[f1, f2] - (\[Mu]^4*rleHD44[f1, f2])/2 + (\[Mu]^4*rleHD46[f1, f2])/4 - (I/2)*\[Mu]^4*rleHD48[f1, f2] + (I/4)*\[Mu]^4*rleHD49[f1, f2] - 2*rH2*\[Mu]^4*YE[f1, f2],
-aYebar[f1_, f2_] -> \[Mu]^4*rleHD42bar[f1, f2] - (\[Mu]^4*rleHD44bar[f1, f2])/2 + (\[Mu]^4*rleHD46bar[f1, f2])/4 + (I/2)*\[Mu]^4*rleHD48bar[f1, f2] - (I/4)*\[Mu]^4*rleHD49bar[f1, f2] - 2*rH2*\[Mu]^4*YEbar[f1, f2],
-aYu[f1_, f2_] -> \[Mu]^4*rquHD42[f1, f2] - (\[Mu]^4*rquHD44[f1, f2])/2 + (\[Mu]^4*rquHD46[f1, f2])/4 - (I/2)*\[Mu]^4*rquHD48[f1, f2] + (I/4)*\[Mu]^4*rquHD49[f1, f2] - 2*rH2*\[Mu]^4*YU[f1, f2],
-aYubar[f1_, f2_] -> \[Mu]^4*rquHD42bar[f1, f2] - (\[Mu]^4*rquHD44bar[f1, f2])/2 + (\[Mu]^4*rquHD46bar[f1, f2])/4 + (I/2)*\[Mu]^4*rquHD48bar[f1, f2] - (I/4)*\[Mu]^4*rquHD49bar[f1, f2] - 2*rH2*\[Mu]^4*YUbar[f1, f2]
+redundanciesdim4 = {
+\[Lambda] -> -(g2^2*rH2*\[Mu]^4) - rH410*\[Mu]^4 - rH411*\[Mu]^4 + 2*rH44*\[Mu]^4 - 2*rH48*\[Mu]^4 + 2*g2*rWH2D41*\[Mu]^4 - 2*g2*rWH2D43*\[Mu]^4 + 8*rH2*\[Lambda]*\[Mu]^4,
+YD[f1_, f2_] -> -(\[Mu]^4*rqdHD42[f1, f2]) + (\[Mu]^4*rqdHD44[f1, f2])/2 - (\[Mu]^4*rqdHD46[f1, f2])/4 + (I/2)*\[Mu]^4*rqdHD48[f1, f2] - (I/4)*\[Mu]^4*rqdHD49[f1, f2] + 2*rH2*\[Mu]^4*YD[f1, f2],
+YDbar[f1_, f2_] -> -(\[Mu]^4*rqdHD42bar[f1, f2]) + (\[Mu]^4*rqdHD44bar[f1, f2])/2 - (\[Mu]^4*rqdHD46bar[f1, f2])/4 - (I/2)*\[Mu]^4*rqdHD48bar[f1, f2] + (I/4)*\[Mu]^4*rqdHD49bar[f1, f2] + 2*rH2*\[Mu]^4*YDbar[f1, f2],
+YE[f1_, f2_] -> -(\[Mu]^4*rleHD42[f1, f2]) + (\[Mu]^4*rleHD44[f1, f2])/2 - (\[Mu]^4*rleHD46[f1, f2])/4 + (I/2)*\[Mu]^4*rleHD48[f1, f2] - (I/4)*\[Mu]^4*rleHD49[f1, f2] + 2*rH2*\[Mu]^4*YE[f1, f2],
+YEbar[f1_, f2_] -> -(\[Mu]^4*rleHD42bar[f1, f2]) + (\[Mu]^4*rleHD44bar[f1, f2])/2 - (\[Mu]^4*rleHD46bar[f1, f2])/4 - (I/2)*\[Mu]^4*rleHD48bar[f1, f2] + (I/4)*\[Mu]^4*rleHD49bar[f1, f2] + 2*rH2*\[Mu]^4*YEbar[f1, f2],
+YU[f1_, f2_] -> -(\[Mu]^4*rquHD42[f1, f2]) + (\[Mu]^4*rquHD44[f1, f2])/2 - (\[Mu]^4*rquHD46[f1, f2])/4 + (I/2)*\[Mu]^4*rquHD48[f1, f2] - (I/4)*\[Mu]^4*rquHD49[f1, f2] + 2*rH2*\[Mu]^4*YU[f1, f2],
+YUbar[f1_, f2_] -> -(\[Mu]^4*rquHD42bar[f1, f2]) + (\[Mu]^4*rquHD44bar[f1, f2])/2 - (\[Mu]^4*rquHD46bar[f1, f2])/4 - (I/2)*\[Mu]^4*rquHD48bar[f1, f2] + (I/4)*\[Mu]^4*rquHD49bar[f1, f2] + 2*rH2*\[Mu]^4*YUbar[f1, f2]
 };
 
 (* ================================================================================================================
@@ -515,11 +516,12 @@ aYubar[f1_, f2_] -> \[Mu]^4*rquHD42bar[f1, f2] - (\[Mu]^4*rquHD44bar[f1, f2])/2 
    ================================================================================================================ *)
 
 (* On-shell relations of the dimension-6 Green's basis of arXiv:2003.12525 (ABC4EFT), for the two-fermion Warsaw
-   coefficients (proportional to mu^0) and for aH4 and aY (proportional to mu^2), in terms of the cR.. of
-   divergencies-two-fermionic-dim8linear.nb. Redundant coefficients that are not generated (e.g. cR2W) vanish. The
-   relations of the bosonic and four-fermion Warsaw coefficients and the shift of mu^2 are not used and not listed. *)
+   coefficients (proportional to mu^0) and for lambda and the Yukawa matrices (proportional to mu^2), in terms of
+   the cR.. of divergences-two-fermionic-dim8linear.nb. Redundant coefficients that are not generated (e.g. cR2W)
+   vanish. The relations of the bosonic and four-fermion Warsaw coefficients and the shift of mu^2 are not used and
+   not listed. *)
 
-redundanciesGreen6 = {
+redundanciesgreen6 = {
 adB[f1_, f2_] -> -1/8*(g1*cRdHD2[f1, f2]) - (g1*cRdHD3[f1, f2])/6 + (g1*cRdHD4[f1, f2])/8 + (I/4)*cRBdp[p1, f2]*YD[f1, p1] + (cRBTdp[p1, f2]*YD[f1, p1])/4 - (g1*cRdD[p1, f2]*YD[f1, p1])/12 - (I/4)*cRBqp[f1, p1]*YD[p1, f2] - (cRBTqp[f1, p1]*YD[p1, f2])/4 + (g1*cRqD[f1, p1]*YD[p1, f2])/24,
 adBbar[f1_, f2_] -> -1/8*(g1*cRdHD2bar[f1, f2]) - (g1*cRdHD3bar[f1, f2])/6 + (g1*cRdHD4bar[f1, f2])/8 - (I/4)*cRBdp[f2, p1]*YDbar[f1, p1] + (cRBTdp[f2, p1]*YDbar[f1, p1])/4 - (g1*cRdD[f2, p1]*YDbar[f1, p1])/12 + (I/4)*cRBqp[p1, f1]*YDbar[p1, f2] - (cRBTqp[p1, f1]*YDbar[p1, f2])/4 + (g1*cRqD[p1, f1]*YDbar[p1, f2])/24,
 adG[f1_, f2_] -> (gs*cRdHD3[f1, f2])/2 + (gs*cRdD[p1, f2]*YD[f1, p1])/4 + (I/4)*cRGdp[p1, f2]*YD[f1, p1] + (cRGTdp[p1, f2]*YD[f1, p1])/4 - (I/4)*cRGqp[f1, p1]*YD[p1, f2] - (cRGTqp[f1, p1]*YD[p1, f2])/4 + (gs*cRqD[f1, p1]*YD[p1, f2])/4,
@@ -534,7 +536,7 @@ aeH[f1_, f2_] -> -2*\[Lambda]*cReHD1[f1, f2] - \[Lambda]*cReHD2[f1, f2] + \[Lamb
 aeHbar[f1_, f2_] -> -2*\[Lambda]*cReHD1bar[f1, f2] - \[Lambda]*cReHD2bar[f1, f2] + \[Lambda]*cReHD4bar[f1, f2] + (cRHDp*YEbar[f1, f2])/2 - I*cRHDpp*YEbar[f1, f2] + cRWDH*g2*YEbar[f1, f2] - (cR2W*g2^2*YEbar[f1, f2])/4 + 2*cRDH*\[Lambda]*YEbar[f1, f2] + cRHep[f2, p1]*YEbar[f1, p1] + I*cRHepp[f2, p1]*YEbar[f1, p1] + (cReHD2bar[p1, f2]*YE[p1, p2]*YEbar[f1, p2])/4 - (cReHD4bar[p1, f2]*YE[p1, p2]*YEbar[f1, p2])/4 + cRHl1p[p1, f1]*YEbar[p1, f2] - I*cRHl1pp[p1, f1]*YEbar[p1, f2] + cRHl3p[p1, f1]*YEbar[p1, f2] - I*cRHl3pp[p1, f1]*YEbar[p1, f2] - (cReHD2[p1, p2]*YEbar[f1, p2]*YEbar[p1, f2])/2 - (cReHD3[p1, p2]*YEbar[f1, p2]*YEbar[p1, f2])/2 + (cReHD2bar[f1, p1]*YE[p2, p1]*YEbar[p2, f2])/4 - (cReHD3bar[f1, p1]*YE[p2, p1]*YEbar[p2, f2])/2 + (cReHD4bar[f1, p1]*YE[p2, p1]*YEbar[p2, f2])/4 - (cRlD[p2, p1]*YE[p1, p3]*YEbar[f1, p3]*YEbar[p2, f2])/2 - (cReD[p1, p2]*YE[p3, p1]*YEbar[f1, p2]*YEbar[p3, f2])/2,
 aeW[f1_, f2_] -> -1/8*(g2*cReHD2[f1, f2]) + (g2*cReHD4[f1, f2])/8 + (g2*cRlD[f1, p1]*YE[p1, f2])/8 - (I/4)*cRWlp[f1, p1]*YE[p1, f2] - (cRWTlp[f1, p1]*YE[p1, f2])/4,
 aeWbar[f1_, f2_] -> -1/8*(g2*cReHD2bar[f1, f2]) + (g2*cReHD4bar[f1, f2])/8 + (g2*cRlD[p1, f1]*YEbar[p1, f2])/8 + (I/4)*cRWlp[p1, f1]*YEbar[p1, f2] - (cRWTlp[p1, f1]*YEbar[p1, f2])/4,
-aH4 -> -(cRHDp*\[Mu]^2) - 2*cRWDH*g2*\[Mu]^2 + (cR2W*g2^2*\[Mu]^2)/2 - 4*cRDH*\[Lambda]*\[Mu]^2,
+\[Lambda] -> cRHDp*\[Mu]^2 + 2*cRWDH*g2*\[Mu]^2 - (cR2W*g2^2*\[Mu]^2)/2 + 4*cRDH*\[Lambda]*\[Mu]^2,
 aHd[f1_, f2_] -> (g1*cRBd[f1, f2])/2 - (g1*cRBTdp[f1, f2])/4 + (cRdHD2bar[p1, f1]*YD[p1, f2])/4 - (cRdHD4bar[p1, f1]*YD[p1, f2])/4 + (cRdHD2[p1, f2]*YDbar[p1, f1])/4 - (cRdHD4[p1, f2]*YDbar[p1, f1])/4 - (cRqD[p2, p1]*YD[p1, f2]*YDbar[p2, f1])/2 - (cRBDH*g1*\[Delta][f1, f2])/3 + (cR2B*g1^2*\[Delta][f1, f2])/6,
 aHe[f1_, f2_] -> (g1*cRBe[f1, f2])/2 - (g1*cRBTep[f1, f2])/4 + (cReHD2bar[p1, f1]*YE[p1, f2])/4 - (cReHD4bar[p1, f1]*YE[p1, f2])/4 + (cReHD2[p1, f2]*YEbar[p1, f1])/4 - (cReHD4[p1, f2]*YEbar[p1, f1])/4 - (cRlD[p2, p1]*YE[p1, f2]*YEbar[p2, f1])/2 - cRBDH*g1*\[Delta][f1, f2] + (cR2B*g1^2*\[Delta][f1, f2])/2,
 aHl1[f1_, f2_] -> (g1*cRBl[f1, f2])/2 + (g1*cRBTlp[f1, f2])/4 - (cReHD2bar[f2, p1]*YE[f1, p1])/8 + (cReHD3bar[f2, p1]*YE[f1, p1])/4 - (cReHD4bar[f2, p1]*YE[f1, p1])/8 - (cReHD2[f1, p1]*YEbar[f2, p1])/8 + (cReHD3[f1, p1]*YEbar[f2, p1])/4 - (cReHD4[f1, p1]*YEbar[f2, p1])/8 + (cReD[p1, p2]*YE[f1, p1]*YEbar[f2, p2])/4 - (cRBDH*g1*\[Delta][f1, f2])/2 + (cR2B*g1^2*\[Delta][f1, f2])/4,
@@ -552,21 +554,21 @@ auH[f1_, f2_] -> -2*\[Lambda]*cRuHD1[f1, f2] - \[Lambda]*cRuHD2[f1, f2] + \[Lamb
 auHbar[f1_, f2_] -> -2*\[Lambda]*cRuHD1bar[f1, f2] - \[Lambda]*cRuHD2bar[f1, f2] + \[Lambda]*cRuHD4bar[f1, f2] + (cRHDp*YUbar[f1, f2])/2 + I*cRHDpp*YUbar[f1, f2] + cRWDH*g2*YUbar[f1, f2] - (cR2W*g2^2*YUbar[f1, f2])/4 + 2*cRDH*\[Lambda]*YUbar[f1, f2] + cRHup[f2, p1]*YUbar[f1, p1] + I*cRHupp[f2, p1]*YUbar[f1, p1] + (cRuHD2bar[p1, f2]*YU[p1, p2]*YUbar[f1, p2])/4 - (cRuHD4bar[p1, f2]*YU[p1, p2]*YUbar[f1, p2])/4 + cRHq1p[p1, f1]*YUbar[p1, f2] - I*cRHq1pp[p1, f1]*YUbar[p1, f2] - cRHq3p[p1, f1]*YUbar[p1, f2] + I*cRHq3pp[p1, f1]*YUbar[p1, f2] - (cRuHD2[p1, p2]*YUbar[f1, p2]*YUbar[p1, f2])/2 - (cRuHD3[p1, p2]*YUbar[f1, p2]*YUbar[p1, f2])/2 + (cRuHD2bar[f1, p1]*YU[p2, p1]*YUbar[p2, f2])/4 - (cRuHD3bar[f1, p1]*YU[p2, p1]*YUbar[p2, f2])/2 + (cRuHD4bar[f1, p1]*YU[p2, p1]*YUbar[p2, f2])/4 - (cRqD[p2, p1]*YU[p1, p3]*YUbar[f1, p3]*YUbar[p2, f2])/2 - (cRuD[p1, p2]*YU[p3, p1]*YUbar[f1, p2]*YUbar[p3, f2])/2,
 auW[f1_, f2_] -> -1/8*(g2*cRuHD2[f1, f2]) + (g2*cRuHD4[f1, f2])/8 + (g2*cRqD[f1, p1]*YU[p1, f2])/8 - (I/4)*cRWqp[f1, p1]*YU[p1, f2] - (cRWTqp[f1, p1]*YU[p1, f2])/4,
 auWbar[f1_, f2_] -> -1/8*(g2*cRuHD2bar[f1, f2]) + (g2*cRuHD4bar[f1, f2])/8 + (g2*cRqD[p1, f1]*YUbar[p1, f2])/8 + (I/4)*cRWqp[p1, f1]*YUbar[p1, f2] - (cRWTqp[p1, f1]*YUbar[p1, f2])/4,
-aYd[f1_, f2_] -> \[Mu]^2*cRdHD1[f1, f2] + (\[Mu]^2*cRdHD2[f1, f2])/2 - (\[Mu]^2*cRdHD4[f1, f2])/2 - cRDH*\[Mu]^2*YD[f1, f2],
-aYdbar[f1_, f2_] -> \[Mu]^2*cRdHD1bar[f1, f2] + (\[Mu]^2*cRdHD2bar[f1, f2])/2 - (\[Mu]^2*cRdHD4bar[f1, f2])/2 - cRDH*\[Mu]^2*YDbar[f1, f2],
-aYe[f1_, f2_] -> \[Mu]^2*cReHD1[f1, f2] + (\[Mu]^2*cReHD2[f1, f2])/2 - (\[Mu]^2*cReHD4[f1, f2])/2 - cRDH*\[Mu]^2*YE[f1, f2],
-aYebar[f1_, f2_] -> \[Mu]^2*cReHD1bar[f1, f2] + (\[Mu]^2*cReHD2bar[f1, f2])/2 - (\[Mu]^2*cReHD4bar[f1, f2])/2 - cRDH*\[Mu]^2*YEbar[f1, f2],
-aYu[f1_, f2_] -> \[Mu]^2*cRuHD1[f1, f2] + (\[Mu]^2*cRuHD2[f1, f2])/2 - (\[Mu]^2*cRuHD4[f1, f2])/2 - cRDH*\[Mu]^2*YU[f1, f2],
-aYubar[f1_, f2_] -> \[Mu]^2*cRuHD1bar[f1, f2] + (\[Mu]^2*cRuHD2bar[f1, f2])/2 - (\[Mu]^2*cRuHD4bar[f1, f2])/2 - cRDH*\[Mu]^2*YUbar[f1, f2]
+YD[f1_, f2_] -> -(\[Mu]^2*cRdHD1[f1, f2]) - (\[Mu]^2*cRdHD2[f1, f2])/2 + (\[Mu]^2*cRdHD4[f1, f2])/2 + cRDH*\[Mu]^2*YD[f1, f2],
+YDbar[f1_, f2_] -> -(\[Mu]^2*cRdHD1bar[f1, f2]) - (\[Mu]^2*cRdHD2bar[f1, f2])/2 + (\[Mu]^2*cRdHD4bar[f1, f2])/2 + cRDH*\[Mu]^2*YDbar[f1, f2],
+YE[f1_, f2_] -> -(\[Mu]^2*cReHD1[f1, f2]) - (\[Mu]^2*cReHD2[f1, f2])/2 + (\[Mu]^2*cReHD4[f1, f2])/2 + cRDH*\[Mu]^2*YE[f1, f2],
+YEbar[f1_, f2_] -> -(\[Mu]^2*cReHD1bar[f1, f2]) - (\[Mu]^2*cReHD2bar[f1, f2])/2 + (\[Mu]^2*cReHD4bar[f1, f2])/2 + cRDH*\[Mu]^2*YEbar[f1, f2],
+YU[f1_, f2_] -> -(\[Mu]^2*cRuHD1[f1, f2]) - (\[Mu]^2*cRuHD2[f1, f2])/2 + (\[Mu]^2*cRuHD4[f1, f2])/2 + cRDH*\[Mu]^2*YU[f1, f2],
+YUbar[f1_, f2_] -> -(\[Mu]^2*cRuHD1bar[f1, f2]) - (\[Mu]^2*cRuHD2bar[f1, f2])/2 + (\[Mu]^2*cRuHD4bar[f1, f2])/2 + cRDH*\[Mu]^2*YUbar[f1, f2]
 };
 
 (* ================================================================================================================
    Example
    ================================================================================================================ *)
 
-(* After evaluating divergencies-two-fermionic-dim8linear.nb, the contributions of the four-fermion operators to
-   the physical RGEs (allrges4f of RGEs-two-fermionic-dim8linear.nb) follow as below; the summed labels of the
-   inserted expressions are renamed to avoid clashes. *)
+(* After evaluating divergences-two-fermionic-dim8linear.nb, the contributions of the four-fermion operators to the
+   physical RGEs (allrges4f of RGEs-two-fermionic-dim8linear.nb) follow as below; the summed labels of the inserted
+   expressions are renamed to avoid clashes. *)
 
 (* Example code of the notebook:
 rRules = Cases[alldivs4f, (h_Symbol[Verbatim[Pattern][a_, _], Verbatim[Pattern][b_, _]] -> v_) /; StringStartsQ[SymbolName[h], "r"] :> (h[x_, y_] :> (v /. Table[Symbol["p" <> ToString[i]] -> Unique["q"], {i, 8}] /. {a -> x, b -> y}))];

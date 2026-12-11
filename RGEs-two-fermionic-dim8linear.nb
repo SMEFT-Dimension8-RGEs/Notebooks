@@ -10,44 +10,17 @@
 NotebookFileLineBreakTest
 NotebookFileLineBreakTest
 NotebookDataPosition[       158,          7]
-NotebookDataLength[  14799032,     369059]
-NotebookOptionsPosition[  14796712,     369027]
-NotebookOutlinePosition[  14796982,     369040]
-CellTagsIndexPosition[  14796939,     369037]
+NotebookDataLength[  14799140,     369032]
+NotebookOptionsPosition[  14796822,     369000]
+NotebookOutlinePosition[  14797092,     369013]
+CellTagsIndexPosition[  14797049,     369010]
 WindowFrame->Normal*)
 
 (* Beginning of Notebook Content *)
 Notebook[{
-Cell["\<\
-One-loop RGEs of the two-fermion operators, linear in the dimension-8 Wilson \
-coefficients: 16 Pi^2 mu dC/dmu = (right-hand side), i.e. -32 Pi^2 times the \
-coefficient of the 1/epsilon pole of the one-loop divergence. Three \
-generations, full dependence on g1, g2, gs, lambda and the Yukawa matrices. \
-The divergences in the Green's basis are given in \
-divergencies-two-fermionic-dim8linear.nb and the on-shell relations in \
-redundancies-two-fermionic-dim8linear.nb. The contributions of the \
-dimension-8 operators to lambda and mu^2 are given in RGEs-bosonic-dim8.nb \
-(RGE\[Lambda], RGE\[Mu]2).\
-\>", "Text"],
+Cell["One-loop RGEs of the two-fermion operators, linear in the dimension-8 Wilson coefficients: 16 Pi^2 mu dC/dmu = (right-hand side), i.e. -32 Pi^2 times the coefficient of the 1/epsilon pole of the one-loop divergence. Three generations, full dependence on g1, g2, gs, lambda and the Yukawa matrices. The divergences in the Green's basis are given in divergences-two-fermionic-dim8linear.nb and the on-shell relations in redundancies-two-fermionic-dim8linear.nb. The contributions of the dimension-8 operators to lambda and mu^2 are given in RGEs-bosonic-dim8.nb (RGE\[Lambda], RGE\[Mu]2).", "Text"],
 
-Cell["\<\
-Conventions: L_SM contains mu^2 |phi|^2 - lambda |phi|^4 - (YE lbar phi e + \
-YD qbar phi d + YU qbar phi~ u + h.c.), D_mu = d_mu - i g A_mu, eps^{0123} = \
-+1 with X~_{mu nu} = 1/2 eps_{mu nu rho sigma} X^{rho sigma} (opposite to \
-Murphy's eps_{0123} = +1: coefficients of operators with one dual field \
-strength change sign in Murphy's convention). All operators of dimensions six \
-and eight, including the redundant ones (r.., cR..), are defined in basis.fr; \
-the coefficients aH4, aYe, aYu, aYd, cK.. and cMH of renormalizable terms are \
-defined in divergencies-two-fermionic-dim8linear.nb. a..[f1, f2] (physical) \
-and r..[f1, f2] (redundant) are the coefficients of the dimension-8 \
-two-fermion operators, a..bar and r..bar those of the conjugate operators, \
-a..[f1, f2, f3, f4] those of the dimension-8 four-fermion operators (flavour \
-indices in the order of the fields in the definition, e.g. ae4D21, aq2e2D21, \
-aledqB2bar); the dimension-6 Warsaw coefficients are named a + Warsaw label \
-(aeH = C_eH, aHl1 = C_Hl^(1), aHud = C_Hud, ..). YEbar etc. are the \
-complex-conjugate Yukawa matrices, delta the flavour delta; f1, f2 are free \
-flavour indices and p1, p2, .. are summed.\
-\>", "Text"],
+Cell["Conventions: L_SM contains mu^2 |phi|^2 - lambda |phi|^4 - (YE lbar phi e + YD qbar phi d + YU qbar phi~ u + h.c.), D_mu = d_mu - i g A_mu, eps^{0123} = +1 with X~_{mu nu} = 1/2 eps_{mu nu rho sigma} X^{rho sigma} (opposite to Murphy's eps_{0123} = +1: coefficients of operators with one dual field strength change sign in Murphy's convention). All operators of dimensions six and eight, including the redundant ones (r.., cR..), are defined in basis.fr; the coefficients cK.. and cMH of the divergent kinetic and mass terms are defined in divergences-two-fermionic-dim8linear.nb. a..[f1, f2] (physical) and r..[f1, f2] (redundant) are the coefficients of the dimension-8 two-fermion operators, a..bar and r..bar those of the conjugate operators (for the operators that enter as O + h.c.; the conjugates of the other coefficients are written with permuted flavour indices), a..[f1, f2, f3, f4] those of the dimension-8 four-fermion operators (flavour indices in the order of the fields in the definition, e.g. ae4D21, aq2e2D21, aledqB2bar); the dimension-6 Warsaw coefficients are named a + Warsaw label (aeH = C_eH, aHl1 = C_Hl^(1), aHud = C_Hud, ..). YEbar etc. are the complex-conjugate Yukawa matrices, delta the flavour delta; f1, f2 are free flavour indices and p1, p2, .. are summed. All coefficients include their powers of 1/Lambda.", "Text"],
 
 Cell["Dimension-8 two-fermion operators", "Section"],
 
@@ -369039,28 +369012,28 @@ CellTagsIndex->{}
 *)
 (*NotebookFileOutline
 Notebook[{
-Cell[558, 20, 627, 10, 70, "Text",ExpressionUUID->"424835a4-638b-4f6e-acdc-c9b0c3db3cd5"],
-Cell[1188, 32, 1222, 17, 70, "Text",ExpressionUUID->"726bfea8-5a86-4a4e-bf5e-08dadb33392c"],
-Cell[2413, 51, 52, 0, 70, "Section",ExpressionUUID->"e5895dc5-01bc-4dfe-a484-de772ab8b19c"],
-Cell[2468, 53, 71, 0, 70, "Text",ExpressionUUID->"96fc13a9-6dd4-4d1b-ab80-4c4dabb5a3af"],
-Cell[2542, 55, 7148182, 183659, 70, "Input",ExpressionUUID->"2b8059f0-b051-47ac-b03f-f8fdac1e361a"],
-Cell[7150727, 183716, 211, 5, 70, "Input",ExpressionUUID->"1fa1351b-f9e9-4ef5-ab1a-0ec79fe903a2"],
-Cell[7150941, 183723, 6158, 189, 70, "Output",ExpressionUUID->"56aade9c-21cf-4ef2-aa2b-e276c95d9800"],
-Cell[7157102, 183914, 357, 6, 70, "Text",ExpressionUUID->"71756263-26e5-4abe-8dc9-84a589df33d7"],
-Cell[7157462, 183922, 6619186, 159519, 70, "Input",ExpressionUUID->"5a651b6f-420f-4d33-a16b-b5ca7ada141b"],
-Cell[13776651, 343443, 444, 7, 70, "Text",ExpressionUUID->"3a8cc571-faf8-42c5-a730-4fa34a0eb773"],
-Cell[13777098, 343452, 528, 9, 70, "Input",ExpressionUUID->"9e99e720-73a5-4536-9535-2a43fca2c9c1"],
-Cell[13777629, 343463, 75, 0, 70, "Section",ExpressionUUID->"0728d32d-9b7d-4d73-b891-5b1ff1e86877"],
-Cell[13777707, 343465, 508, 8, 70, "Text",ExpressionUUID->"bab21c28-d715-4fcd-8f26-cdfbe0a1e105"],
-Cell[13778218, 343475, 71, 0, 70, "Text",ExpressionUUID->"fc2777f1-0516-4075-aaf0-150d66a62202"],
-Cell[13778292, 343477, 472881, 12141, 70, "Input",ExpressionUUID->"1a7b9e2a-484a-4080-b364-81645f9f9918"],
-Cell[14251176, 355620, 60, 0, 70, "Text",ExpressionUUID->"c778bc8a-cd65-4e02-873c-fef19f22a7ad"],
-Cell[14251239, 355622, 516846, 12666, 70, "Input",ExpressionUUID->"55df9c4f-e9da-42bd-ad43-5a61487987cd"],
-Cell[14768088, 368290, 57, 0, 70, "Section",ExpressionUUID->"3edd21af-46d5-429d-b726-54f0d253dd4b"],
-Cell[14768148, 368292, 273, 5, 70, "Text",ExpressionUUID->"124f8eed-04ba-411e-9411-f9f30c650ee5"],
-Cell[14768424, 368299, 14481, 382, 70, "Input",ExpressionUUID->"4fc6f555-bcd5-488b-91df-7c20cb354914"],
-Cell[14782908, 368683, 60, 0, 70, "Text",ExpressionUUID->"d46dc4ae-7b37-4733-8785-1da090a0195a"],
-Cell[14782971, 368685, 13737, 340, 70, "Input",ExpressionUUID->"024f5a61-aa05-41e7-9c3e-3f723d2365bf"]
+Cell[558, 20, 602, 0, 70, "Text",ExpressionUUID->"424835a4-638b-4f6e-acdc-c9b0c3db3cd5"],
+Cell[1163, 22, 1357, 0, 70, "Text",ExpressionUUID->"726bfea8-5a86-4a4e-bf5e-08dadb33392c"],
+Cell[2523, 24, 52, 0, 70, "Section",ExpressionUUID->"e5895dc5-01bc-4dfe-a484-de772ab8b19c"],
+Cell[2578, 26, 71, 0, 70, "Text",ExpressionUUID->"96fc13a9-6dd4-4d1b-ab80-4c4dabb5a3af"],
+Cell[2652, 28, 7148182, 183659, 70, "Input",ExpressionUUID->"2b8059f0-b051-47ac-b03f-f8fdac1e361a"],
+Cell[7150837, 183689, 211, 5, 70, "Input",ExpressionUUID->"1fa1351b-f9e9-4ef5-ab1a-0ec79fe903a2"],
+Cell[7151051, 183696, 6158, 189, 70, "Output",ExpressionUUID->"56aade9c-21cf-4ef2-aa2b-e276c95d9800"],
+Cell[7157212, 183887, 357, 6, 70, "Text",ExpressionUUID->"71756263-26e5-4abe-8dc9-84a589df33d7"],
+Cell[7157572, 183895, 6619186, 159519, 70, "Input",ExpressionUUID->"5a651b6f-420f-4d33-a16b-b5ca7ada141b"],
+Cell[13776761, 343416, 444, 7, 70, "Text",ExpressionUUID->"3a8cc571-faf8-42c5-a730-4fa34a0eb773"],
+Cell[13777208, 343425, 528, 9, 70, "Input",ExpressionUUID->"9e99e720-73a5-4536-9535-2a43fca2c9c1"],
+Cell[13777739, 343436, 75, 0, 70, "Section",ExpressionUUID->"0728d32d-9b7d-4d73-b891-5b1ff1e86877"],
+Cell[13777817, 343438, 508, 8, 70, "Text",ExpressionUUID->"bab21c28-d715-4fcd-8f26-cdfbe0a1e105"],
+Cell[13778328, 343448, 71, 0, 70, "Text",ExpressionUUID->"fc2777f1-0516-4075-aaf0-150d66a62202"],
+Cell[13778402, 343450, 472881, 12141, 70, "Input",ExpressionUUID->"1a7b9e2a-484a-4080-b364-81645f9f9918"],
+Cell[14251286, 355593, 60, 0, 70, "Text",ExpressionUUID->"c778bc8a-cd65-4e02-873c-fef19f22a7ad"],
+Cell[14251349, 355595, 516846, 12666, 70, "Input",ExpressionUUID->"55df9c4f-e9da-42bd-ad43-5a61487987cd"],
+Cell[14768198, 368263, 57, 0, 70, "Section",ExpressionUUID->"3edd21af-46d5-429d-b726-54f0d253dd4b"],
+Cell[14768258, 368265, 273, 5, 70, "Text",ExpressionUUID->"124f8eed-04ba-411e-9411-f9f30c650ee5"],
+Cell[14768534, 368272, 14481, 382, 70, "Input",ExpressionUUID->"4fc6f555-bcd5-488b-91df-7c20cb354914"],
+Cell[14783018, 368656, 60, 0, 70, "Text",ExpressionUUID->"d46dc4ae-7b37-4733-8785-1da090a0195a"],
+Cell[14783081, 368658, 13737, 340, 70, "Input",ExpressionUUID->"024f5a61-aa05-41e7-9c3e-3f723d2365bf"]
 }
 ]
 *)

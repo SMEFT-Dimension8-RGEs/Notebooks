@@ -8,7 +8,8 @@
                 the operators.
    Within each class the physical operators are followed by the redundant ones. Operators marked (* + h.c. *) enter the
    Lagrangian as O + h.c.; the coefficient of the conjugate operator is a..bar (r..bar, cR..bar).
-   The coefficients aH4, aYe, aYu, aYd, cK.. and cMH of renormalizable terms are defined in divergencies-two-fermionic-dim8linear.nb.
+   The renormalizable couplings lambda, YE, YD, YU are those of the SM Lagrangian (see README.md); the coefficients cK.. and cMH
+   of the divergent kinetic and mass terms are defined in divergences-two-fermionic-dim8linear.nb.
    Conventions: D_mu = d_mu - i g A_mu; eps^{0123} = +1 for Eps[mu,nu,rho,sigma] and Dual[FS], X~_{mu nu} = 1/2 eps_{mu nu rho sigma} X^{rho sigma}
    (arXiv:2005.00059 uses eps_{0123} = +1).
    ===================================================================================================================== *)

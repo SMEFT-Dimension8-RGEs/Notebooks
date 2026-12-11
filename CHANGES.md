@@ -1,12 +1,26 @@
 # Changes
 
+## 2026-12-11: file names, renormalizable couplings, dimension-6-squared RGEs, vanishing RGEs
+
+**File names.** `divergencies-two-fermionic-dim6squared.nb` and `divergencies-two-fermionic-dim8linear.nb` are renamed `divergences-two-fermionic-dim6squared.nb` and `divergences-two-fermionic-dim8linear.nb`, and `RGE-bosonic-dim5-dim7.nb` is renamed `RGEs-bosonic-dim5-dim7.nb` (likewise in `results_txt/`).
+
+**Renormalizable couplings.** All notebooks now write λ, `YE`, `YD`, `YU`.
+- In `divergences-two-fermionic-dim6squared.nb`, the entries `aYe`, `aYd`, `aYu` (and their `..bar`) are renamed `YE`, `YD`, `YU`. Their values are unchanged: they were already those of YE, YD, YU, and the statement of 2026-12-04 that they are −YE, −YD, −YU was wrong.
+- In `alldivsdim4` (`divergences-two-fermionic-dim8linear.nb`) and in `redundanciesdim4` and `redundanciesgreen6` (`redundancies-two-fermionic-dim8linear.nb`), the entries `aH4`, `aYe`, … were those of −λ, −YE, …; they are now those of λ, YE, …, with the opposite sign.
+
+**`RGEs-two-fermionic-dim6squared.nb`.** `rges` is renamed `allrges` and gives 16π² μ dC/dμ, like the other RGE notebooks (its values are multiplied by 16π²). It now contains only the terms quadratic in the dimension-6 coefficients. The entries of the dimension-6 operators also contained terms independent of μ and linear in the dimension-6 coefficients, which are only the direct part of the dimension-6 RGEs; they are removed. The entries of the Yukawa couplings contained only such lower-order terms and are removed: at one loop, the Yukawa couplings receive no contribution quadratic in the dimension-6 coefficients. The entries of the conjugate coefficients (`..bar`) are added, as in the other notebooks, and so are the corresponding relations in `redundancies-two-fermionic-dim6squared.nb`.
+
+**Vanishing RGEs.** `RGEs-bosonic-dim6squared.nb` and `RGEs-bosonic-dim5-dim7.nb` now define all 59 RGEs of `RGEs-bosonic-dim8.nb`; those that vanish are set to 0.
+
+**List names** are now in lower case: `alldivsdim6`, `alldivsdim6redundant`, `alldivsdim6bosonicphysical`, `alldivsdim4`, `alldivskinetic`, `redundanciesdim6`, `redundanciesdim4` and `redundanciesgreen6` (previously `alldivsDim6`, …).
+
 ## 2026-12-10: divergences without the factor 1/ε; plain-text versions; `RGEλ`
 
-**Divergences.** The values of `alldivs` (in `divergencies-two-fermionic-dim6squared.nb` and `divergencies-two-fermionic-dim8linear.nb`) and of the lists of divergences in `RGE-bosonic-dim5-dim7.nb` no longer contain the factor 1/ε. Like all other lists of divergences (`alldivs4f`, `alldivsDim6`, …), they give the coefficient of the 1/ε pole, as the text of the notebooks states, so the RGE is 16π² μ dC/dμ = −32π² times the value; the examples are adapted. Code that multiplied `alldivs` by ε must drop that factor. In `RGE-bosonic-dim5-dim7.nb`, the divergence of `aHD` no longer contains the bare term `aHD`, which was not a divergence.
+**Divergences.** The values of `alldivs` (in `divergences-two-fermionic-dim6squared.nb` and `divergences-two-fermionic-dim8linear.nb`) and of the lists of divergences in `RGEs-bosonic-dim5-dim7.nb` no longer contain the factor 1/ε. Like all other lists of divergences (`alldivs4f`, `alldivsdim6`, …), they give the coefficient of the 1/ε pole, as the text of the notebooks states, so the RGE is 16π² μ dC/dμ = −32π² times the value; the examples are adapted. Code that multiplied `alldivs` by ε must drop that factor. In `RGEs-bosonic-dim5-dim7.nb`, the divergence of `aHD` no longer contains the bare term `aHD`, which was not a divergence.
 
-**Plain-text versions.** The new folder `results_txt/` contains, for every notebook, a plain-text file with the same name and the same results, in Mathematica InputForm with one list entry per line and the text of the notebook as comments. `Get` of a txt file defines the same variables as evaluating the notebook. The large two-fermion notebooks can be very slow to open (Mathematica 13.3 may hang); the txt files give the same results without opening them. In `results_txt/RGE-bosonic-dim5-dim7.txt`, the lists of divergences that the notebook only displays are called `lnvDivsDim6`, `lnvDivsH4`, `lnvDivsH6` and `lnvDivsH8`.
+**Plain-text versions.** The new folder `results_txt/` contains, for every notebook, a plain-text file with the same name and the same results, in Mathematica InputForm with one list entry per line and the text of the notebook as comments. `Get` of a txt file defines the same variables as evaluating the notebook. The large two-fermion notebooks can be very slow to open (Mathematica 13.3 may hang); the txt files give the same results without opening them. In `results_txt/RGEs-bosonic-dim5-dim7.txt`, the lists of divergences that the notebook only displays are called `lnvdivsdim6`, `lnvdivsh4`, `lnvdivsh6` and `lnvdivsh8`.
 
-**Corrections.** In `RGE-bosonic-dim5-dim7.nb`, the RGE of λ is now called `RGEλ`, as stated in the entry of 2026-12-04; the notebook still defined it as `γλ`. In the text of the notebooks, garbled λ and μ are corrected, and `aYe`, `aYd`, `aYu` are listed in the order of the terms l̄φe, q̄φd, q̄φ̃u. A new `README.md` describes the contents of the repository.
+**Corrections.** In `RGEs-bosonic-dim5-dim7.nb`, the RGE of λ is now called `RGEλ`, as stated in the entry of 2026-12-04; the notebook still defined it as `γλ`. In the text of the notebooks, garbled λ and μ are corrected. A new `README.md` describes the contents of the repository.
 
 ## 2026-12-08: normalization of `rWBH2D217`
 
