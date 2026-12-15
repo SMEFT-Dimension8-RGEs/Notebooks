@@ -3048,7 +3048,7 @@ Cell[BoxData[
     FractionBox[
      RowBox[{"3", " ", 
       SuperscriptBox["aHD", "2"], " ", 
-      SuperscriptBox["\[Mu]", "2"]}], "2"]}]}], ";", RowBox[{"RGEaHG", "=", "0"}], ";", RowBox[{"RGEaHGT", "=", "0"}], ";", RowBox[{"RGEaHW", "=", "0"}], ";", RowBox[{"RGEaHWT", "=", "0"}], ";", RowBox[{"RGEaHB", "=", "0"}], ";", RowBox[{"RGEaHBT", "=", "0"}], ";", RowBox[{"RGEaHWB", "=", "0"}], ";", RowBox[{"RGEaHWBT", "=", "0"}], ";"}]], "Input"]
+      SuperscriptBox["\[Mu]", "2"]}], "2"]}]}], ";", RowBox[{"RGEaHG", "=", "0"}], ";", RowBox[{"RGEaHGT", "=", "0"}], ";", RowBox[{"RGEaHW", "=", "0"}], ";", RowBox[{"RGEaHWT", "=", "0"}], ";", RowBox[{"RGEaHB", "=", "0"}], ";", RowBox[{"RGEaHBT", "=", "0"}], ";", RowBox[{"RGEaHWB", "=", "0"}], ";", RowBox[{"RGEaHWTB", "=", "0"}], ";"}]], "Input"]
 }, Closed]],
 
 Cell[CellGroupData[{

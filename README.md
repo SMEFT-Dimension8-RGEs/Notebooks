@@ -25,9 +25,9 @@ The three bosonic notebooks define the same 59 RGEs; those that vanish are set t
 ## Conventions
 
 - L_SM ⊃ μ²|φ|² − λ|φ|⁴ − (Y_E l̄φe + Y_D q̄φd + Y_U q̄φ̃u + h.c.), D_μ = ∂_μ − i g A_μ, and ε^{0123} = +1 with X̃_{μν} = ½ ε_{μνρσ} X^{ρσ} (opposite to ε_{0123} = +1 of arXiv:2005.00059). The renormalizable couplings are written λ, `YE`, `YD`, `YU` in all notebooks; `YEbar` etc. are the complex-conjugate Yukawa matrices.
-- `a..` are the coefficients of the physical operators (dimension 6: Warsaw basis, `a` + Warsaw label, e.g. `aeH` = C_eH; dimension 8), `r..` those of the redundant dimension-8 operators and `cR..` those of the redundant operators of the dimension-6 Green's basis of arXiv:2003.12525. All coefficients include their powers of 1/Λ.
+- `a..` are the coefficients of the physical operators (dimensions 5 and 7: the lepton-number-violating operators, e.g. `aLH5` of the Weinberg operator; dimension 6: Warsaw basis, `a` + Warsaw label, e.g. `aeH` = C_eH; dimension 8), `r..` those of the redundant dimension-8 operators and `cR..` those of the redundant operators of the dimension-6 Green's basis of arXiv:2003.12525. All coefficients include their powers of 1/Λ.
 - `..bar` is the coefficient of the conjugate operator, for the operators that enter as O + h.c.; the conjugates of the other coefficients are written with permuted flavour indices (e.g. `aHl1[f2, f1]` for the conjugate of `aHl1[f1, f2]`).
-- All operators are defined in `basis.fr`, except the divergent kinetic and mass terms (`cK..`, `cMH`; see `divergences-two-fermionic-dim8linear.nb`) and the lepton-number-violating operators (`aLH5`, …; see `RGEs-bosonic-dim5-dim7.nb`).
+- All operators are defined in `basis.fr`, except the divergent kinetic and mass terms (`cK..`, `cMH`; see `divergences-two-fermionic-dim8linear.nb`).
 - Divergences: the coefficient of the 1/ε pole (D = 4 − 2ε) of the one-loop divergence, including the loop factor 1/(16π²). The RGE is 16π² μ dC/dμ = −32π² times this value; for a physical coefficient, the on-shell relations add the divergences of the redundant coefficients.
 - RGEs: 16π² μ dC/dμ.
 - Each notebook states its conventions in its first text cells.

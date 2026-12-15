@@ -13272,7 +13272,7 @@ Cell[BoxData[
 
 Cell[BoxData[
  RowBox[{
-  RowBox[{"RGEaHWBT", "=", 
+  RowBox[{"RGEaHWTB", "=", 
    RowBox[{
     RowBox[{"8", " ", "aWBH42", " ", 
      SuperscriptBox["\[Mu]", "2"]}], "-", 

@@ -11,7 +11,7 @@
    RGEaWBH42, RGEaB2H42, RGEaG2H41, RGEaG2H42, RGEaWH4D22, RGEaWH4D23, RGEaWH4D24, RGEaBH4D22, RGEaB2H2D21,
    RGEaB2H2D22, RGEaB2H2D23, RGEaW2H2D21, RGEaW2H2D22, RGEaW2H2D23, RGEaW2H2D24, RGEaW2H2D25, RGEaW2H2D26,
    RGEaWBH2D21, RGEaWBH2D22, RGEaWBH2D23, RGEaWBH2D24, RGEaWBH2D25, RGEaWBH2D26, RGEaG2H2D21, RGEaG2H2D22,
-   RGEaG2H2D23, RGEaH, RGEaHD, RGEaHbox, RGEaHG, RGEaHGT, RGEaHW, RGEaHWT, RGEaHB, RGEaHBT, RGEaHWB, RGEaHWBT,
+   RGEaG2H2D23, RGEaH, RGEaHD, RGEaHbox, RGEaHG, RGEaHGT, RGEaHW, RGEaHWT, RGEaHB, RGEaHBT, RGEaHWB, RGEaHWTB,
    RGE\[Lambda], RGE\[Mu]2.
 
    Generated from the notebook on 2026-12-11; the definitions are identical to those of the notebook. *)
@@ -148,7 +148,7 @@ RGEaHBT = 0;
 
 RGEaHWB = 0;
 
-RGEaHWBT = 0;
+RGEaHWTB = 0;
 
 (* ================================================================================================================
    Dimension 4

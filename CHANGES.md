@@ -1,5 +1,19 @@
 # Changes
 
+## 2026-12-15: lepton-number-violating operators in `basis.fr`
+
+**`basis.fr`.** The lepton-number-violating operators of dimensions 5 and 7 are now defined in `basis.fr`: the Weinberg operator `OLH5` and the 18 physical dimension-7 operators of arXiv:2307.10380 (Table 12), with the lists `Dim5Basis` and `Dim7Basis`. `OLHW` is defined as in arXiv:2104.08248 (Table 3), without the factor i of arXiv:2307.10380.
+
+**Renamed.** In `RGEs-bosonic-dim5-dim7.nb`, the coefficients take the names of the operators of `basis.fr`: `aLH7` → `aLH`, `aLHD1` → `aLDH1`, `aLHD2` → `aLDH2` and `aLHDe` → `aLeHD`, and likewise for `..bar`; `aLH5` and `aLHW` keep their names. The values are unchanged, except for `aLeHD`: `OLeHD` of `basis.fr`, ε_ij ε_mn (L^i C γ^μ e) H^j H^m iD_μ H^n, is i times the operator whose coefficient `aLHDe` was, so `aLHDe` = i `aLeHD`, and the terms with `aLeHD` in `aH61`, `aH62`, `RGEaH61` and `RGEaH62` change accordingly.
+
+## 2026-12-14: one notation in `basis.fr`; `OHWTB`, `Oq4H24`; four-fermion operators
+
+**`basis.fr`.** All operators are written in one notation. Fermion bilinears are Dot chains in the order of the fields, `LLbar[..]. Ga[..]. LL[..]`, and `anti[CC[QL]][..]. LL[..]` for the charge-conjugate bilinears; the flavour indices of a coefficient follow its fermions from left to right. Some operators sum SU(2) indices explicitly, `Sum[ExpandIndices[..], ..]`, because FeynRules does not sum them correctly. The operators are the same as before, except for the renamings and the four-fermion operators below. In `Oduq`, `Oqqu`, `Oqqq` and `Oduu`, the products (`*`) of the previous version let Mathematica reorder the fermions, so that FeynRules gave wrong Feynman rules for these operators; the Dot chains fix this (they do not enter the results). The file now ends with lists of all operators (`WarsawBasis`, `Dim6Greensbasisr`, the dimension-8 lists per class, `..basisp..` physical and `..basisr..` redundant, and `Dim8Basis4f`), with `HC[O]` for the conjugate of an operator marked `(* + h.c. *)`.
+
+**Renamed.** `OHWBT` is renamed `OHWTB`, with `aHWBT` → `aHWTB` and `RGEaHWBT` → `RGEaHWTB` (in `RGEs-bosonic-dim8.nb`, `RGEs-bosonic-dim6squared.nb` and `RGEs-bosonic-dim5-dim7.nb`). `Oq4H25` is renamed `Oq4H24`, with `aq4H25` → `aq4H24` (in `divergences-two-fermionic-dim8linear.nb` and `RGEs-two-fermionic-dim8linear.nb`); it is Q^(5)_{q^4H^2} of arXiv:2005.00059, whose list of this type has no Q^(4). The values are unchanged.
+
+**Four-fermion operators.** With general flavour coefficients, Q^(2)_lq3H2, Q^(2)_lq3G, Q^(1)_lq3W and Q^(1)_lq3B of arXiv:2005.00059 are combinations of the other operators of their types, like Q^(2)_e4B and Q^(4)_lq3G, which were already left out. They are removed; `basis.fr` gives their definitions and these relations as comments. The remaining operators of these types are renumbered: `Olq3H22` (previously `Olq3H23`), `Olq3G2` (previously `Olq3G3`), `Olq3W1` and `Olq3W2` (previously `Olq3W2` and `Olq3W3`), and `Olq3B1` (previously `Olq3B2`). These ΔB = 1 operators do not enter the results of the notebooks.
+
 ## 2026-12-11: file names, renormalizable couplings, dimension-6-squared RGEs, vanishing RGEs
 
 **File names.** `divergencies-two-fermionic-dim6squared.nb` and `divergencies-two-fermionic-dim8linear.nb` are renamed `divergences-two-fermionic-dim6squared.nb` and `divergences-two-fermionic-dim8linear.nb`, and `RGE-bosonic-dim5-dim7.nb` is renamed `RGEs-bosonic-dim5-dim7.nb` (likewise in `results_txt/`).
