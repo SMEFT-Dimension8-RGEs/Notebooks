@@ -1,5 +1,9 @@
 # Changes
 
+## 2026-12-19: dimension-6 redundant coefficients `r..`
+
+**Renamed.** The coefficients of the redundant operators of the dimension-6 Green's basis of arXiv:2003.12525 are now named like the other redundant coefficients, `r` + the label of the operator: `cR..` → `r..` (e.g. `cRHDp` → `rHDp`, `cR2W` → `r2W`, `cReHD1bar` → `reHD1bar`), in `basis.fr`, in the divergence and redundancy notebooks and in `RGEs-bosonic-dim5-dim7.nb` (and their txt versions). The operator names and all values are unchanged.
+
 ## 2026-12-15: lepton-number-violating operators in `basis.fr`
 
 **`basis.fr`.** The lepton-number-violating operators of dimensions 5 and 7 are now defined in `basis.fr`: the Weinberg operator `OLH5` and the 18 physical dimension-7 operators of arXiv:2307.10380 (Table 12), with the lists `Dim5Basis` and `Dim7Basis`. `OLHW` is defined as in arXiv:2104.08248 (Table 3), without the factor i of arXiv:2307.10380.

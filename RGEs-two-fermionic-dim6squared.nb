@@ -10,17 +10,17 @@
 NotebookFileLineBreakTest
 NotebookFileLineBreakTest
 NotebookDataPosition[       158,          7]
-NotebookDataLength[   1250606,        287]
-NotebookOptionsPosition[   1249891,        268]
-NotebookOutlinePosition[   1250240,        283]
-CellTagsIndexPosition[   1250197,        280]
+NotebookDataLength[   1250589,        287]
+NotebookOptionsPosition[   1249874,        268]
+NotebookOutlinePosition[   1250223,        283]
+CellTagsIndexPosition[   1250180,        280]
 WindowFrame->Normal*)
 
 (* Beginning of Notebook Content *)
 Notebook[{
 Cell["One-loop RGEs quadratic in the dimension-6 Wilson coefficients, 16 Pi^2 mu dC/dmu, for the two-fermion operators of dimension 8 and for the dimension-6 two-fermion operators (terms proportional to mu^2), obtained from divergences-two-fermionic-dim6squared.nb and redundancies-two-fermionic-dim6squared.nb. allrges contains only the terms quadratic in the dimension-6 coefficients. The Yukawa matrices receive no such contribution at one loop: a one-loop diagram with two dimension-6 insertions has at least four external fields, and the on-shell relations do not lower the number of fields. Together with the contributions linear in the dimension-8 coefficients (RGEs-two-fermionic-dim8linear.nb), these give the complete one-loop RGEs at order 1/Lambda^4.", "Text"],
 
-Cell["Conventions as in the dimension-8-linear notebooks: L_SM contains mu^2 |phi|^2 - lambda |phi|^4 - (YE lbar phi e + YD qbar phi d + YU qbar phi~ u + h.c.), D_mu = d_mu - i g A_mu, eps^{0123} = +1 with X~_{mu nu} = 1/2 eps_{mu nu rho sigma} X^{rho sigma}. All operators are defined in basis.fr: a.. are the coefficients of the dimension-6 Warsaw operators (a + Warsaw label, e.g. aeH = C_eH, aHl1 = C_Hl^(1), aHbox = C_Hbox) and of the physical dimension-8 operators, r.. those of the redundant dimension-8 operators, and cR.. those of the redundant operators of the dimension-6 Green's basis of arXiv:2003.12525; all coefficients include their powers of 1/Lambda. a..bar, r..bar and cR..bar are the coefficients of the conjugate operators, for the operators that enter as O + h.c.; the conjugates of the other coefficients are written with permuted flavour indices (e.g. aHl1[f2, f1] for the conjugate of aHl1[f1, f2]). YEbar etc. are the complex-conjugate Yukawa matrices, delta the flavour delta; f1, f2 are free flavour indices and p1, p2, .. are summed.", "Text"],
+Cell["Conventions as in the dimension-8-linear notebooks: L_SM contains mu^2 |phi|^2 - lambda |phi|^4 - (YE lbar phi e + YD qbar phi d + YU qbar phi~ u + h.c.), D_mu = d_mu - i g A_mu, eps^{0123} = +1 with X~_{mu nu} = 1/2 eps_{mu nu rho sigma} X^{rho sigma}. All operators are defined in basis.fr: a.. are the coefficients of the dimension-6 Warsaw operators (a + Warsaw label, e.g. aeH = C_eH, aHl1 = C_Hl^(1), aHbox = C_Hbox) and of the physical dimension-8 operators, and r.. those of the redundant dimension-8 operators and of the redundant operators of the dimension-6 Green's basis of arXiv:2003.12525; all coefficients include their powers of 1/Lambda. a..bar and r..bar are the coefficients of the conjugate operators, for the operators that enter as O + h.c.; the conjugates of the other coefficients are written with permuted flavour indices (e.g. aHl1[f2, f1] for the conjugate of aHl1[f1, f2]). YEbar etc. are the complex-conjugate Yukawa matrices, delta the flavour delta; f1, f2 are free flavour indices and p1, p2, .. are summed.", "Text"],
 
 Cell[BoxData[
  RowBox[{
@@ -283,11 +283,11 @@ CellTagsIndex->{}
 (*NotebookFileOutline
 Notebook[{
 Cell[558, 20, 772, 0, 70, "Text",ExpressionUUID->"7f7b6688-dcbb-44b7-b0f8-b3f220583a80"],
-Cell[1333, 22, 1072, 0, 70, "Text",ExpressionUUID->"aeceb824-5634-431d-bfa9-f4ac6da6707f"],
-Cell[2408, 24, 1241016, 225, 70, "Input",ExpressionUUID->"9ac3e3da-3044-44f3-a84f-d866ec953df9"],
+Cell[1333, 22, 1055, 0, 70, "Text",ExpressionUUID->"aeceb824-5634-431d-bfa9-f4ac6da6707f"],
+Cell[2391, 24, 1241016, 225, 70, "Input",ExpressionUUID->"9ac3e3da-3044-44f3-a84f-d866ec953df9"],
 Cell[CellGroupData[{
-Cell[1243449, 253, 408, 6, 70, "Input",ExpressionUUID->"abd8b483-08e6-4edd-a556-cf6152cf8769"],
-Cell[1243860, 261, 6015, 4, 70, "Output",ExpressionUUID->"0030f653-ba32-44f5-8f94-cb0a1be4a870"]
+Cell[1243432, 253, 408, 6, 70, "Input",ExpressionUUID->"abd8b483-08e6-4edd-a556-cf6152cf8769"],
+Cell[1243843, 261, 6015, 4, 70, "Output",ExpressionUUID->"0030f653-ba32-44f5-8f94-cb0a1be4a870"]
 }, Open  ]]
 }
 ]

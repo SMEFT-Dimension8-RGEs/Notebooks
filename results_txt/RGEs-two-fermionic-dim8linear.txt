@@ -8,7 +8,7 @@
    In Mathematica, Get["<path>/RGEs-two-fermionic-dim8linear.txt"] defines the same variables as evaluating the
    notebook: allrges, allrges4f, allrgesdim6, allrges4fdim6, allrgesdim4, allrges4fdim4.
 
-   Generated from the notebook on 2026-12-11; the definitions are identical to those of the notebook. *)
+   Generated from the notebook on 2026-12-19; the definitions are identical to those of the notebook. *)
 
 (* One-loop RGEs of the two-fermion operators, linear in the dimension-8 Wilson coefficients: 16 Pi^2 mu dC/dmu =
    (right-hand side), i.e. -32 Pi^2 times the coefficient of the 1/epsilon pole of the one-loop divergence. Three
@@ -20,8 +20,8 @@
 (* Conventions: L_SM contains mu^2 |phi|^2 - lambda |phi|^4 - (YE lbar phi e + YD qbar phi d + YU qbar phi~ u +
    h.c.), D_mu = d_mu - i g A_mu, eps^{0123} = +1 with X~_{mu nu} = 1/2 eps_{mu nu rho sigma} X^{rho sigma}
    (opposite to Murphy's eps_{0123} = +1: coefficients of operators with one dual field strength change sign in
-   Murphy's convention). All operators of dimensions six and eight, including the redundant ones (r.., cR..), are
-   defined in basis.fr; the coefficients cK.. and cMH of the divergent kinetic and mass terms are defined in
+   Murphy's convention). All operators of dimensions six and eight, including the redundant ones (r..), are defined
+   in basis.fr; the coefficients cK.. and cMH of the divergent kinetic and mass terms are defined in
    divergences-two-fermionic-dim8linear.nb. a..[f1, f2] (physical) and r..[f1, f2] (redundant) are the coefficients
    of the dimension-8 two-fermion operators, a..bar and r..bar those of the conjugate operators (for the operators
    that enter as O + h.c.; the conjugates of the other coefficients are written with permuted flavour indices),

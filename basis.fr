@@ -4,14 +4,14 @@
    Dimensions 5 and 7: the lepton-number-violating operators, physical: the Weinberg operator and the dimension-7 operators
                 of arXiv:2307.10380 (Table 12), with OLHW as in arXiv:2104.08248 (coefficients a..).
    Dimension 6: Warsaw basis (physical operators, coefficients a.. = a + Warsaw label) and the redundant operators of the
-                Green's basis of Gherardi, Marzocca and Venturini, arXiv:2003.12525 (coefficients cR..).
+                Green's basis of Gherardi, Marzocca and Venturini, arXiv:2003.12525 (coefficients r..).
    Dimension 8: bosonic and two-fermion operators, physical (a..) and redundant (r..), and the physical four-fermion
                 operators of classes 18-21 of C. Murphy, arXiv:2005.00059, without Q^(2)_e4B, Q^(2)_lq3H2, Q^(2)_lq3G,
                 Q^(4)_lq3G, Q^(1)_lq3W and Q^(1)_lq3B, which with general flavour coefficients are combinations of other
                 operators of their type (the relations are given at these operators); definitions that differ from the
                 tables of arXiv:2005.00059 are noted at the operators.
    Within each class the physical operators are followed by the redundant ones. Operators marked (* + h.c. *) enter the
-   Lagrangian as O + h.c.; the coefficient of the conjugate operator is a..bar (r..bar, cR..bar).  The lists at the end
+   Lagrangian as O + h.c.; the coefficient of the conjugate operator is a..bar (r..bar).  The lists at the end
    (Dim5Basis, Dim7Basis, WarsawBasis, Dim6Greensbasisr, the dimension-8 lists per class, ..basisp.. physical and
    ..basisr.. redundant, and Dim8Basis4f) give every operator, with HC[O] for the conjugate operator.
    Notation: fermion bilinears are written as Dot chains in the order of the fields, psibar. Gamma. psi; the charge-
@@ -48,8 +48,8 @@ OH := ExpandIndices[aH Phibar[i1] Phi[i1] Phibar[i2] Phi[i2] Phibar[i3] Phi[i3] 
 OHbox    := ExpandIndices[aHbox Phibar[i1] Phi[i1] del[del[Phibar[i2] Phi[i2],mu],mu] ]
 OHD    := ExpandIndices[aHD   DC[Phibar[i1],mu] Phi[i1] Phibar[i2] DC[Phi[i2],mu] ]
 (* Redundant *)
-OHDp := ExpandIndices[cRHDp (Phibar[i1] Phi[i1]) DC[Phibar[i2],mu] DC[Phi[i2],mu]]
-OHDpp := ExpandIndices[cRHDpp (Phibar[i1] Phi[i1]) I (Phibar[i2] DC[DC[Phi[i2],mu],mu] - DC[DC[Phibar[i2],mu],mu] Phi[i2])]
+OHDp := ExpandIndices[rHDp (Phibar[i1] Phi[i1]) DC[Phibar[i2],mu] DC[Phi[i2],mu]]
+OHDpp := ExpandIndices[rHDpp (Phibar[i1] Phi[i1]) I (Phibar[i2] DC[DC[Phi[i2],mu],mu] - DC[DC[Phibar[i2],mu],mu] Phi[i2])]
 
 (* X^2 H^2 *)
 (***************************************************************************************************)
@@ -90,20 +90,20 @@ OHu := ExpandIndices[aHu[f1,f2] I (Phibar[i1] DC[Phi[i1],mu] - DC[Phibar[i1],mu]
 OHd := ExpandIndices[aHd[f1,f2] I (Phibar[i1] DC[Phi[i1],mu] - DC[Phibar[i1],mu] Phi[i1]) DRbar[sp1,c1,f1]. Ga[mu,sp1,sp2]. DR[sp2,c1,f2] ]
 OHud := ExpandIndices[aHud[f1,f2] I Eps[i2,i1] ( Phi[i1] DC[Phi[i2],mu] ) URbar[sp1,c1,f1]. Ga[mu,sp1,sp2]. DR[sp2,c1,f2] ]  (* + h.c. *)
 (* Redundant *)
-OHl1p := ExpandIndices[cRHl1p[f1,f2] I Phibar[i1] Phi[i1] (LLbar[sp1,i2,f1]. Ga[mu,sp1,sp2]. DC[LL[sp2,i2,f2],mu] - DC[LLbar[sp1,i2,f1],mu]. Ga[mu,sp1,sp2]. LL[sp2,i2,f2])]
-OHl1pp := ExpandIndices[cRHl1pp[f1,f2] (Phibar[i1] DC[Phi[i1],mu] + DC[Phibar[i1],mu] Phi[i1]) LLbar[sp1,i2,f1]. Ga[mu,sp1,sp2]. LL[sp2,i2,f2]]
-OHl3p := ExpandIndices[cRHl3p[f1,f2] I Phibar[i1] 2 Ta[j1,i1,i2] Phi[i2] 2 Ta[j1,i3,i4] (LLbar[sp1,i3,f1]. Ga[mu,sp1,sp2]. DC[LL[sp2,i4,f2],mu] - DC[LLbar[sp1,i3,f1],mu]. Ga[mu,sp1,sp2]. LL[sp2,i4,f2])]
-OHl3pp := ExpandIndices[cRHl3pp[f1,f2] (Phibar[i1] 2 Ta[j1,i1,i2] DC[Phi[i2],mu] + DC[Phibar[i1],mu] 2 Ta[j1,i1,i2] Phi[i2]) 2 Ta[j1,i3,i4] LLbar[sp1,i3,f1]. Ga[mu,sp1,sp2]. LL[sp2,i4,f2]]
-OHep := ExpandIndices[cRHep[f1,f2] I Phibar[i1] Phi[i1] (ERbar[sp1,f1]. Ga[mu,sp1,sp2]. DC[ER[sp2,f2],mu] - DC[ERbar[sp1,f1],mu]. Ga[mu,sp1,sp2]. ER[sp2,f2])]
-OHepp := ExpandIndices[cRHepp[f1,f2] (Phibar[i1] DC[Phi[i1],mu] + DC[Phibar[i1],mu] Phi[i1]) ERbar[sp1,f1]. Ga[mu,sp1,sp2]. ER[sp2,f2]]
-OHq1p := ExpandIndices[cRHq1p[f1,f2] I Phibar[i1] Phi[i1] (QLbar[sp1,i2,c1,f1]. Ga[mu,sp1,sp2]. DC[QL[sp2,i2,c1,f2],mu] - DC[QLbar[sp1,i2,c1,f1],mu]. Ga[mu,sp1,sp2]. QL[sp2,i2,c1,f2])]
-OHq1pp := ExpandIndices[cRHq1pp[f1,f2] (Phibar[i1] DC[Phi[i1],mu] + DC[Phibar[i1],mu] Phi[i1]) QLbar[sp1,i2,c1,f1]. Ga[mu,sp1,sp2]. QL[sp2,i2,c1,f2]]
-OHq3p := ExpandIndices[cRHq3p[f1,f2] I Phibar[i1] 2 Ta[j1,i1,i2] Phi[i2] 2 Ta[j1,i3,i4] (QLbar[sp1,i3,c1,f1]. Ga[mu,sp1,sp2]. DC[QL[sp2,i4,c1,f2],mu] - DC[QLbar[sp1,i3,c1,f1],mu]. Ga[mu,sp1,sp2]. QL[sp2,i4,c1,f2])]
-OHq3pp := ExpandIndices[cRHq3pp[f1,f2] (Phibar[i1] 2 Ta[j1,i1,i2] DC[Phi[i2],mu] + DC[Phibar[i1],mu] 2 Ta[j1,i1,i2] Phi[i2]) 2 Ta[j1,i3,i4] QLbar[sp1,i3,c1,f1]. Ga[mu,sp1,sp2]. QL[sp2,i4,c1,f2]]
-OHup := ExpandIndices[cRHup[f1,f2] I Phibar[i1] Phi[i1] (URbar[sp1,c1,f1]. Ga[mu,sp1,sp2]. DC[UR[sp2,c1,f2],mu] - DC[URbar[sp1,c1,f1],mu]. Ga[mu,sp1,sp2]. UR[sp2,c1,f2])]
-OHupp := ExpandIndices[cRHupp[f1,f2] (Phibar[i1] DC[Phi[i1],mu] + DC[Phibar[i1],mu] Phi[i1]) URbar[sp1,c1,f1]. Ga[mu,sp1,sp2]. UR[sp2,c1,f2]]
-OHdp := ExpandIndices[cRHdp[f1,f2] I Phibar[i1] Phi[i1] (DRbar[sp1,c1,f1]. Ga[mu,sp1,sp2]. DC[DR[sp2,c1,f2],mu] - DC[DRbar[sp1,c1,f1],mu]. Ga[mu,sp1,sp2]. DR[sp2,c1,f2])]
-OHdpp := ExpandIndices[cRHdpp[f1,f2] (Phibar[i1] DC[Phi[i1],mu] + DC[Phibar[i1],mu] Phi[i1]) DRbar[sp1,c1,f1]. Ga[mu,sp1,sp2]. DR[sp2,c1,f2]]
+OHl1p := ExpandIndices[rHl1p[f1,f2] I Phibar[i1] Phi[i1] (LLbar[sp1,i2,f1]. Ga[mu,sp1,sp2]. DC[LL[sp2,i2,f2],mu] - DC[LLbar[sp1,i2,f1],mu]. Ga[mu,sp1,sp2]. LL[sp2,i2,f2])]
+OHl1pp := ExpandIndices[rHl1pp[f1,f2] (Phibar[i1] DC[Phi[i1],mu] + DC[Phibar[i1],mu] Phi[i1]) LLbar[sp1,i2,f1]. Ga[mu,sp1,sp2]. LL[sp2,i2,f2]]
+OHl3p := ExpandIndices[rHl3p[f1,f2] I Phibar[i1] 2 Ta[j1,i1,i2] Phi[i2] 2 Ta[j1,i3,i4] (LLbar[sp1,i3,f1]. Ga[mu,sp1,sp2]. DC[LL[sp2,i4,f2],mu] - DC[LLbar[sp1,i3,f1],mu]. Ga[mu,sp1,sp2]. LL[sp2,i4,f2])]
+OHl3pp := ExpandIndices[rHl3pp[f1,f2] (Phibar[i1] 2 Ta[j1,i1,i2] DC[Phi[i2],mu] + DC[Phibar[i1],mu] 2 Ta[j1,i1,i2] Phi[i2]) 2 Ta[j1,i3,i4] LLbar[sp1,i3,f1]. Ga[mu,sp1,sp2]. LL[sp2,i4,f2]]
+OHep := ExpandIndices[rHep[f1,f2] I Phibar[i1] Phi[i1] (ERbar[sp1,f1]. Ga[mu,sp1,sp2]. DC[ER[sp2,f2],mu] - DC[ERbar[sp1,f1],mu]. Ga[mu,sp1,sp2]. ER[sp2,f2])]
+OHepp := ExpandIndices[rHepp[f1,f2] (Phibar[i1] DC[Phi[i1],mu] + DC[Phibar[i1],mu] Phi[i1]) ERbar[sp1,f1]. Ga[mu,sp1,sp2]. ER[sp2,f2]]
+OHq1p := ExpandIndices[rHq1p[f1,f2] I Phibar[i1] Phi[i1] (QLbar[sp1,i2,c1,f1]. Ga[mu,sp1,sp2]. DC[QL[sp2,i2,c1,f2],mu] - DC[QLbar[sp1,i2,c1,f1],mu]. Ga[mu,sp1,sp2]. QL[sp2,i2,c1,f2])]
+OHq1pp := ExpandIndices[rHq1pp[f1,f2] (Phibar[i1] DC[Phi[i1],mu] + DC[Phibar[i1],mu] Phi[i1]) QLbar[sp1,i2,c1,f1]. Ga[mu,sp1,sp2]. QL[sp2,i2,c1,f2]]
+OHq3p := ExpandIndices[rHq3p[f1,f2] I Phibar[i1] 2 Ta[j1,i1,i2] Phi[i2] 2 Ta[j1,i3,i4] (QLbar[sp1,i3,c1,f1]. Ga[mu,sp1,sp2]. DC[QL[sp2,i4,c1,f2],mu] - DC[QLbar[sp1,i3,c1,f1],mu]. Ga[mu,sp1,sp2]. QL[sp2,i4,c1,f2])]
+OHq3pp := ExpandIndices[rHq3pp[f1,f2] (Phibar[i1] 2 Ta[j1,i1,i2] DC[Phi[i2],mu] + DC[Phibar[i1],mu] 2 Ta[j1,i1,i2] Phi[i2]) 2 Ta[j1,i3,i4] QLbar[sp1,i3,c1,f1]. Ga[mu,sp1,sp2]. QL[sp2,i4,c1,f2]]
+OHup := ExpandIndices[rHup[f1,f2] I Phibar[i1] Phi[i1] (URbar[sp1,c1,f1]. Ga[mu,sp1,sp2]. DC[UR[sp2,c1,f2],mu] - DC[URbar[sp1,c1,f1],mu]. Ga[mu,sp1,sp2]. UR[sp2,c1,f2])]
+OHupp := ExpandIndices[rHupp[f1,f2] (Phibar[i1] DC[Phi[i1],mu] + DC[Phibar[i1],mu] Phi[i1]) URbar[sp1,c1,f1]. Ga[mu,sp1,sp2]. UR[sp2,c1,f2]]
+OHdp := ExpandIndices[rHdp[f1,f2] I Phibar[i1] Phi[i1] (DRbar[sp1,c1,f1]. Ga[mu,sp1,sp2]. DC[DR[sp2,c1,f2],mu] - DC[DRbar[sp1,c1,f1],mu]. Ga[mu,sp1,sp2]. DR[sp2,c1,f2])]
+OHdpp := ExpandIndices[rHdpp[f1,f2] (Phibar[i1] DC[Phi[i1],mu] + DC[Phibar[i1],mu] Phi[i1]) DRbar[sp1,c1,f1]. Ga[mu,sp1,sp2]. DR[sp2,c1,f2]]
 
 (* Psi^4 *)
 (***************************************************************************************************)
@@ -140,79 +140,79 @@ Oduu := ExpandIndices[aduu[f1,f2,f3,f4] Eps[c1,c2,c3] anti[CC[DR]][sp1,c1,f1]. U
 (* X^2 D^2 *)
 (***************************************************************************************************)
 (* Redundant *)
-O2B := ExpandIndices[(-2^(-1)) cR2B DC[FS[B,mu,nu],mu] DC[FS[B,rho,nu],rho]]
-O2W := ExpandIndices[(-2^(-1)) cR2W DC[FS[Wi,mu,nu,j1],mu] DC[FS[Wi,rho,nu,j1],rho]]
-O2G := ExpandIndices[(-2^(-1)) cR2G DC[FS[G,mu,nu,a1],mu] DC[FS[G,rho,nu,a1],rho]]
+O2B := ExpandIndices[(-2^(-1)) r2B DC[FS[B,mu,nu],mu] DC[FS[B,rho,nu],rho]]
+O2W := ExpandIndices[(-2^(-1)) r2W DC[FS[Wi,mu,nu,j1],mu] DC[FS[Wi,rho,nu,j1],rho]]
+O2G := ExpandIndices[(-2^(-1)) r2G DC[FS[G,mu,nu,a1],mu] DC[FS[G,rho,nu,a1],rho]]
 
 (* X H^2 D^2 *)
 (***************************************************************************************************)
 (* Redundant *)
-OBDH := ExpandIndices[cRBDH DC[FS[B,mu,nu],nu] (I Phibar[i1] DC[Phi[i1],mu] - I DC[Phibar[i1],mu] Phi[i1])]
-OWDH := ExpandIndices[cRWDH DC[FS[Wi,mu,nu,j1],nu] (I Phibar[i1] 2 Ta[j1,i1,i2] DC[Phi[i2],mu] - I DC[Phibar[i1],mu] 2 Ta[j1,i1,i2] Phi[i2])]
+OBDH := ExpandIndices[rBDH DC[FS[B,mu,nu],nu] (I Phibar[i1] DC[Phi[i1],mu] - I DC[Phibar[i1],mu] Phi[i1])]
+OWDH := ExpandIndices[rWDH DC[FS[Wi,mu,nu,j1],nu] (I Phibar[i1] 2 Ta[j1,i1,i2] DC[Phi[i2],mu] - I DC[Phibar[i1],mu] 2 Ta[j1,i1,i2] Phi[i2])]
 
 (* H^2 D^4 *)
 (***************************************************************************************************)
 (* Redundant *)
-ODH := ExpandIndices[cRDH DC[DC[Phibar[i1],mu],mu] DC[DC[Phi[i1],nu],nu]]
+ODH := ExpandIndices[rDH DC[DC[Phibar[i1],mu],mu] DC[DC[Phi[i1],nu],nu]]
 
 (* Psi^2 D^3 *)
 (***************************************************************************************************)
 (* Redundant *)
-OlD := ExpandIndices[(I/2) cRlD[f1,f2] (LLbar[sp1,i1,f1]. Ga[nu,sp1,sp2]. DC[DC[DC[LL[sp2,i1,f2],nu],mu],mu] + LLbar[sp1,i1,f1]. Ga[nu,sp1,sp2]. DC[DC[DC[LL[sp2,i1,f2],mu],mu],nu])]
-OeD := ExpandIndices[(I/2) cReD[f1,f2] (ERbar[sp1,f1]. Ga[nu,sp1,sp2]. DC[DC[DC[ER[sp2,f2],nu],mu],mu] + ERbar[sp1,f1]. Ga[nu,sp1,sp2]. DC[DC[DC[ER[sp2,f2],mu],mu],nu])]
-OqD := ExpandIndices[(I/2) cRqD[f1,f2] (QLbar[sp1,i1,c1,f1]. Ga[nu,sp1,sp2]. DC[DC[DC[QL[sp2,i1,c1,f2],nu],mu],mu] + QLbar[sp1,i1,c1,f1]. Ga[nu,sp1,sp2]. DC[DC[DC[QL[sp2,i1,c1,f2],mu],mu],nu])]
-OuD := ExpandIndices[(I/2) cRuD[f1,f2] (URbar[sp1,c1,f1]. Ga[nu,sp1,sp2]. DC[DC[DC[UR[sp2,c1,f2],nu],mu],mu] + URbar[sp1,c1,f1]. Ga[nu,sp1,sp2]. DC[DC[DC[UR[sp2,c1,f2],mu],mu],nu])]
-OdD := ExpandIndices[(I/2) cRdD[f1,f2] (DRbar[sp1,c1,f1]. Ga[nu,sp1,sp2]. DC[DC[DC[DR[sp2,c1,f2],nu],mu],mu] + DRbar[sp1,c1,f1]. Ga[nu,sp1,sp2]. DC[DC[DC[DR[sp2,c1,f2],mu],mu],nu])]
+OlD := ExpandIndices[(I/2) rlD[f1,f2] (LLbar[sp1,i1,f1]. Ga[nu,sp1,sp2]. DC[DC[DC[LL[sp2,i1,f2],nu],mu],mu] + LLbar[sp1,i1,f1]. Ga[nu,sp1,sp2]. DC[DC[DC[LL[sp2,i1,f2],mu],mu],nu])]
+OeD := ExpandIndices[(I/2) reD[f1,f2] (ERbar[sp1,f1]. Ga[nu,sp1,sp2]. DC[DC[DC[ER[sp2,f2],nu],mu],mu] + ERbar[sp1,f1]. Ga[nu,sp1,sp2]. DC[DC[DC[ER[sp2,f2],mu],mu],nu])]
+OqD := ExpandIndices[(I/2) rqD[f1,f2] (QLbar[sp1,i1,c1,f1]. Ga[nu,sp1,sp2]. DC[DC[DC[QL[sp2,i1,c1,f2],nu],mu],mu] + QLbar[sp1,i1,c1,f1]. Ga[nu,sp1,sp2]. DC[DC[DC[QL[sp2,i1,c1,f2],mu],mu],nu])]
+OuD := ExpandIndices[(I/2) ruD[f1,f2] (URbar[sp1,c1,f1]. Ga[nu,sp1,sp2]. DC[DC[DC[UR[sp2,c1,f2],nu],mu],mu] + URbar[sp1,c1,f1]. Ga[nu,sp1,sp2]. DC[DC[DC[UR[sp2,c1,f2],mu],mu],nu])]
+OdD := ExpandIndices[(I/2) rdD[f1,f2] (DRbar[sp1,c1,f1]. Ga[nu,sp1,sp2]. DC[DC[DC[DR[sp2,c1,f2],nu],mu],mu] + DRbar[sp1,c1,f1]. Ga[nu,sp1,sp2]. DC[DC[DC[DR[sp2,c1,f2],mu],mu],nu])]
 
 (* Psi^2 X D *)
 (***************************************************************************************************)
 (* Redundant *)
-OWl := ExpandIndices[cRWl[f1,f2] 2 Ta[j1,i2,i3] DC[FS[Wi,mu,nu,j1],nu] LLbar[sp1,i2,f1]. Ga[mu,sp1,sp2]. LL[sp2,i3,f2]]
-OWlp := (1/2) I ExpandIndices[cRWlp[f1,f2] (2 Ta[j1,i2,i3] LLbar[sp1,i2,f1]. Ga[mu,sp1,sp2]. DC[LL[sp2,i3,f2],nu] - 2 Ta[j1,i2,i3] DC[LLbar[sp1,i2,f1],nu]. Ga[mu,sp1,sp2]. LL[sp2,i3,f2]) FS[Wi,mu,nu,j1]]
-OWTlp := (1/2) I ExpandIndices[cRWTlp[f1,f2] (2 Ta[j1,i2,i3] LLbar[sp1,i2,f1]. Ga[mu,sp1,sp2]. DC[LL[sp2,i3,f2],nu] - 2 Ta[j1,i2,i3] DC[LLbar[sp1,i2,f1],nu]. Ga[mu,sp1,sp2]. LL[sp2,i3,f2]) Dual[FS][Wi,mu,nu,j1]]
-OBl := ExpandIndices[cRBl[f1,f2] DC[FS[B,mu,nu],nu] LLbar[sp1,i3,f1]. Ga[mu,sp1,sp2]. LL[sp2,i3,f2]]
-OBlp := (1/2) I ExpandIndices[cRBlp[f1,f2] (LLbar[sp1,i3,f1]. Ga[mu,sp1,sp2]. DC[LL[sp2,i3,f2],nu] - DC[LLbar[sp1,i3,f1],nu]. Ga[mu,sp1,sp2]. LL[sp2,i3,f2]) FS[B,mu,nu]]
-OBTlp := (1/2) I ExpandIndices[cRBTlp[f1,f2] (LLbar[sp1,i3,f1]. Ga[mu,sp1,sp2]. DC[LL[sp2,i3,f2],nu] - DC[LLbar[sp1,i3,f1],nu]. Ga[mu,sp1,sp2]. LL[sp2,i3,f2]) Dual[FS][B,mu,nu]]
-OBe := ExpandIndices[cRBe[f1,f2] DC[FS[B,mu,nu],nu] ERbar[sp1,f1]. Ga[mu,sp1,sp2]. ER[sp2,f2]]
-OBep := (1/2) I ExpandIndices[cRBep[f1,f2] (ERbar[sp1,f1]. Ga[mu,sp1,sp2]. DC[ER[sp2,f2],nu] - DC[ERbar[sp1,f1],nu]. Ga[mu,sp1,sp2]. ER[sp2,f2]) FS[B,mu,nu]]
-OBTep := (1/2) I ExpandIndices[cRBTep[f1,f2] (ERbar[sp1,f1]. Ga[mu,sp1,sp2]. DC[ER[sp2,f2],nu] - DC[ERbar[sp1,f1],nu]. Ga[mu,sp1,sp2]. ER[sp2,f2]) Dual[FS][B,mu,nu]]
-OGq := ExpandIndices[cRGq[f1,f2] T[c1,c2,c3] DC[FS[G,mu,nu,c1],nu] QLbar[sp1,i2,c2,f1]. Ga[mu,sp1,sp2]. QL[sp2,i2,c3,f2]]
-OGqp := (1/2) I ExpandIndices[cRGqp[f1,f2] (T[c1,c2,c3] QLbar[sp1,i2,c2,f1]. Ga[mu,sp1,sp2]. DC[QL[sp2,i2,c3,f2],nu] - T[c1,c2,c3] DC[QLbar[sp1,i2,c2,f1],nu]. Ga[mu,sp1,sp2]. QL[sp2,i2,c3,f2]) FS[G,mu,nu,c1]]
-OGTqp := (1/2) I ExpandIndices[cRGTqp[f1,f2] (T[c1,c2,c3] QLbar[sp1,i2,c2,f1]. Ga[mu,sp1,sp2]. DC[QL[sp2,i2,c3,f2],nu] - T[c1,c2,c3] DC[QLbar[sp1,i2,c2,f1],nu]. Ga[mu,sp1,sp2]. QL[sp2,i2,c3,f2]) Dual[FS][G,mu,nu,c1]]
-OWq := ExpandIndices[cRWq[f1,f2] 2 Ta[j1,i2,i3] DC[FS[Wi,mu,nu,j1],nu] QLbar[sp1,i2,c1,f1]. Ga[mu,sp1,sp2]. QL[sp2,i3,c1,f2]]
-OWqp := (1/2) I ExpandIndices[cRWqp[f1,f2] (2 Ta[j1,i2,i3] QLbar[sp1,i2,c2,f1]. Ga[mu,sp1,sp2]. DC[QL[sp2,i3,c2,f2],nu] - 2 Ta[j1,i2,i3] DC[QLbar[sp1,i2,c2,f1],nu]. Ga[mu,sp1,sp2]. QL[sp2,i3,c2,f2]) FS[Wi,mu,nu,j1]]
-OWTqp := (1/2) I ExpandIndices[cRWTqp[f1,f2] (2 Ta[j1,i2,i3] QLbar[sp1,i2,c2,f1]. Ga[mu,sp1,sp2]. DC[QL[sp2,i3,c2,f2],nu] - 2 Ta[j1,i2,i3] DC[QLbar[sp1,i2,c2,f1],nu]. Ga[mu,sp1,sp2]. QL[sp2,i3,c2,f2]) Dual[FS][Wi,mu,nu,j1]]
-OBq := ExpandIndices[cRBq[f1,f2] DC[FS[B,mu,nu],nu] QLbar[sp1,i3,c1,f1]. Ga[mu,sp1,sp2]. QL[sp2,i3,c1,f2]]
-OBqp := (1/2) I ExpandIndices[cRBqp[f1,f2] (QLbar[sp1,i3,c2,f1]. Ga[mu,sp1,sp2]. DC[QL[sp2,i3,c2,f2],nu] - DC[QLbar[sp1,i3,c2,f1],nu]. Ga[mu,sp1,sp2]. QL[sp2,i3,c2,f2]) FS[B,mu,nu]]
-OBTqp := (1/2) I ExpandIndices[cRBTqp[f1,f2] (QLbar[sp1,i3,c2,f1]. Ga[mu,sp1,sp2]. DC[QL[sp2,i3,c2,f2],nu] - DC[QLbar[sp1,i3,c2,f1],nu]. Ga[mu,sp1,sp2]. QL[sp2,i3,c2,f2]) Dual[FS][B,mu,nu]]
-OGu := ExpandIndices[cRGu[f1,f2] T[c1,c2,c3] DC[FS[G,mu,nu,c1],nu] URbar[sp1,c2,f1]. Ga[mu,sp1,sp2]. UR[sp2,c3,f2]]
-OGup := (1/2) I ExpandIndices[cRGup[f1,f2] (T[c1,c2,c3] URbar[sp1,c2,f1]. Ga[mu,sp1,sp2]. DC[UR[sp2,c3,f2],nu] - T[c1,c2,c3] DC[URbar[sp1,c2,f1],nu]. Ga[mu,sp1,sp2]. UR[sp2,c3,f2]) FS[G,mu,nu,c1]]
-OGTup := (1/2) I ExpandIndices[cRGTup[f1,f2] (T[c1,c2,c3] URbar[sp1,c2,f1]. Ga[mu,sp1,sp2]. DC[UR[sp2,c3,f2],nu] - T[c1,c2,c3] DC[URbar[sp1,c2,f1],nu]. Ga[mu,sp1,sp2]. UR[sp2,c3,f2]) Dual[FS][G,mu,nu,c1]]
-OBu := ExpandIndices[cRBu[f1,f2] DC[FS[B,mu,nu],nu] URbar[sp1,c1,f1]. Ga[mu,sp1,sp2]. UR[sp2,c1,f2]]
-OBup := (1/2) I ExpandIndices[cRBup[f1,f2] (URbar[sp1,c1,f1]. Ga[mu,sp1,sp2]. DC[UR[sp2,c1,f2],nu] - DC[URbar[sp1,c1,f1],nu]. Ga[mu,sp1,sp2]. UR[sp2,c1,f2]) FS[B,mu,nu]]
-OBTup := (1/2) I ExpandIndices[cRBTup[f1,f2] (URbar[sp1,c2,f1]. Ga[mu,sp1,sp2]. DC[UR[sp2,c2,f2],nu] - DC[URbar[sp1,c2,f1],nu]. Ga[mu,sp1,sp2]. UR[sp2,c2,f2]) Dual[FS][B,mu,nu]]
-OGd := ExpandIndices[cRGd[f1,f2] T[c1,c2,c3] DC[FS[G,mu,nu,c1],nu] DRbar[sp1,c2,f1]. Ga[mu,sp1,sp2]. DR[sp2,c3,f2]]
-OGdp := (1/2) I ExpandIndices[cRGdp[f1,f2] (T[c1,c2,c3] DRbar[sp1,c2,f1]. Ga[mu,sp1,sp2]. DC[DR[sp2,c3,f2],nu] - T[c1,c2,c3] DC[DRbar[sp1,c2,f1],nu]. Ga[mu,sp1,sp2]. DR[sp2,c3,f2]) FS[G,mu,nu,c1]]
-OGTdp := (1/2) I ExpandIndices[cRGTdp[f1,f2] (T[c1,c2,c3] DRbar[sp1,c2,f1]. Ga[mu,sp1,sp2]. DC[DR[sp2,c3,f2],nu] - T[c1,c2,c3] DC[DRbar[sp1,c2,f1],nu]. Ga[mu,sp1,sp2]. DR[sp2,c3,f2]) Dual[FS][G,mu,nu,c1]]
-OBd := ExpandIndices[cRBd[f1,f2] DC[FS[B,mu,nu],nu] DRbar[sp1,c1,f1]. Ga[mu,sp1,sp2]. DR[sp2,c1,f2]]
-OBdp := (1/2) I ExpandIndices[cRBdp[f1,f2] (DRbar[sp1,c1,f1]. Ga[mu,sp1,sp2]. DC[DR[sp2,c1,f2],nu] - DC[DRbar[sp1,c1,f1],nu]. Ga[mu,sp1,sp2]. DR[sp2,c1,f2]) FS[B,mu,nu]]
-OBTdp := (1/2) I ExpandIndices[cRBTdp[f1,f2] (DRbar[sp1,c2,f1]. Ga[mu,sp1,sp2]. DC[DR[sp2,c2,f2],nu] - DC[DRbar[sp1,c2,f1],nu]. Ga[mu,sp1,sp2]. DR[sp2,c2,f2]) Dual[FS][B,mu,nu]]
+OWl := ExpandIndices[rWl[f1,f2] 2 Ta[j1,i2,i3] DC[FS[Wi,mu,nu,j1],nu] LLbar[sp1,i2,f1]. Ga[mu,sp1,sp2]. LL[sp2,i3,f2]]
+OWlp := (1/2) I ExpandIndices[rWlp[f1,f2] (2 Ta[j1,i2,i3] LLbar[sp1,i2,f1]. Ga[mu,sp1,sp2]. DC[LL[sp2,i3,f2],nu] - 2 Ta[j1,i2,i3] DC[LLbar[sp1,i2,f1],nu]. Ga[mu,sp1,sp2]. LL[sp2,i3,f2]) FS[Wi,mu,nu,j1]]
+OWTlp := (1/2) I ExpandIndices[rWTlp[f1,f2] (2 Ta[j1,i2,i3] LLbar[sp1,i2,f1]. Ga[mu,sp1,sp2]. DC[LL[sp2,i3,f2],nu] - 2 Ta[j1,i2,i3] DC[LLbar[sp1,i2,f1],nu]. Ga[mu,sp1,sp2]. LL[sp2,i3,f2]) Dual[FS][Wi,mu,nu,j1]]
+OBl := ExpandIndices[rBl[f1,f2] DC[FS[B,mu,nu],nu] LLbar[sp1,i3,f1]. Ga[mu,sp1,sp2]. LL[sp2,i3,f2]]
+OBlp := (1/2) I ExpandIndices[rBlp[f1,f2] (LLbar[sp1,i3,f1]. Ga[mu,sp1,sp2]. DC[LL[sp2,i3,f2],nu] - DC[LLbar[sp1,i3,f1],nu]. Ga[mu,sp1,sp2]. LL[sp2,i3,f2]) FS[B,mu,nu]]
+OBTlp := (1/2) I ExpandIndices[rBTlp[f1,f2] (LLbar[sp1,i3,f1]. Ga[mu,sp1,sp2]. DC[LL[sp2,i3,f2],nu] - DC[LLbar[sp1,i3,f1],nu]. Ga[mu,sp1,sp2]. LL[sp2,i3,f2]) Dual[FS][B,mu,nu]]
+OBe := ExpandIndices[rBe[f1,f2] DC[FS[B,mu,nu],nu] ERbar[sp1,f1]. Ga[mu,sp1,sp2]. ER[sp2,f2]]
+OBep := (1/2) I ExpandIndices[rBep[f1,f2] (ERbar[sp1,f1]. Ga[mu,sp1,sp2]. DC[ER[sp2,f2],nu] - DC[ERbar[sp1,f1],nu]. Ga[mu,sp1,sp2]. ER[sp2,f2]) FS[B,mu,nu]]
+OBTep := (1/2) I ExpandIndices[rBTep[f1,f2] (ERbar[sp1,f1]. Ga[mu,sp1,sp2]. DC[ER[sp2,f2],nu] - DC[ERbar[sp1,f1],nu]. Ga[mu,sp1,sp2]. ER[sp2,f2]) Dual[FS][B,mu,nu]]
+OGq := ExpandIndices[rGq[f1,f2] T[c1,c2,c3] DC[FS[G,mu,nu,c1],nu] QLbar[sp1,i2,c2,f1]. Ga[mu,sp1,sp2]. QL[sp2,i2,c3,f2]]
+OGqp := (1/2) I ExpandIndices[rGqp[f1,f2] (T[c1,c2,c3] QLbar[sp1,i2,c2,f1]. Ga[mu,sp1,sp2]. DC[QL[sp2,i2,c3,f2],nu] - T[c1,c2,c3] DC[QLbar[sp1,i2,c2,f1],nu]. Ga[mu,sp1,sp2]. QL[sp2,i2,c3,f2]) FS[G,mu,nu,c1]]
+OGTqp := (1/2) I ExpandIndices[rGTqp[f1,f2] (T[c1,c2,c3] QLbar[sp1,i2,c2,f1]. Ga[mu,sp1,sp2]. DC[QL[sp2,i2,c3,f2],nu] - T[c1,c2,c3] DC[QLbar[sp1,i2,c2,f1],nu]. Ga[mu,sp1,sp2]. QL[sp2,i2,c3,f2]) Dual[FS][G,mu,nu,c1]]
+OWq := ExpandIndices[rWq[f1,f2] 2 Ta[j1,i2,i3] DC[FS[Wi,mu,nu,j1],nu] QLbar[sp1,i2,c1,f1]. Ga[mu,sp1,sp2]. QL[sp2,i3,c1,f2]]
+OWqp := (1/2) I ExpandIndices[rWqp[f1,f2] (2 Ta[j1,i2,i3] QLbar[sp1,i2,c2,f1]. Ga[mu,sp1,sp2]. DC[QL[sp2,i3,c2,f2],nu] - 2 Ta[j1,i2,i3] DC[QLbar[sp1,i2,c2,f1],nu]. Ga[mu,sp1,sp2]. QL[sp2,i3,c2,f2]) FS[Wi,mu,nu,j1]]
+OWTqp := (1/2) I ExpandIndices[rWTqp[f1,f2] (2 Ta[j1,i2,i3] QLbar[sp1,i2,c2,f1]. Ga[mu,sp1,sp2]. DC[QL[sp2,i3,c2,f2],nu] - 2 Ta[j1,i2,i3] DC[QLbar[sp1,i2,c2,f1],nu]. Ga[mu,sp1,sp2]. QL[sp2,i3,c2,f2]) Dual[FS][Wi,mu,nu,j1]]
+OBq := ExpandIndices[rBq[f1,f2] DC[FS[B,mu,nu],nu] QLbar[sp1,i3,c1,f1]. Ga[mu,sp1,sp2]. QL[sp2,i3,c1,f2]]
+OBqp := (1/2) I ExpandIndices[rBqp[f1,f2] (QLbar[sp1,i3,c2,f1]. Ga[mu,sp1,sp2]. DC[QL[sp2,i3,c2,f2],nu] - DC[QLbar[sp1,i3,c2,f1],nu]. Ga[mu,sp1,sp2]. QL[sp2,i3,c2,f2]) FS[B,mu,nu]]
+OBTqp := (1/2) I ExpandIndices[rBTqp[f1,f2] (QLbar[sp1,i3,c2,f1]. Ga[mu,sp1,sp2]. DC[QL[sp2,i3,c2,f2],nu] - DC[QLbar[sp1,i3,c2,f1],nu]. Ga[mu,sp1,sp2]. QL[sp2,i3,c2,f2]) Dual[FS][B,mu,nu]]
+OGu := ExpandIndices[rGu[f1,f2] T[c1,c2,c3] DC[FS[G,mu,nu,c1],nu] URbar[sp1,c2,f1]. Ga[mu,sp1,sp2]. UR[sp2,c3,f2]]
+OGup := (1/2) I ExpandIndices[rGup[f1,f2] (T[c1,c2,c3] URbar[sp1,c2,f1]. Ga[mu,sp1,sp2]. DC[UR[sp2,c3,f2],nu] - T[c1,c2,c3] DC[URbar[sp1,c2,f1],nu]. Ga[mu,sp1,sp2]. UR[sp2,c3,f2]) FS[G,mu,nu,c1]]
+OGTup := (1/2) I ExpandIndices[rGTup[f1,f2] (T[c1,c2,c3] URbar[sp1,c2,f1]. Ga[mu,sp1,sp2]. DC[UR[sp2,c3,f2],nu] - T[c1,c2,c3] DC[URbar[sp1,c2,f1],nu]. Ga[mu,sp1,sp2]. UR[sp2,c3,f2]) Dual[FS][G,mu,nu,c1]]
+OBu := ExpandIndices[rBu[f1,f2] DC[FS[B,mu,nu],nu] URbar[sp1,c1,f1]. Ga[mu,sp1,sp2]. UR[sp2,c1,f2]]
+OBup := (1/2) I ExpandIndices[rBup[f1,f2] (URbar[sp1,c1,f1]. Ga[mu,sp1,sp2]. DC[UR[sp2,c1,f2],nu] - DC[URbar[sp1,c1,f1],nu]. Ga[mu,sp1,sp2]. UR[sp2,c1,f2]) FS[B,mu,nu]]
+OBTup := (1/2) I ExpandIndices[rBTup[f1,f2] (URbar[sp1,c2,f1]. Ga[mu,sp1,sp2]. DC[UR[sp2,c2,f2],nu] - DC[URbar[sp1,c2,f1],nu]. Ga[mu,sp1,sp2]. UR[sp2,c2,f2]) Dual[FS][B,mu,nu]]
+OGd := ExpandIndices[rGd[f1,f2] T[c1,c2,c3] DC[FS[G,mu,nu,c1],nu] DRbar[sp1,c2,f1]. Ga[mu,sp1,sp2]. DR[sp2,c3,f2]]
+OGdp := (1/2) I ExpandIndices[rGdp[f1,f2] (T[c1,c2,c3] DRbar[sp1,c2,f1]. Ga[mu,sp1,sp2]. DC[DR[sp2,c3,f2],nu] - T[c1,c2,c3] DC[DRbar[sp1,c2,f1],nu]. Ga[mu,sp1,sp2]. DR[sp2,c3,f2]) FS[G,mu,nu,c1]]
+OGTdp := (1/2) I ExpandIndices[rGTdp[f1,f2] (T[c1,c2,c3] DRbar[sp1,c2,f1]. Ga[mu,sp1,sp2]. DC[DR[sp2,c3,f2],nu] - T[c1,c2,c3] DC[DRbar[sp1,c2,f1],nu]. Ga[mu,sp1,sp2]. DR[sp2,c3,f2]) Dual[FS][G,mu,nu,c1]]
+OBd := ExpandIndices[rBd[f1,f2] DC[FS[B,mu,nu],nu] DRbar[sp1,c1,f1]. Ga[mu,sp1,sp2]. DR[sp2,c1,f2]]
+OBdp := (1/2) I ExpandIndices[rBdp[f1,f2] (DRbar[sp1,c1,f1]. Ga[mu,sp1,sp2]. DC[DR[sp2,c1,f2],nu] - DC[DRbar[sp1,c1,f1],nu]. Ga[mu,sp1,sp2]. DR[sp2,c1,f2]) FS[B,mu,nu]]
+OBTdp := (1/2) I ExpandIndices[rBTdp[f1,f2] (DRbar[sp1,c2,f1]. Ga[mu,sp1,sp2]. DC[DR[sp2,c2,f2],nu] - DC[DRbar[sp1,c2,f1],nu]. Ga[mu,sp1,sp2]. DR[sp2,c2,f2]) Dual[FS][B,mu,nu]]
 
 (* Psi^2 H D^2 *)
 (***************************************************************************************************)
 (* Redundant *)
-OeHD1 := ExpandIndices[cReHD1[f1,f2] DC[DC[Phi[i2],mu],mu] LLbar[sp1,i2,f1]. ER[sp1,f2]]  (* + h.c. *)
-OeHD2 := ExpandIndices[cReHD2[f1,f2] I DC[Phi[i2],nu] LLbar[sp1,i2,f1]. sigma[mu,nu,sp1,sp2]. DC[ER[sp2,f2],mu]]  (* + h.c. *)
-OeHD3 := ExpandIndices[cReHD3[f1,f2] Phi[i2] LLbar[sp1,i2,f1]. DC[DC[ER[sp1,f2],mu],mu]]  (* + h.c. *)
-OeHD4 := ExpandIndices[cReHD4[f1,f2] DC[Phi[i2],mu] LLbar[sp1,i2,f1]. DC[ER[sp1,f2],mu]]  (* + h.c. *)
-OuHD1 := ExpandIndices[cRuHD1[f1,f2] Eps[i2,i3] DC[DC[Phibar[i3],mu],mu] QLbar[sp1,i2,c1,f1]. UR[sp1,c1,f2]]  (* + h.c. *)
-OuHD2 := ExpandIndices[cRuHD2[f1,f2] I Eps[i2,i3] DC[Phibar[i3],nu] QLbar[sp1,i2,c1,f1]. sigma[mu,nu,sp1,sp2]. DC[UR[sp2,c1,f2],mu]]  (* + h.c. *)
-OuHD3 := ExpandIndices[cRuHD3[f1,f2] Eps[i2,i3] Phibar[i3] QLbar[sp1,i2,c1,f1]. DC[DC[UR[sp1,c1,f2],mu],mu]]  (* + h.c. *)
-OuHD4 := ExpandIndices[cRuHD4[f1,f2] Eps[i2,i3] DC[Phibar[i3],mu] QLbar[sp1,i2,c1,f1]. DC[UR[sp1,c1,f2],mu]]  (* + h.c. *)
-OdHD1 := ExpandIndices[cRdHD1[f1,f2] DC[DC[Phi[i2],mu],mu] QLbar[sp1,i2,c1,f1]. DR[sp1,c1,f2]]  (* + h.c. *)
-OdHD2 := ExpandIndices[cRdHD2[f1,f2] I DC[Phi[i2],nu] QLbar[sp1,i2,c1,f1]. sigma[mu,nu,sp1,sp2]. DC[DR[sp2,c1,f2],mu]]  (* + h.c. *)
-OdHD3 := ExpandIndices[cRdHD3[f1,f2] Phi[i2] QLbar[sp1,i2,c1,f1]. DC[DC[DR[sp1,c1,f2],mu],mu]]  (* + h.c. *)
-OdHD4 := ExpandIndices[cRdHD4[f1,f2] DC[Phi[i2],mu] QLbar[sp1,i2,c1,f1]. DC[DR[sp1,c1,f2],mu]]  (* + h.c. *)
+OeHD1 := ExpandIndices[reHD1[f1,f2] DC[DC[Phi[i2],mu],mu] LLbar[sp1,i2,f1]. ER[sp1,f2]]  (* + h.c. *)
+OeHD2 := ExpandIndices[reHD2[f1,f2] I DC[Phi[i2],nu] LLbar[sp1,i2,f1]. sigma[mu,nu,sp1,sp2]. DC[ER[sp2,f2],mu]]  (* + h.c. *)
+OeHD3 := ExpandIndices[reHD3[f1,f2] Phi[i2] LLbar[sp1,i2,f1]. DC[DC[ER[sp1,f2],mu],mu]]  (* + h.c. *)
+OeHD4 := ExpandIndices[reHD4[f1,f2] DC[Phi[i2],mu] LLbar[sp1,i2,f1]. DC[ER[sp1,f2],mu]]  (* + h.c. *)
+OuHD1 := ExpandIndices[ruHD1[f1,f2] Eps[i2,i3] DC[DC[Phibar[i3],mu],mu] QLbar[sp1,i2,c1,f1]. UR[sp1,c1,f2]]  (* + h.c. *)
+OuHD2 := ExpandIndices[ruHD2[f1,f2] I Eps[i2,i3] DC[Phibar[i3],nu] QLbar[sp1,i2,c1,f1]. sigma[mu,nu,sp1,sp2]. DC[UR[sp2,c1,f2],mu]]  (* + h.c. *)
+OuHD3 := ExpandIndices[ruHD3[f1,f2] Eps[i2,i3] Phibar[i3] QLbar[sp1,i2,c1,f1]. DC[DC[UR[sp1,c1,f2],mu],mu]]  (* + h.c. *)
+OuHD4 := ExpandIndices[ruHD4[f1,f2] Eps[i2,i3] DC[Phibar[i3],mu] QLbar[sp1,i2,c1,f1]. DC[UR[sp1,c1,f2],mu]]  (* + h.c. *)
+OdHD1 := ExpandIndices[rdHD1[f1,f2] DC[DC[Phi[i2],mu],mu] QLbar[sp1,i2,c1,f1]. DR[sp1,c1,f2]]  (* + h.c. *)
+OdHD2 := ExpandIndices[rdHD2[f1,f2] I DC[Phi[i2],nu] QLbar[sp1,i2,c1,f1]. sigma[mu,nu,sp1,sp2]. DC[DR[sp2,c1,f2],mu]]  (* + h.c. *)
+OdHD3 := ExpandIndices[rdHD3[f1,f2] Phi[i2] QLbar[sp1,i2,c1,f1]. DC[DC[DR[sp1,c1,f2],mu],mu]]  (* + h.c. *)
+OdHD4 := ExpandIndices[rdHD4[f1,f2] DC[Phi[i2],mu] QLbar[sp1,i2,c1,f1]. DC[DR[sp1,c1,f2],mu]]  (* + h.c. *)
 
 (* ======================== Dimension 7 ======================== *)
 

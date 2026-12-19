@@ -8,7 +8,7 @@
    In Mathematica, Get["<path>/RGEs-two-fermionic-dim6squared.txt"] defines the same variables as evaluating the
    notebook: allrges.
 
-   Generated from the notebook on 2026-12-11; the definitions are identical to those of the notebook. *)
+   Generated from the notebook on 2026-12-19; the definitions are identical to those of the notebook. *)
 
 (* One-loop RGEs quadratic in the dimension-6 Wilson coefficients, 16 Pi^2 mu dC/dmu, for the two-fermion operators
    of dimension 8 and for the dimension-6 two-fermion operators (terms proportional to mu^2), obtained from
@@ -22,12 +22,12 @@
    + YD qbar phi d + YU qbar phi~ u + h.c.), D_mu = d_mu - i g A_mu, eps^{0123} = +1 with X~_{mu nu} = 1/2 eps_{mu
    nu rho sigma} X^{rho sigma}. All operators are defined in basis.fr: a.. are the coefficients of the dimension-6
    Warsaw operators (a + Warsaw label, e.g. aeH = C_eH, aHl1 = C_Hl^(1), aHbox = C_Hbox) and of the physical
-   dimension-8 operators, r.. those of the redundant dimension-8 operators, and cR.. those of the redundant
-   operators of the dimension-6 Green's basis of arXiv:2003.12525; all coefficients include their powers of
-   1/Lambda. a..bar, r..bar and cR..bar are the coefficients of the conjugate operators, for the operators that
-   enter as O + h.c.; the conjugates of the other coefficients are written with permuted flavour indices (e.g.
-   aHl1[f2, f1] for the conjugate of aHl1[f1, f2]). YEbar etc. are the complex-conjugate Yukawa matrices, delta the
-   flavour delta; f1, f2 are free flavour indices and p1, p2, .. are summed. *)
+   dimension-8 operators, and r.. those of the redundant dimension-8 operators and of the redundant operators of
+   the dimension-6 Green's basis of arXiv:2003.12525; all coefficients include their powers of 1/Lambda. a..bar and
+   r..bar are the coefficients of the conjugate operators, for the operators that enter as O + h.c.; the conjugates
+   of the other coefficients are written with permuted flavour indices (e.g. aHl1[f2, f1] for the conjugate of
+   aHl1[f1, f2]). YEbar etc. are the complex-conjugate Yukawa matrices, delta the flavour delta; f1, f2 are free
+   flavour indices and p1, p2, .. are summed. *)
 
 allrges = {
 ae2BH2D1[f1_, f2_] -> 8*g1*aHe[f1, p1]*aHe[p1, f2],

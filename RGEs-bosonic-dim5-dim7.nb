@@ -10,10 +10,10 @@
 NotebookFileLineBreakTest
 NotebookFileLineBreakTest
 NotebookDataPosition[       158,          7]
-NotebookDataLength[     82086,       2229]
-NotebookOptionsPosition[     78276,       2164]
-NotebookOutlinePosition[     78663,       2180]
-CellTagsIndexPosition[     78620,       2177]
+NotebookDataLength[     82073,       2229]
+NotebookOptionsPosition[     78263,       2164]
+NotebookOutlinePosition[     78650,       2180]
+CellTagsIndexPosition[     78607,       2177]
 WindowFrame->Normal*)
 
 (* Beginning of Notebook Content *)
@@ -28,7 +28,7 @@ Cell["RGEs that vanish at this order are set to 0.", "Text",
  CellChangeTimes->{{3.878962705722335*^9, 3.8789627954157047`*^9}, {
   3.8792398905095778`*^9, 3.879239904329784*^9}}],
 
-Cell["Notation: a.. are the coefficients of the physical operators of dimensions 6 and 8, r.. those of the redundant dimension-8 operators, and cR.. those of the redundant operators of the dimension-6 Green's basis of arXiv:2003.12525, all defined in basis.fr. aLH5, aLH, aLDH1, aLDH2, aLeHD and aLHW are the coefficients of the lepton-number-violating operators OLH5, OLH, OLDH1, OLDH2, OLeHD and OLHW of dimensions 5 and 7, also defined in basis.fr, and ..bar those of the conjugate operators. The divergences give the coefficient of the 1/epsilon pole (D = 4 - 2 epsilon), including the loop factor 1/(16 Pi^2). RGE + coefficient name is 16 Pi^2 mu dC/dmu of that coefficient (e.g. RGEaH8 of aH8, RGEaW2H41 of aW2H41), and RGE\[Lambda] the same for lambda. Conventions as in the other notebooks: L_SM contains mu^2 |phi|^2 - lambda |phi|^4 - (YE lbar phi e + YD qbar phi d + YU qbar phi~ u + h.c.), D_mu = d_mu - i g A_mu, eps^{0123} = +1 with X~_{mu nu} = 1/2 eps_{mu nu rho sigma} X^{rho sigma}; all coefficients include their powers of 1/Lambda.", "Text"],
+Cell["Notation: a.. are the coefficients of the physical operators of dimensions 6 and 8, and r.. those of the redundant dimension-8 operators and of the redundant operators of the dimension-6 Green's basis of arXiv:2003.12525, all defined in basis.fr. aLH5, aLH, aLDH1, aLDH2, aLeHD and aLHW are the coefficients of the lepton-number-violating operators OLH5, OLH, OLDH1, OLDH2, OLeHD and OLHW of dimensions 5 and 7, also defined in basis.fr, and ..bar those of the conjugate operators. The divergences give the coefficient of the 1/epsilon pole (D = 4 - 2 epsilon), including the loop factor 1/(16 Pi^2). RGE + coefficient name is 16 Pi^2 mu dC/dmu of that coefficient (e.g. RGEaH8 of aH8, RGEaW2H41 of aW2H41), and RGE\[Lambda] the same for lambda. Conventions as in the other notebooks: L_SM contains mu^2 |phi|^2 - lambda |phi|^4 - (YE lbar phi e + YD qbar phi d + YU qbar phi~ u + h.c.), D_mu = d_mu - i g A_mu, eps^{0123} = +1 with X~_{mu nu} = 1/2 eps_{mu nu rho sigma} X^{rho sigma}; all coefficients include their powers of 1/Lambda.", "Text"],
 
 Cell[CellGroupData[{
 
@@ -67,7 +67,7 @@ Cell[BoxData[
        RowBox[{"p2", ",", "p1"}], "]"}]}], 
      RowBox[{"4", " ", 
       SuperscriptBox["\[Pi]", "2"]}]]}], ",", "\n", 
-   RowBox[{"cRHDp", "\[Rule]", 
+   RowBox[{"rHDp", "\[Rule]", 
     RowBox[{"(*", 
      RowBox[{"d5d5", ":", " ", 
       RowBox[{"1", "/", 
@@ -80,7 +80,7 @@ Cell[BoxData[
        RowBox[{"p2", ",", "p1"}], "]"}]}], 
      RowBox[{"4", " ", 
       SuperscriptBox["\[Pi]", "2"]}]]}], ",", "\n", 
-   RowBox[{"cRHDpp", "\[Rule]", "0"}], ",", "\n", 
+   RowBox[{"rHDpp", "\[Rule]", "0"}], ",", "\n", 
    RowBox[{"aHG", "\[Rule]", "0"}], ",", "\n", 
    RowBox[{"aHGT", "\[Rule]", "0"}], ",", "\n", 
    RowBox[{"aHW", "\[Rule]", "0"}], ",", "\n", 
@@ -89,9 +89,9 @@ Cell[BoxData[
    RowBox[{"aHBT", "\[Rule]", "0"}], ",", "\n", 
    RowBox[{"aHWB", "\[Rule]", "0"}], ",", "\n", 
    RowBox[{"aHWTB", "\[Rule]", "0"}], ",", "\n", 
-   RowBox[{"cRDH", "\[Rule]", "0"}], ",", "\n", 
-   RowBox[{"cRBDH", "\[Rule]", "0"}], ",", "\n", 
-   RowBox[{"cRWDH", "\[Rule]", "0"}]}], "}"}]], "Input",
+   RowBox[{"rDH", "\[Rule]", "0"}], ",", "\n", 
+   RowBox[{"rBDH", "\[Rule]", "0"}], ",", "\n", 
+   RowBox[{"rWDH", "\[Rule]", "0"}]}], "}"}]], "Input",
  CellChangeTimes->{{3.8743948510642185`*^9, 3.874394853694878*^9}, {
   3.8787170830917506`*^9, 3.8787170845421066`*^9}, {3.878717369659282*^9, 
   3.87871737280515*^9}, {3.87871740893423*^9, 3.8787174126089892`*^9}}]
@@ -2181,54 +2181,54 @@ CellTagsIndex->{}
 Notebook[{
 Cell[558, 20, 232, 4, 70, "Text",ExpressionUUID->"dba425a5-47bd-46e9-b5be-68d31a08b36e"],
 Cell[793, 26, 179, 2, 70, "Text",ExpressionUUID->"0692ca7a-1caa-413a-8fc7-76158bc15ec4"],
-Cell[975, 30, 1061, 0, 70, "Text",ExpressionUUID->"27faba0e-c79f-4380-8067-eb889e4219b7"],
+Cell[975, 30, 1053, 0, 70, "Text",ExpressionUUID->"27faba0e-c79f-4380-8067-eb889e4219b7"],
 Cell[CellGroupData[{
-Cell[2061, 34, 100, 1, 70, "Chapter",ExpressionUUID->"6611862a-c12e-4b2b-a3a4-bf11f8b3d6d3"],
+Cell[2053, 34, 100, 1, 70, "Chapter",ExpressionUUID->"6611862a-c12e-4b2b-a3a4-bf11f8b3d6d3"],
 Cell[CellGroupData[{
-Cell[2186, 39, 404, 10, 70, "Section",ExpressionUUID->"15a3282c-7614-494e-ba8d-78f614769fdc"],
-Cell[2593, 51, 1799, 45, 70, "Input",ExpressionUUID->"b06f0fc4-a73a-440d-b3b2-73224b68defd"]
+Cell[2178, 39, 404, 10, 70, "Section",ExpressionUUID->"15a3282c-7614-494e-ba8d-78f614769fdc"],
+Cell[2585, 51, 1794, 45, 70, "Input",ExpressionUUID->"b06f0fc4-a73a-440d-b3b2-73224b68defd"]
 }, Open  ]],
 Cell[CellGroupData[{
-Cell[4429, 101, 458, 11, 70, "Section",ExpressionUUID->"a9b6ac20-bc4e-4cae-a589-9d1fab72538c"],
-Cell[4890, 114, 25559, 711, 70, "Input",ExpressionUUID->"7cf21805-3c13-4a09-83be-19bc1736a8c8"]
+Cell[4416, 101, 458, 11, 70, "Section",ExpressionUUID->"a9b6ac20-bc4e-4cae-a589-9d1fab72538c"],
+Cell[4877, 114, 25559, 711, 70, "Input",ExpressionUUID->"7cf21805-3c13-4a09-83be-19bc1736a8c8"]
 }, Open  ]],
 Cell[CellGroupData[{
-Cell[30486, 830, 567, 12, 70, "Section",ExpressionUUID->"fced13d2-a048-4e58-b30a-3381a02cfe48"],
-Cell[31056, 844, 12881, 367, 70, "Input",ExpressionUUID->"b316dd70-c73a-42a1-9144-2428f25a1bc0"]
+Cell[30473, 830, 567, 12, 70, "Section",ExpressionUUID->"fced13d2-a048-4e58-b30a-3381a02cfe48"],
+Cell[31043, 844, 12881, 367, 70, "Input",ExpressionUUID->"b316dd70-c73a-42a1-9144-2428f25a1bc0"]
 }, Open  ]],
 Cell[CellGroupData[{
-Cell[43974, 1216, 577, 13, 70, "Section",ExpressionUUID->"ec4f5538-e280-4bc9-a1bc-f6569878c74a"],
-Cell[44554, 1231, 970, 26, 70, "Input",ExpressionUUID->"5f992796-30a9-4013-98d6-bd6e6904a0a5"]
+Cell[43961, 1216, 577, 13, 70, "Section",ExpressionUUID->"ec4f5538-e280-4bc9-a1bc-f6569878c74a"],
+Cell[44541, 1231, 970, 26, 70, "Input",ExpressionUUID->"5f992796-30a9-4013-98d6-bd6e6904a0a5"]
 }, Open  ]]
 }, Closed]],
 Cell[CellGroupData[{
-Cell[45573, 1263, 238, 8, 70, "Chapter",ExpressionUUID->"f7014961-c85d-46df-b324-dcf6e62fafb5"],
+Cell[45560, 1263, 238, 8, 70, "Chapter",ExpressionUUID->"f7014961-c85d-46df-b324-dcf6e62fafb5"],
 Cell[CellGroupData[{
-Cell[45836, 1275, 151, 2, 70, "Section",ExpressionUUID->"e20d38f6-4ca6-447d-b075-50ca9312f546"],
-Cell[45990, 1279, 2534, 68, 70, "Input",ExpressionUUID->"87197bbe-6d05-4005-b847-5cce988e38a7"],
-Cell[48527, 1349, 4862, 139, 70, "Input",ExpressionUUID->"61dccf4a-5e19-4af7-9d59-5516c485fa56"],
-Cell[53392, 1490, 4862, 139, 70, "Input",ExpressionUUID->"8a755bb7-b3f5-4dfc-99e3-b442dd1fe87d"],
-Cell[58257, 1631, 514, 15, 70, "Input",ExpressionUUID->"f72c60c8-cf91-4a62-9d0c-0cf5e4eaec8f"],
-Cell[58774, 1648, 1513, 44, 70, "Input",ExpressionUUID->"5ca6a6a9-1575-42ca-a44c-dd119642145f"],
-Cell[60290, 1694, 1646, 43, 70, "Input",ExpressionUUID->"597eebd5-3656-4063-9338-5e8b6816629e"],
-Cell[61939, 1739, 1536, 44, 70, "Input",ExpressionUUID->"52ec542a-8f52-47b7-ae46-e90fd9437f22"],
-Cell[63478, 1785, 1646, 43, 70, "Input",ExpressionUUID->"82473ce5-dc3f-4a1e-96a5-e3e52638ea64"],
-Cell[65127, 1830, 1102, 30, 70, "Input",ExpressionUUID->"804d99a1-0fb6-4f95-9587-4cb8a162d662"],
-Cell[66232, 1862, 1166, 29, 70, "Input",ExpressionUUID->"01014300-902d-48dd-917c-e49481594660"],
-Cell[67401, 1893, 960, 26, 70, "Input",ExpressionUUID->"50639922-eba8-4eca-86d7-90086ad4f509"],
-Cell[68364, 1921, 1029, 25, 70, "Input",ExpressionUUID->"4134a340-0b29-4f4b-ba86-87a9ee9448bb"],
-Cell[69396, 1948, 1007, 25, 70, "Input",ExpressionUUID->"76c08ea0-fd1c-4a06-ad32-ec6b62ba0822"],
-Cell[70406, 1975, 2171, 25, 70, "Input",ExpressionUUID->"58a5bc80-dcb2-4f44-b347-0360a1be23b0"]
+Cell[45823, 1275, 151, 2, 70, "Section",ExpressionUUID->"e20d38f6-4ca6-447d-b075-50ca9312f546"],
+Cell[45977, 1279, 2534, 68, 70, "Input",ExpressionUUID->"87197bbe-6d05-4005-b847-5cce988e38a7"],
+Cell[48514, 1349, 4862, 139, 70, "Input",ExpressionUUID->"61dccf4a-5e19-4af7-9d59-5516c485fa56"],
+Cell[53379, 1490, 4862, 139, 70, "Input",ExpressionUUID->"8a755bb7-b3f5-4dfc-99e3-b442dd1fe87d"],
+Cell[58244, 1631, 514, 15, 70, "Input",ExpressionUUID->"f72c60c8-cf91-4a62-9d0c-0cf5e4eaec8f"],
+Cell[58761, 1648, 1513, 44, 70, "Input",ExpressionUUID->"5ca6a6a9-1575-42ca-a44c-dd119642145f"],
+Cell[60277, 1694, 1646, 43, 70, "Input",ExpressionUUID->"597eebd5-3656-4063-9338-5e8b6816629e"],
+Cell[61926, 1739, 1536, 44, 70, "Input",ExpressionUUID->"52ec542a-8f52-47b7-ae46-e90fd9437f22"],
+Cell[63465, 1785, 1646, 43, 70, "Input",ExpressionUUID->"82473ce5-dc3f-4a1e-96a5-e3e52638ea64"],
+Cell[65114, 1830, 1102, 30, 70, "Input",ExpressionUUID->"804d99a1-0fb6-4f95-9587-4cb8a162d662"],
+Cell[66219, 1862, 1166, 29, 70, "Input",ExpressionUUID->"01014300-902d-48dd-917c-e49481594660"],
+Cell[67388, 1893, 960, 26, 70, "Input",ExpressionUUID->"50639922-eba8-4eca-86d7-90086ad4f509"],
+Cell[68351, 1921, 1029, 25, 70, "Input",ExpressionUUID->"4134a340-0b29-4f4b-ba86-87a9ee9448bb"],
+Cell[69383, 1948, 1007, 25, 70, "Input",ExpressionUUID->"76c08ea0-fd1c-4a06-ad32-ec6b62ba0822"],
+Cell[70393, 1975, 2171, 25, 70, "Input",ExpressionUUID->"58a5bc80-dcb2-4f44-b347-0360a1be23b0"]
 }, Open  ]],
 Cell[CellGroupData[{
-Cell[72614, 2005, 149, 2, 70, "Section",ExpressionUUID->"902cbeb4-416f-4d64-a987-beff2bebeeff"],
-Cell[72766, 2009, 3001, 84, 70, "Input",ExpressionUUID->"86856f43-fdf1-47e9-acc6-ae1e6357f857"],
-Cell[75770, 2095, 628, 18, 70, "Input",ExpressionUUID->"c8ff686d-e217-4c8e-be07-731841c80ec2"],
-Cell[76401, 2115, 912, 18, 70, "Input",ExpressionUUID->"ca366a7f-5d29-4185-91f6-b20f3daa372c"]
+Cell[72601, 2005, 149, 2, 70, "Section",ExpressionUUID->"902cbeb4-416f-4d64-a987-beff2bebeeff"],
+Cell[72753, 2009, 3001, 84, 70, "Input",ExpressionUUID->"86856f43-fdf1-47e9-acc6-ae1e6357f857"],
+Cell[75757, 2095, 628, 18, 70, "Input",ExpressionUUID->"c8ff686d-e217-4c8e-be07-731841c80ec2"],
+Cell[76388, 2115, 912, 18, 70, "Input",ExpressionUUID->"ca366a7f-5d29-4185-91f6-b20f3daa372c"]
 }, Closed]],
 Cell[CellGroupData[{
-Cell[77350, 2138, 176, 2, 70, "Section",ExpressionUUID->"28a5aae7-8737-45e2-be6d-174139e05ed4"],
-Cell[77529, 2142, 719, 18, 70, "Input",ExpressionUUID->"ea8482af-f5e7-4c1a-a5c3-a186197fcad2"]
+Cell[77337, 2138, 176, 2, 70, "Section",ExpressionUUID->"28a5aae7-8737-45e2-be6d-174139e05ed4"],
+Cell[77516, 2142, 719, 18, 70, "Input",ExpressionUUID->"ea8482af-f5e7-4c1a-a5c3-a186197fcad2"]
 }, Open  ]]
 }, Open  ]]
 }
