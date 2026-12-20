@@ -1679,16 +1679,18 @@ OquHD49 := ExpandIndices[rquHD49[f1,f2] (QLbar[sp1,i1,c1,f1]. sigma[mu,nu,sp1,sp
 (****************************************************************************************************************************)
 
 (* Redundant *)
+(* 2026-12-20, as ABC4EFT's basis.fr: Hermitian form, D_mu in the middle, i psibar gamma^mu D_rho D_rho D_mu D_nu D_nu psi.
+   Until then D_mu was innermost; that operator differs from its Hermitian conjugate by psi^2 X D^3 terms. *)
 
-Ol2D51 := ExpandIndices[rl2D51[f1,f2] I (LLbar[sp1,i1,f1]. Ga[mu,sp1,sp2]. DC[DC[DC[DC[DC[LL[sp2,i1,f2],mu],nu],nu],rho],rho])]
+Ol2D51 := ExpandIndices[rl2D51[f1,f2] I (LLbar[sp1,i1,f1]. Ga[mu,sp1,sp2]. DC[DC[DC[DC[DC[LL[sp2,i1,f2],nu],nu],mu],rho],rho])]
 
-Oe2D51 := ExpandIndices[re2D51[f1,f2] I (ERbar[sp1,f1]. Ga[mu,sp1,sp2]. DC[DC[DC[DC[DC[ER[sp2,f2],mu],nu],nu],rho],rho])]
+Oe2D51 := ExpandIndices[re2D51[f1,f2] I (ERbar[sp1,f1]. Ga[mu,sp1,sp2]. DC[DC[DC[DC[DC[ER[sp2,f2],nu],nu],mu],rho],rho])]
 
-Oq2D51 := ExpandIndices[rq2D51[f1,f2] I (QLbar[sp1,i1,c1,f1]. Ga[mu,sp1,sp2]. DC[DC[DC[DC[DC[QL[sp2,i1,c1,f2],mu],nu],nu],rho],rho])]
+Oq2D51 := ExpandIndices[rq2D51[f1,f2] I (QLbar[sp1,i1,c1,f1]. Ga[mu,sp1,sp2]. DC[DC[DC[DC[DC[QL[sp2,i1,c1,f2],nu],nu],mu],rho],rho])]
 
-Ou2D51 := ExpandIndices[ru2D51[f1,f2] I (URbar[sp1,c1,f1]. Ga[mu,sp1,sp2]. DC[DC[DC[DC[DC[UR[sp2,c1,f2],mu],nu],nu],rho],rho])]
+Ou2D51 := ExpandIndices[ru2D51[f1,f2] I (URbar[sp1,c1,f1]. Ga[mu,sp1,sp2]. DC[DC[DC[DC[DC[UR[sp2,c1,f2],nu],nu],mu],rho],rho])]
 
-Od2D51 := ExpandIndices[rd2D51[f1,f2] I (DRbar[sp1,c1,f1]. Ga[mu,sp1,sp2]. DC[DC[DC[DC[DC[DR[sp2,c1,f2],mu],nu],nu],rho],rho])]
+Od2D51 := ExpandIndices[rd2D51[f1,f2] I (DRbar[sp1,c1,f1]. Ga[mu,sp1,sp2]. DC[DC[DC[DC[DC[DR[sp2,c1,f2],nu],nu],mu],rho],rho])]
 
 (* Dim 8 four fermion: classes 18-21 of C. Murphy, arXiv:2005.00059 *)
 

@@ -1,5 +1,11 @@
 # Changes
 
+## 2026-12-20: Hermitian ψ²D⁵ redundant operators
+
+**`basis.fr`.** The five redundant operators `Ol2D51`, `Oe2D51`, `Oq2D51`, `Ou2D51` and `Od2D51` are now written in a Hermitian form, i ψ̄ γ^μ D_ρ D_ρ D_μ D_ν D_ν ψ, as in ABC4EFT. Before, D_μ acted first on ψ, i ψ̄ γ^μ D_ρ D_ρ D_ν D_ν D_μ ψ, which is not Hermitian; the two forms differ by terms with a field strength, of type ψ²XD³.
+
+**`redundancies-two-fermionic-dim8linear.nb`.** The `r..2D51` terms of the relations are those of the new form (265 entries of `redundancies`, 13 of `redundanciesdim6`; reduction with ABC4EFT); the other terms are unchanged. The divergences of `r..2D51` are zero, so the divergences and the RGEs are not affected.
+
 ## 2026-12-19: dimension-6 redundant coefficients `r..`
 
 **Renamed.** The coefficients of the redundant operators of the dimension-6 Green's basis of arXiv:2003.12525 are now named like the other redundant coefficients, `r` + the label of the operator: `cR..` → `r..` (e.g. `cRHDp` → `rHDp`, `cR2W` → `r2W`, `cReHD1bar` → `reHD1bar`), in `basis.fr`, in the divergence and redundancy notebooks and in `RGEs-bosonic-dim5-dim7.nb` (and their txt versions). The operator names and all values are unchanged.
