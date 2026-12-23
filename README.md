@@ -12,7 +12,7 @@ Mathematica notebooks with one-loop results for the renormalization of the Stand
 
 **Two-fermion operators, quadratic in the dimension-6 coefficients** (two-fermion operators of dimension 8 and dimension-6 two-fermion operators proportional to μ²; the Yukawa couplings receive no such contribution at one loop):
 
-- `divergences-two-fermionic-dim6squared.nb` (`alldivs`, which also contains the lower-order terms of the same divergences), `redundancies-two-fermionic-dim6squared.nb` (`redundancies`) and `RGEs-two-fermionic-dim6squared.nb` (`allrges`, only the terms quadratic in the dimension-6 coefficients).
+- `divergences-two-fermionic-dim6squared.nb` (`alldivs`, which also contains the lower-order terms of the same divergences and the divergence `cKH` of the Higgs kinetic term, needed for the field renormalization), `redundancies-two-fermionic-dim6squared.nb` (`redundancies`) and `RGEs-two-fermionic-dim6squared.nb` (`allrges`, only the terms quadratic in the dimension-6 coefficients).
 
 **Bosonic operators:**
 

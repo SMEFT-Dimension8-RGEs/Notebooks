@@ -10,10 +10,10 @@
 NotebookFileLineBreakTest
 NotebookFileLineBreakTest
 NotebookDataPosition[       158,          7]
-NotebookDataLength[    113340,       3098]
-NotebookOptionsPosition[    112338,       3072]
-NotebookOutlinePosition[    112703,       3088]
-CellTagsIndexPosition[    112660,       3085]
+NotebookDataLength[    113341,       3098]
+NotebookOptionsPosition[    112339,       3072]
+NotebookOutlinePosition[    112704,       3088]
+CellTagsIndexPosition[    112661,       3085]
 WindowFrame->Normal*)
 
 (* Beginning of Notebook Content *)
@@ -2334,9 +2334,9 @@ Cell[BoxData[
   RowBox[{"RGEaH", "=", 
    RowBox[{
     RowBox[{
-     RowBox[{"-", "222"}], " ", "aH", " ", "aHbox", " ", 
+     RowBox[{"-", "240"}], " ", "aH", " ", "aHbox", " ", 
      SuperscriptBox["\[Mu]", "2"]}], "+", 
-    RowBox[{"51", " ", "aH", " ", "aHD", " ", 
+    RowBox[{"54", " ", "aH", " ", "aHD", " ", 
      SuperscriptBox["\[Mu]", "2"]}], "+", 
     RowBox[{
      FractionBox["20", "3"], " ", 
@@ -3032,18 +3032,18 @@ Cell[BoxData[
   RowBox[{"RGEaHD", "=", 
    RowBox[{
     RowBox[{
-     RowBox[{"-", "4"}], " ", "aHbox", " ", "aHD", " ", 
+     RowBox[{"-", "16"}], " ", "aHbox", " ", "aHD", " ", 
      SuperscriptBox["\[Mu]", "2"]}], "+", 
-    RowBox[{"10", " ", 
+    RowBox[{"12", " ", 
      SuperscriptBox["aHD", "2"], " ", 
      SuperscriptBox["\[Mu]", "2"]}]}]}], ";", 
   RowBox[{"RGEaHbox", "=", 
    RowBox[{
     RowBox[{
-     RowBox[{"-", "36"}], " ", 
+     RowBox[{"-", "48"}], " ", 
      SuperscriptBox["aHbox", "2"], " ", 
      SuperscriptBox["\[Mu]", "2"]}], "+", 
-    RowBox[{"14", " ", "aHbox", " ", "aHD", " ", 
+    RowBox[{"16", " ", "aHbox", " ", "aHD", " ", 
      SuperscriptBox["\[Mu]", "2"]}], "+", 
     FractionBox[
      RowBox[{"3", " ", 
@@ -3094,11 +3094,11 @@ Cell[1856, 27, 83619, 2296, 105, "Input",ExpressionUUID->"ac446726-d3a6-4260-beb
 }, Closed]],
 Cell[CellGroupData[{
 Cell[85512, 2328, 98, 1, 105, "Section",ExpressionUUID->"ab4a3de5-d9c3-4806-8f1a-f5c48df4eb64"],
-Cell[85613, 2331, 26143, 719, 105, "Input",ExpressionUUID->"491c7924-27d7-4ed9-8ee2-9d3d9c101348"]
+Cell[85613, 2331, 26144, 719, 105, "Input",ExpressionUUID->"491c7924-27d7-4ed9-8ee2-9d3d9c101348"]
 }, Closed]],
 Cell[CellGroupData[{
-Cell[111793, 3055, 100, 1, 105, "Section",ExpressionUUID->"97cceb25-0418-4aa3-a10e-546e74fbe27a"],
-Cell[111896, 3058, 426, 11, 105, "Input",ExpressionUUID->"76a35ca5-0f53-489d-bbe5-c104e583060a"]
+Cell[111794, 3055, 100, 1, 105, "Section",ExpressionUUID->"97cceb25-0418-4aa3-a10e-546e74fbe27a"],
+Cell[111897, 3058, 426, 11, 105, "Input",ExpressionUUID->"76a35ca5-0f53-489d-bbe5-c104e583060a"]
 }, Closed]]
 }
 ]

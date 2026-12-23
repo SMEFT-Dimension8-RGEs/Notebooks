@@ -1,5 +1,14 @@
 # Changes
 
+## 2026-12-23: corrected RGEs
+
+All one-loop RGEs at order 1/Λ⁴ have been calculated again, in two independent calculations that agree with each other. The errors found in the notebooks are corrected, also in `results_txt/`. **The RGEs change**; the contributions of the four-fermion operators were correct.
+
+- **Two-fermion operators, linear in the dimension-8 coefficients** (arXiv:2606.19202, arXiv:2612.11160). For the right-handed quark operators ψ²φ²D³ (`ad2H2D3..`, `au2H2D3..`, `audH2D3..` and the redundant ones), the divergences lacked the terms with two Yukawa matrices from other operators. The divergences of `rH410`, `rH411`, `rBH4D23`, `rWH4D25`–`rWH4D27`, `rW2H2D212`, `rW2H2D219`, `rWBH2D217`, `audBH2D1` and `aleW2H3bar` had wrong or missing terms. `allrges` changes accordingly, and so do `adH`, `auH` and `aHud` in `allrgesdim6`.
+- **Two-fermion operators, quadratic in the dimension-6 coefficients** (arXiv:2409.15408). The field renormalization of the Higgs doublet proportional to μ² was missing: the RGE of a dimension-6 coefficient C with n Higgs fields contains n μ² (C_HD − 2 C_Hbox) C. It is now included in `allrges`, and the divergence `cKH` of the Higgs kinetic term is added to `alldivs`. Also corrected are the divergences of `aquWH31`, `aquWH32`, `rBH4D23`, `rWH4D26`, `rWH4D27`, `rGq`, `rGu` and `rGd`, and the terms with `rWDH`, `rBl`, `rBe`, `rBq`, `rBu`, `rBd`, `rWl`, `rWq`, `ruHD1`–`ruHD4`, `rl2WH2D15` and `rq2WH2D15` in the on-shell relations.
+- **Bosonic operators** (arXiv:2106.05291, arXiv:2205.03301). The terms proportional to μ² in the RGEs of the dimension-6 coefficients are corrected (for the class X²φ², the overall sign), and so are some contributions of the two-fermion operators to the dimension-8 coefficients. Terms of order 1/Λ² in `RGEaH`, `RGEaHbox` and `RGEaHD` of `RGEs-bosonic-dim8.nb` are removed.
+- **Operators of dimensions 5 and 7** (arXiv:2301.07151). The products of one dimension-6 and two dimension-5 coefficients were incomplete, and the terms with `aLeHD` in `RGEaH61` and `RGEaH62` and those with `aLDH2` in `RGEaHbox` and `RGEλ` had wrong factors or signs.
+
 ## 2026-12-20: Hermitian ψ²D⁵ redundant operators
 
 **`basis.fr`.** The five redundant operators `Ol2D51`, `Oe2D51`, `Oq2D51`, `Ou2D51` and `Od2D51` are now written in a Hermitian form, i ψ̄ γ^μ D_ρ D_ρ D_μ D_ν D_ν ψ, as in ABC4EFT. Before, D_μ acted first on ψ, i ψ̄ γ^μ D_ρ D_ρ D_ν D_ν D_μ ψ, which is not Hermitian; the two forms differ by terms with a field strength, of type ψ²XD³.
