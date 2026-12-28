@@ -4,6 +4,11 @@ Mathematica notebooks with one-loop results for the renormalization of the Stand
 
 ## Contents
 
+**Complete RGEs and electroweak precision observables** (folder `RGEs-complete/`, with its own `README.md` and `LICENSE`):
+
+- `RGE_all.m`: all one-loop RGEs up to order 1/Λ⁴ in one plain-text file, for the bosonic, two-fermion and four-fermion operators of dimension 8, the operators of dimensions 5, 6 and 7 and the Standard Model parameters. To our knowledge, this is the first complete set. The notebooks below contain parts of these RGEs, together with the divergences and the on-shell relations.
+- `EWPO.txt`: electroweak precision observables at tree level, to order 1/Λ⁴.
+
 **Two-fermion operators, linear in the dimension-8 coefficients** (contributions of the bosonic, two-fermion and four-fermion operators of dimension eight; three generations, full dependence on g1, g2, gs, λ and the Yukawa matrices):
 
 - `divergences-two-fermionic-dim8linear.nb`: divergences of the dimension-8 coefficients of the Green's basis (`alldivs` from the bosonic and two-fermion operators, `alldivs4f` from the four-fermion operators), and the divergences with insertions of the Higgs mass term (`alldivsdim6`, `alldivsdim6redundant`, `alldivsdim6bosonicphysical`, `alldivsdim4`, `alldivskinetic`).
