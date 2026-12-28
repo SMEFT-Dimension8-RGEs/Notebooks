@@ -4,6 +4,8 @@
 
 **New folder `RGEs-complete/`** (license: CC BY 4.0). `RGE_all.m` contains all one-loop RGEs of the SMEFT up to order 1/Λ⁴ in one file; `RGE_all.txt` has the same content. New with respect to the notebooks are the RGEs of the four-fermion operators, the contributions of the loop-generated operators, and those of the operators of dimensions 5 and 7 to the coefficients of the operators with fermions. The contributions that are also in the notebooks have the same values. `EWPO.txt` contains electroweak precision observables at tree level, to order 1/Λ⁴, in terms of the same coefficients.
 
+**Notebooks moved.** The notebooks are now in the folder `notebooks/`, and their plain-text versions (previously in `results_txt/`) in `notebooks/txt/`. The files themselves are unchanged. `README.md` now starts with a table of the contents.
+
 ## 2026-12-23: corrected RGEs
 
 All one-loop RGEs at order 1/Λ⁴ have been calculated again, in two independent calculations that agree with each other. The errors found in the notebooks are corrected, also in `results_txt/`. **The RGEs change**; the contributions of the four-fermion operators were correct.
