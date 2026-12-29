@@ -2,8 +2,6 @@
 
 `RGE_all.m` contains the one-loop RGEs of all coefficients of the SMEFT up to dimension eight and of the Standard Model parameters, with all contributions up to order 1/Λ⁴, for three generations and with the full dependence on g1, g2, gs, λ, μ² and the Yukawa matrices. To our knowledge, this is the first complete set of one-loop RGEs of the SMEFT at order 1/Λ⁴, given in a single basis and confirmed by two independent calculations. Operators that violate lepton or baryon number are included; the θ terms and the vacuum energy are not. The results will be described in a paper in preparation.
 
-Parts of these RGEs were known before; see, e.g., arXiv:2205.03301, arXiv:2612.11160 and, for the four-fermion operators, arXiv:2408.15378 and arXiv:2512.21724, and references therein.
-
 ## Files
 
 - `RGE_all.m`: all RGEs in one plain-text file (17 MB, Mathematica InputForm), as rules coefficient → 16π² μ dC/dμ. `rgesAll` gives the complete right-hand sides for 818 coefficients: 728 of dimension 8 (89 bosonic, 274 two-fermion, 365 four-fermion), 18 of dimension 7, 63 of dimension 6, 1 of dimension 5, and the 8 Standard Model parameters. The other lists give the individual orders in 1/Λ and, for the orders 1/Λ² and 1/Λ⁴, separate the contributions of tree-level-generated, loop-generated and lepton-number-violating operators; they are described at the beginning of the file.
